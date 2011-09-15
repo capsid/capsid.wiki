@@ -1,5 +1,5 @@
-Installion
-==========
+Installation
+============
 XenoBase distributions are located at ftp://oicr. To install and run XenoBase you will need to download the pipeline and the web application. See the release notes for links to the latest version.
 
 On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.tar.Z where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called xenobase-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
