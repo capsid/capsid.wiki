@@ -49,10 +49,17 @@ Download the latest release from `here <http://xenobase.github.com>`_ and extrac
 
 Web Application
 ```````````````
-From the same FTP location as the pipeline releases (ftp.ebi.ac.uk/pub/databases/microarray/data/atlas) you can download the XenoBase web application.
+From the same FTP location as the pipeline releases (ftp:oicr) you can download the XenoBase web application. The web app is released as an archive with the following files::
 
-Web app releases are in “war” (web application archive) files, with the .war extension, e.g., atlas-web-2.0.7.war. To install the Gene Expression Atlas web application, you will need to put the war file somewhere on your file system (note the absolute path to it) and configure your servlet container with the appropriate context. For this configuration you will to know the following parameters:
+    xenobase-webapp-X.Y.Z.war    WAR file containing the web application
+    xenobase-config.groovy       Configuration file written in Groovy
 
+Web app releases are in war - *web application archive* - files, with the .war extension, e.g., xenobase-webapp-1.0.war. To install the XenoBase web application you should extract the tar.gz to a temp folder and put the war file somewhere your web server can find it. Check the documentation of your Java Web Server for instructions on how to run war files::
+
+    $tar -xvf xenobase-webapp-1.0.tar.gz /tmp/
+    $mv /tmp/xenobase-webpapp-X.Y.Z.war /path/to/web/server/xenobase.war
+
+  
 Getting the Source
 ------------------
 If you'd rather install directly from the source (i.e. to stay on the bleeding edge), check out the latest source from github::
