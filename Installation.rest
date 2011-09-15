@@ -1,0 +1,23 @@
+XenoBase Download
+-----------------
+XenoBase distributions are located at ftp://oicr. To install and run XenoBase you will need to download the pipeline and the web application. See the release notes for links to the latest version.
+
+On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.tar.Z where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called xenobase-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
+
+Preparing your system
+=====================
+XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or separate computers. In order to run XenoBase, you will need to install the following dependencies:
+
+- MongoDB_ - Backend storage engine.
+- Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
+- BioPython_ - Tools for biological computation.
+- PyMongo_ - Python module needed for working with MongoDB.
+- pysam_ -  Python module for reading and manipulating Samfiles.
+- bx-python_ - Python library and associated set of scripts to allow for rapid implementation of genome scale analyses.
+
+.. _MongoDB: http://www.mongodb.org/
+.. _Python: http://www.python.org
+.. _BioPython: http://biopython.org/wiki/Main_Page
+.. _PyMongo: http://api.mongodb.org/python/current/
+.. _pysam: http://code.google.com/p/pysam/
+.. _bx-python: https://bitbucket.org/james_taylor/bx-python/wiki/Home
