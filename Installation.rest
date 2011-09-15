@@ -30,7 +30,7 @@ For more detailed instructions on how to install the dependencies, pick your ope
 
 Getting the Source
 ------------------
-If you'd rather install directly from the source (i.e. to stay on the bleeding edge or for development), check out the latest source from github::
+If you'd rather install directly from the source (i.e. to stay on the bleeding edge), check out the latest source from github::
 
   $ git clone --recurse-submodules git://github.com/xenobase/xenobase.git xenobase
   or
