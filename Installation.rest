@@ -1,3 +1,5 @@
+Installion
+==========
 XenoBase Download
 -----------------
 XenoBase distributions are located at ftp://oicr. To install and run XenoBase you will need to download the pipeline and the web application. See the release notes for links to the latest version.
@@ -5,7 +7,7 @@ XenoBase distributions are located at ftp://oicr. To install and run XenoBase yo
 On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.tar.Z where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called xenobase-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
 Preparing your system
-=====================
+---------------------
 XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or separate computers. In order to run XenoBase, you will need to install the following dependencies:
 
 - MongoDB_ - Backend storage engine.
