@@ -42,10 +42,10 @@ Pipeline
 ````````
 Download the latest release from `here <http://xenobase.github.com>`_ and extract to ``xenobase-pipeline/``. The pipeline can then be accessed by running ``xenobase.py`` from the ``xenobase-pipeline`` directory::
 
-    $tar -xvf xenobase-pipeline-1.0.tar.gz xenobase-pipeline
+    $tar -xvf xenobase-pipeline-X.Y.Z.tar.gz xenobase-pipeline
     $cd xenobase-pipeline
     $python xenobase.py --version
-    XenoBase Pipeline 1.0
+    XenoBase Pipeline X.Y.Z
 
 Web Application
 ```````````````
@@ -56,7 +56,7 @@ From the same FTP location as the pipeline releases (ftp:oicr) you can download 
 
 Web app releases are in war - *web application archive* - files, with the .war extension, e.g., xenobase-webapp-1.0.war. To install the XenoBase web application you should extract the tar.gz to a temp folder and put the war file somewhere your web server can find it. Check the documentation of your Java Web Server for instructions on how to run war files::
 
-    $tar -xvf xenobase-webapp-1.0.tar.gz /tmp/
+    $tar -xvf xenobase-webapp-X.Y.Z.tar.gz /tmp/
     $mv /tmp/xenobase-webpapp-X.Y.Z.war /path/to/web/server/xenobase.war
 
   
