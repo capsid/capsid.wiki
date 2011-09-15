@@ -4,9 +4,11 @@ XenoBase distributions are located at ftp://oicr. To install and run XenoBase yo
 
 On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.tar.Z where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called xenobase-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
+XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
+
 Preparing your system
 ---------------------
-XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or separate computers. In order to run XenoBase, you will need to install the following dependencies:
+In order to run XenoBase, you will need to install the following dependencies:
 
 - MongoDB_ - Backend storage engine.
 - Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
@@ -21,3 +23,26 @@ XenoBase is designed as three separate components: A database, a pipeline and a 
 .. _PyMongo: http://api.mongodb.org/python/current/
 .. _pysam: http://code.google.com/p/pysam/
 .. _bx-python: https://bitbucket.org/james_taylor/bx-python/wiki/Home
+
+For more detailed instructions on how to install the dependencies, pick your operating system from this list:
+
+- [[Installing XenoBase dependencies on Ubuntu|Installing on Ubuntu]]
+
+Getting the Source
+------------------
+If you'd rather install directly from the source (i.e. to stay on the bleeding edge or for development), check out the latest source from github::
+
+  $ git clone --recurse-submodules git://github.com/xenobase/xenobase.git xenobase
+  or
+  $ git clone git://github.com/xenobase/xenobase.git xenobase
+  $ cd xenobase
+  $ git submodule init && git submodule update
+
+If you want to download the components separately you can use the following commands::
+
+  Pipeline
+  $ git clone git://github.com/xenobase/xenobase-pipeline.git xenobase-pipeline
+
+  Web application
+  $ git clone git://github.com/xenobase/xenobase-webapp.git xenobase-webapp
+
