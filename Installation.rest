@@ -2,7 +2,7 @@ Installation
 ============
 XenoBase distributions are located at ftp://oicr. To install and run XenoBase you will need to download the pipeline and the web application. See the release notes for links to the latest version.
 
-On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.tar.Z where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called xenobase-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
+On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.tar.gz where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called xenobase-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
 XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
 
@@ -27,6 +27,31 @@ In order to run XenoBase, you will need to install the following dependencies:
 For more detailed instructions on how to install the dependencies, pick your operating system from this list:
 
 - [[Installing XenoBase dependencies on Ubuntu|Installing on Ubuntu]]
+
+Installing XenoBase
+-------------------
+Database
+````````
+To start running XenoBase you will need a working installation of MongoDB(1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running::
+
+    $mongod
+
+For full instructions on how to install MongoDB see their `Quick Start Guide <http://www.mongodb.org/display/DOCS/Quickstart>`_.
+
+Pipeline
+````````
+Download the latest release from `here <http://xenobase.github.com>`_ and extract to ``xenobase-pipeline/``. The pipeline can then be accessed by running ``xenobase.py`` from the ``xenobase-pipeline`` directory::
+
+    $tar -xvf xenobase-pipeline-1.0.tar.gz xenobase-pipeline
+    $cd xenobase-pipeline
+    $python xenobase.py --version
+    XenoBase Pipeline 1.0
+
+Web Application
+```````````````
+From the same FTP location as the pipeline releases (ftp.ebi.ac.uk/pub/databases/microarray/data/atlas) you can download the XenoBase web application.
+
+Web app releases are in “war” (web application archive) files, with the .war extension, e.g., atlas-web-2.0.7.war. To install the Gene Expression Atlas web application, you will need to put the war file somewhere on your file system (note the absolute path to it) and configure your servlet container with the appropriate context. For this configuration you will to know the following parameters:
 
 Getting the Source
 ------------------
