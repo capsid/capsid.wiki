@@ -89,4 +89,8 @@ Web app releases are in war - *web application archive* - files, with the .war e
     $ tar -xvf xenobase-webapp-X.Y.Z.tar.gz /tmp/
     $ mv /tmp/xenobase-webpapp-X.Y.Z.war /path/to/web/server/xenobase.war
 
+Create an ``ENV VAR`` called ``XENOBASE_CONFIG`` that points to the location of ``xenobase-config.groovy``::
 
+    $ XENOBASE_CONFIG=/path/to/xenobase-config.groovy
+
+ 
