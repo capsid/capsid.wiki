@@ -45,6 +45,11 @@ Download the latest release from `here <http://xenobase.github.com>`_ and extrac
     $python xenobase.py --version
     XenoBase Pipeline X.Y.Z
 
+To have easier access Xenobase you can create a symlink to the xenobase.py file::
+
+    $chmod /full/path/to/xenobase/ +x xenobase.py
+    $ln -s /full/path/to/xenobase/xenobase.py /usr/local/bin/xenobase 
+
 Web Application
 ```````````````
 From the same FTP location as the pipeline releases (ftp:oicr) you can download the XenoBase web application. The web app is released as an archive with the following files::
