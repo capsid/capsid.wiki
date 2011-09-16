@@ -40,8 +40,8 @@ For more detailed instructions on how to install the dependencies, pick your ope
 
 Download the latest release from `here <http://xenobase.github.com>`_ and extract to ``xenobase-pipeline/``. The pipeline can then be accessed by running ``xenobase.py`` from the ``xenobase-pipeline`` directory::
 
-    $tar -xvf xenobase-pipeline-X.Y.Z.tar.gz xenobase-pipeline
-    $cd xenobase-pipeline
+    $tar -xvf xenobase-pipeline-X.Y.Z.tar.gz xenobase
+    $cd xenobase
     $python xenobase.py --version
     XenoBase Pipeline X.Y.Z
 
