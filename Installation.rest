@@ -85,20 +85,4 @@ Web app releases are in war - *web application archive* - files, with the .war e
     $ tar -xvf xenobase-webapp-X.Y.Z.tar.gz /tmp/
     $ mv /tmp/xenobase-webpapp-X.Y.Z.war /path/to/web/server/xenobase.war
 
-  
-Development
------------
-  $ git clone --recurse-submodules git://github.com/xenobase/xenobase.git xenobase
-  or
-  $ git clone git://github.com/xenobase/xenobase.git xenobase
-  $ cd xenobase
-  $ git submodule init && git submodule update
-
-If you want to download the components separately you can use the following commands::
-
-  Pipeline
-  $ git clone git://github.com/xenobase/xenobase-pipeline.git xenobase-pipeline
-
-  Web application
-  $ git clone git://github.com/xenobase/xenobase-webapp.git xenobase-webapp
 
