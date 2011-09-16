@@ -6,10 +6,8 @@ On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.t
 
 XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
 
-Installing XenoBase
--------------------
 Database
-````````
+--------
 To start running XenoBase you will need a working installation of MongoDB_ (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running::
 
     $ mongod
@@ -19,7 +17,7 @@ For full instructions on how to install MongoDB see their `Quick Start Guide <ht
 .. _MongoDB: http://www.mongodb.org/
 
 Pipeline
-````````
+--------
 In order to run XenoBase's pipeline, you will need to install the following dependencies:
 
 - Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
@@ -38,20 +36,45 @@ For more detailed instructions on how to install the dependencies, pick your ope
 
 - [[Installing XenoBase dependencies on Ubuntu|Installing on Ubuntu]]
 
-Download the latest release from `here <http://xenobase.github.com>`_ and extract to ``xenobase-pipeline/``. The pipeline can then be accessed by running ``xenobase.py`` from the ``xenobase-pipeline`` directory::
+Installing with Pip
+~~~~~~~~~~~~~~~~~~~
+XenoBase is in the `Python Package Index <http://pypi.python.org/pypi/xenobase/>`_ we prefer pip_ to install on platform other than Windows::
 
-    $ tar -xvf xenobase-pipeline-X.Y.Z.tar.gz xenobase
+    $ sudo pip install xenobase  
+
+To get a specific version of xeno::
+
+    $ pip install xeno==1.0
+
+To upgrade using pip::
+
+    $ pip install --upgrade xeno
+
+.. _pip: http://www.pip-installer.org/en/latest/index.html
+
+Installing with easy_install
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+If you must install xeno using `setuptools <http://pypi.python.org/pypi/setuptools>`_ do::
+    
+    $ easy_install xeno
+
+To upgrade do::
+
+    $ easy_install -U xeno
+
+Building from sources
+~~~~~~~~~~~~~~~~~~~~~
+If you'd rather install directly from the source (i.e. to stay on the bleeding edge), check out the latest source from github::
+
+    $ git clone git://github.com/xenobase/xenobase-pipeline.git xenobase
     $ cd xenobase
-    $ python xenobase.py --version
-    X enoBase Pipeline X.Y.Z
-
-To have easier access Xenobase you can create a symlink to the xenobase.py file::
-
-    $ chmod /full/path/to/xenobase/ +x xenobase.py
-    $ ln -s /full/path/to/xenobase/xenobase.py /usr/local/bin/xenobase 
+    $ python setup.py install --user   # installs to your home directory -- requires Python >= 2.6
+    or
+    $ python setup.py build
+    $ sudo python setup.py install --prefix=/usr/local   # installs to /usr/local
 
 Web Application
-```````````````
+---------------
 From the same FTP location as the pipeline releases (ftp:oicr) you can download the XenoBase web application. The web app is released as an archive with the following files::
 
     xenobase-webapp-X.Y.Z.war    WAR file containing the web application
@@ -63,10 +86,8 @@ Web app releases are in war - *web application archive* - files, with the .war e
     $ mv /tmp/xenobase-webpapp-X.Y.Z.war /path/to/web/server/xenobase.war
 
   
-Getting the Source
-------------------
-If you'd rather install directly from the source (i.e. to stay on the bleeding edge), check out the latest source from github::
-
+Development
+-----------
   $ git clone --recurse-submodules git://github.com/xenobase/xenobase.git xenobase
   or
   $ git clone git://github.com/xenobase/xenobase.git xenobase
