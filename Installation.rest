@@ -18,6 +18,10 @@ For full instructions on how to install MongoDB see their `Quick Start Guide <ht
 
 Pipeline
 --------
+XenoBase's pipline is available as a package in the `Python Package Index <http://pypi.python.org/pypi/xenobase/>`_.
+
+Dependencies
+~~~~~~~~~~~~
 In order to run XenoBase's pipeline, you will need to install the following dependencies:
 
 - Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
@@ -38,29 +42,29 @@ For more detailed instructions on how to install the dependencies, pick your ope
 
 Installing with Pip
 ~~~~~~~~~~~~~~~~~~~
-XenoBase is in the `Python Package Index <http://pypi.python.org/pypi/xenobase/>`_ we prefer pip_ to install on platform other than Windows::
+Pip_ is the preferred installation method on platforms other than Windows::
 
     $ sudo pip install xenobase  
 
-To get a specific version of xeno::
+To get a specific version of XenoBase::
 
-    $ pip install xeno==1.0
+    $ pip install xenobase==1.0
 
 To upgrade using pip::
 
-    $ pip install --upgrade xeno
+    $ pip install --upgrade xenobase
 
-.. _pip: http://www.pip-installer.org/en/latest/index.html
+.. _Pip: http://www.pip-installer.org/en/latest/index.html
 
 Installing with easy_install
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-If you must install xeno using `setuptools <http://pypi.python.org/pypi/setuptools>`_ do::
+If you must install XenoBase using `setuptools <http://pypi.python.org/pypi/setuptools>`_ do::
     
-    $ easy_install xeno
+    $ easy_install xenobase
 
 To upgrade do::
 
-    $ easy_install -U xeno
+    $ easy_install -U xenobase
 
 Building from sources
 ~~~~~~~~~~~~~~~~~~~~~
