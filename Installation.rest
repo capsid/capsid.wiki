@@ -6,18 +6,28 @@ On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.t
 
 XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
 
-Preparing your system
----------------------
-In order to run XenoBase, you will need to install the following dependencies:
+Installing XenoBase
+-------------------
+Database
+````````
+To start running XenoBase you will need a working installation of MongoDB_ (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running::
 
-- MongoDB_ - Backend storage engine.
+    $mongod
+
+For full instructions on how to install MongoDB see their `Quick Start Guide <http://www.mongodb.org/display/DOCS/Quickstart>`_.
+
+.. _MongoDB: http://www.mongodb.org/
+
+Pipeline
+````````
+In order to run XenoBase's pipeline, you will need to install the following dependencies:
+
 - Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
 - BioPython_ - Tools for biological computation.
 - PyMongo_ - Python module needed for working with MongoDB.
 - pysam_ -  Python module for reading and manipulating Samfiles.
 - bx-python_ - Python library and associated set of scripts to allow for rapid implementation of genome scale analyses.
 
-.. _MongoDB: http://www.mongodb.org/
 .. _Python: http://www.python.org
 .. _BioPython: http://biopython.org/wiki/Main_Page
 .. _PyMongo: http://api.mongodb.org/python/current/
@@ -28,18 +38,6 @@ For more detailed instructions on how to install the dependencies, pick your ope
 
 - [[Installing XenoBase dependencies on Ubuntu|Installing on Ubuntu]]
 
-Installing XenoBase
--------------------
-Database
-````````
-To start running XenoBase you will need a working installation of MongoDB(1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running::
-
-    $mongod
-
-For full instructions on how to install MongoDB see their `Quick Start Guide <http://www.mongodb.org/display/DOCS/Quickstart>`_.
-
-Pipeline
-````````
 Download the latest release from `here <http://xenobase.github.com>`_ and extract to ``xenobase-pipeline/``. The pipeline can then be accessed by running ``xenobase.py`` from the ``xenobase-pipeline`` directory::
 
     $tar -xvf xenobase-pipeline-X.Y.Z.tar.gz xenobase-pipeline
