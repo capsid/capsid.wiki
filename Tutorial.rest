@@ -1,3 +1,89 @@
 Tutorial
 ========
-Steps
+This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed XenoBase by following the instructions giving our [[Installation Guide|Installation]]. For simplicity we will assume that all components are installed locally on your computer. If you have installed them separately simply replace ``localhost`` with your server address as needed.  
+
+
+Creating a User
+---------------
+Using MongoDB
+~~~~~~~~~~~~~
+``create user``
+
+Using LDAP
+~~~~~~~~~~
+Set your LDAP server in ``xenobase-config.groovy``
+
+Using the Web App
+-----------------
+Head to http://localhost:8080/xenobase and log in to gain access to the web app.    
+
+Adding a Project
+~~~~~~~~~~~~~~~~
+Click ``Add project`` and enter the following project details::
+
+    Name: Test Project
+    Label: testproject
+    Description: Just for testing
+    wikiLink: '' 
+
+After submitting you will be taken to the project's details page. From here you can .. ... .. add a sample.
+
+Adding a Sample
+~~~~~~~~~~~~~~~
+There are two ways to add a sample: either from your project's details page or the sample overview page. First we will add a sample from within our project:
+
+Click ``Add sample`` and enter the following project details::
+
+    Name: Test Sample
+    Description: Test sample for testing
+    Cancer: Ovarian
+    Source: C
+    Role: CASE
+
+After submitting the sample should show up in the project's ``Samples`` tab. Click on the samples name to view the Samples's details page. From here you can .. ... .. add an alignment.
+
+Add Alignment
+~~~~~~~~~~~~~
+Click ``Add alignment`` and enter the following project details::
+
+    aligner: 
+    name:
+    platform: 
+    type:
+    input file: 
+    output file:
+
+Now that we have our project setup we can enter data using the pipeline. 
+
+Running the Pipeline
+--------------------
+Since this is the first time running the pipeline you should run the ``setup`` command to configure MongoDB with the required indexes and javascript functions::
+
+    $ xenobase setup -v
+    Setting up MongoDB...
+    Adding indices...
+    Adding JavaScript...
+    Done!
+
+Adding Genomes
+~~~~~~~~~~~~~~
+Add Genomes using GenBank files::
+
+    $ xenobase gbloader -v gb1.gbff gb2.gbff
+
+Adding Data from Bam Files
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+Add Genomes using GenBank files::
+
+    $ xenobase subtraction -v virus.bam human.bam myAlign
+
+Calculating the Statistics
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stats:
+
+    $ xenobase statistics -v testproject
+
+
+w: check out
+
+ 
