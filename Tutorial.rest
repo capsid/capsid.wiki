@@ -57,11 +57,16 @@ Now that we have our project setup we can enter data using the pipeline.
 
 Running the Pipeline
 --------------------
+Logging in to the pipeline requires that you are a member of the ``xenobase`` user group::
+
+    $ xenobase login
+    Logging in as user xenobase...
+
 Since this is the first time running the pipeline you should run the ``setup`` command to configure MongoDB with the required indexes and javascript functions::
 
     $ xenobase setup -v
     Setting up MongoDB...
-    Adding indices...
+    Adding Indices...
     Adding JavaScript...
     Done!
 
