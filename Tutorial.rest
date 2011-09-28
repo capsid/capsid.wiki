@@ -57,14 +57,9 @@ Now that we have our project setup we can enter data using the pipeline.
 
 Running the Pipeline
 --------------------
-Logging in to the pipeline requires that you are a member of the ``xenobase`` user group::
+Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for XenoBase and setup MongoDB with the required indexes and javascript functions::
 
-    $ xenobase login
-    Logging in as user xenobase...
-
-Since this is the first time running the pipeline you should run the ``setup`` command to configure MongoDB with the required indexes and javascript functions::
-
-    $ xenobase setup -v
+    $ xenobase configure
     Setting up MongoDB...
     Adding Indices...
     Adding JavaScript...
@@ -74,19 +69,19 @@ Adding Genomes
 ~~~~~~~~~~~~~~
 Add Genomes using GenBank files::
 
-    $ xenobase gbloader -v gb1.gbff gb2.gbff
+    $ xenobase gbloader gb1.gbff gb2.gbff
 
 Adding Data from Bam Files
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 Add Genomes using GenBank files::
 
-    $ xenobase subtraction -v virus.bam human.bam myAlign
+    $ xenobase subtraction virus.bam human.bam myAlign
 
 Calculating the Statistics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 Stats:
 
-    $ xenobase statistics -v testproject
+    $ xenobase statistics testproject
 
 
 w: check out
