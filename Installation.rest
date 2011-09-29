@@ -139,4 +139,4 @@ You may need to restart Tomcat at this point::
     $ /etc/init.d/tomcat6 start
     Starting Tomcat 6 servlet engine: tomcat6.
 
-Now you should be able to see the webapp running at http://yourwebserver:8080/xenobase
+If Tomcat is running on your local computer you should be able to see XenoBase running at http://localhost:8080/xenobase
