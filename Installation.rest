@@ -83,14 +83,16 @@ From the same FTP location as the pipeline releases (ftp:oicr) you can download 
 
     xenobase-webapp-X.Y.Z.war    WAR file containing the web application
     xenobase-config.groovy       Configuration file written in Groovy
+    xenobase-datasource.groovy   Data Sources file written in Groovy
 
 Web app releases are in war - *web application archive* - files, with the .war extension, e.g., xenobase-webapp-1.0.war. To install the XenoBase web application you should extract the tar.gz to a temp folder and put the war file somewhere your web server can find it. Check the documentation of your Java Web Server for instructions on how to run war files::
 
     $ tar -xvf xenobase-webapp-X.Y.Z.tar.gz /tmp/
     $ mv /tmp/xenobase-webpapp-X.Y.Z.war /path/to/web/server/xenobase.war
 
-Create an ``ENV VAR`` called ``XENOBASE_CONFIG`` that points to the location of ``xenobase-config.groovy``::
+You will need to create two ``ENVIRONMENT VARIABLE`` called ``XENOBASE_CONFIG_LOCATION`` and ``XENOBASE_DATASOURCE_LOCATION`` that will point to the location of ``xenobase-config.groovy`` and  ``xenobase-config.groovy`` respectively. One way to do this is to add the following lines to your ``~/.bashrc``::
 
-    $ XENOBASE_CONFIG=/path/to/xenobase-config.groovy
+    $ XENOBASE_CONFIG_LOCATION=/path/to/xenobase-config.groovy
+    $ XENOBASE_DATASOURCE_LOCATION=/path/to/xenobase-datasource.groovy
 
  
