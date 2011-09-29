@@ -88,12 +88,12 @@ From the same FTP location as the pipeline releases (ftp:oicr) you can download 
 Web app releases are in war - *web application archive* - files, with the .war extension, e.g., xenobase-webapp-1.0.war. To install the XenoBase web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it::
 
     $ tar -xvf xenobase-webapp-X.Y.Z.tar.gz /tmp/
-    $ mv /tmp/xenobase-webpapp-X.Y.Z.war /var/lib/apache-6-tomcat/webapps/xenobase.war
+    $ mv /tmp/xenobase-webpapp-X.Y.Z.war /var/lib/apache-tomcat-6/webapps/xenobase.war
 
 Next you should move the xenobase configuration files. For now lets put them in the same folder as the war file::
 
-    $ mv /tmp/xenobase-config.groovy /var/lib/apache-6-tomcat/webapps/
-    $ mv /tmp/xenobase-datasource.groovy /var/lib/apache-6-tomcat/webapps/ 
+    $ mv /tmp/xenobase-config.groovy /var/lib/apache-tomcat-6/webapps/
+    $ mv /tmp/xenobase-datasource.groovy /var/lib/apache-tomcat-6/webapps/ 
 
 Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``XENOBASE_CONFIG_LOCATION`` and ``XENOBASE_DATASOURCE_LOCATION`` that will point to the location of ``xenobase-config.groovy`` and  ``xenobase-config.groovy`` respectively:: 
 
