@@ -3,19 +3,42 @@ Tutorial
 This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed XenoBase by following the instructions giving our [[Installation Guide|Installation]]. For simplicity we will assume that all components are installed locally on your computer. If you have installed them separately simply replace ``localhost`` with your server address as needed.  
 
 
-Creating a User
----------------
-Using MongoDB
-~~~~~~~~~~~~~
-``create user``
-
-Using LDAP
-~~~~~~~~~~
-Set your LDAP server in ``xenobase-config.groovy``
-
 Using the Web App
 -----------------
 Head to http://localhost:8080/xenobase and log in to gain access to the web app.    
+
+Logging In
+~~~~~~~~~~
+log in with admin/admin
+click your username at the top right
+change the password
+Add a new user and give them admin access by following the steps outlined below
+
+LDAP
+````
+If you are using LDAP make sure you are in the xenobase group.
+Admin should be in the xenobase_admin group or given admin access directly through XenoBase by follwoing the steps below.
+
+Adding a New User
+~~~~~~~~~~~~~~~~~
+Click admin tab
+Create new user
+Enter username/email
+Click on the new users name in teh users table
+Click admin checkbox
+Save changes
+Logout 
+Login as new user
+
+Deleting 'Admin' user
+`````````````````````
+There is no interface for deleting users at the moment, but if you want to remove access for the default admin user, go the page ``/user/show/admin`` with another admin-level user and deselect both ``Admin`` and ``Enabled`` options, then save changes. 
+You can delete the user directly from the DB by enter the following commands into the mongoDB console::
+
+    $ mongo xenobase
+    >>username = ""
+    >>id = db.user.find(...)
+    >>db.user.remove(...)
 
 Adding a Project
 ~~~~~~~~~~~~~~~~
