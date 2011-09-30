@@ -6,15 +6,28 @@ On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.t
 
 XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
 
+Dependencies
+------------
+- MongoDb_ - Scalable, high-performance, open source, document-oriented database. 
+- `Apache Tomcat`_ - Needed to run the XenoBase web application
+- Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
+- SamTools_
+- Picard_
+
+.. _MongoDB: http://www.mongodb.org/
+.. _Apache Tomcat: http://tomcat.apache.org/ 
+.. _Python: http://www.python.org/
+.. _SamTools: http://samtools.sourceforge.net/
+.. _Picard: http://picard.sourceforge.net/index.shtml
+
 Database
 --------
-To start running XenoBase you will need a working installation of MongoDB_ (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running::
+To start running XenoBase you will need a working installation of MongoDB (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running::
 
     $ mongod
 
 For full instructions on how to install MongoDB see their `Quick Start Guide <http://www.mongodb.org/display/DOCS/Quickstart>`_.
 
-.. _MongoDB: http://www.mongodb.org/
 
 Pipeline
 --------
@@ -24,13 +37,11 @@ Dependencies
 ~~~~~~~~~~~~
 In order to run XenoBase's pipeline, you will need to install the following dependencies:
 
-- Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
 - BioPython_ - Tools for biological computation.
 - PyMongo_ - Python module needed for working with MongoDB.
 - pysam_ -  Python module for reading and manipulating Samfiles.
 - bx-python_ - Python library and associated set of scripts to allow for rapid implementation of genome scale analyses.
 
-.. _Python: http://www.python.org
 .. _BioPython: http://biopython.org/wiki/Main_Page
 .. _PyMongo: http://api.mongodb.org/python/current/
 .. _pysam: http://code.google.com/p/pysam/
