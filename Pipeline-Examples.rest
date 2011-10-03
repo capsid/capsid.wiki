@@ -27,13 +27,29 @@ Gbloader
       -q, --quiet  Set logging output to WARNING
       -d, --debug  Set logging output to DEBUG
 
-Loading Genomes from .gbff
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-loading new stuff
+Loading Genomes
+~~~~~~~~~~~~~~~
+The ``gbloader`` will load genomes and their features (genes, cds) found in a **.gbff** file::
 
-Loading Genomes that already exist in MongoDB
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-loading aold stuff
+    $ xenobase gbloader adeno_virus.gbff
+    16:06:20 Scanning GenBank File adeno_viruses.gbff
+    16:06:20 Getting list of Genomes from the Database
+    16:06:20 Adding Genomes...
+    16:06:20 31 Genomes found, 31 new Genomes added.
+    16:06:20 Adding Features...
+    16:06:20 1594 Features added successfully!
+    16:06:20 Adding Sequences...
+    16:06:20 31 Sequences added successfully!
+
+If a genome with the same **gi** already exists in the database it will not be loaded again::
+
+    $ xenobase gbloader adeno_virus.gbff
+    16:06:20 Scanning GenBank File adeno_viruses.gbff
+    16:06:20 Getting list of Genomes from the Database
+    16:06:20 Adding Genomes...
+    16:06:20 31 Genomes found, 0 new Genomes added.
+    16:06:20 No Features found.
+    16:06:20 No Sequences found.
 
 Fasta
 -----
@@ -58,9 +74,21 @@ Fasta
       --taxonomy T [T ...]  List of taxonomy descriptors
       --output F            Path of the created fasta file [./genomes.fa]
 
-Output specific Genomes
-~~~~~~~~~~~~~~~~~~~~~~~
-query
+Creating a Fasta file
+~~~~~~~~~~~~~~~~~~~~~
+By default the created fasta file will include all non-human genomes::
+   
+    $ xenobase fasta                                                                                                                                
+    16:17:01 Found 31 genomes
+    16:17:01 Output genomes in Fasta format...
+    16:17:01 Done.
+
+You can narrow the search by specifying *taxonomy* or *organism*::
+
+    $ xenobase fasta --organism 'Human adenovirus 19'                                                                                                                                
+    16:17:01 Found 1 genomes
+    16:17:01 Output genomes in Fasta format...
+    16:17:01 Done.
 
 Subtraction
 -----------
