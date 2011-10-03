@@ -67,7 +67,6 @@ Subtraction
 ::
 
     $ xenobase subtraction -h
-
     usage: xenobase subtraction [-h] [--lookup_method M M] [--lookup_file F F]
                                 [--lookup_column C C] [--lookup_separator S S]
                                 [--fetch_unmapped | --fetch_only_unmapped]
@@ -109,8 +108,8 @@ words
 Statistics
 ----------
 ::
-    xenobase statistics -h
 
+    $ xenobase statistics -h
     usage: xenobase statistics [-h] [-q | -d] P [P ...]
 
     Statistics
