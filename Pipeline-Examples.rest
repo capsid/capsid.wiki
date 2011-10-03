@@ -7,6 +7,33 @@ Run pipeline without bash alias::
     With
     $ /path/to/xenobase/bin/xenobase
 
+Configure
+---------
+::
+
+    $ xenobase configure -h
+    usage: xenobase configure [-h] [--host h] [--port p] [--database db]
+                          [--username user] [--password pass] [-q | -d]
+
+    XenoBase Configuration
+
+    Example
+	    xenobase configure
+
+    optional arguments:
+      -h, --help       show this help message and exit
+      -q, --quiet      Set logging output to ERROR
+      -d, --debug      Set logging output to DEBUG
+
+    MongoDB Settings:
+      Values set through the commandline will not be prompted for during setup
+
+      --host h         MongoDB Server address
+      --port p         Port used to connect to MongoDB
+      --database db    Database name used for XenoBase
+      --username user  Set Username if needed
+      --password pass  Set Password
+
 Gbloader
 --------
 ::
