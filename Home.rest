@@ -4,4 +4,4 @@ Welcome to the xenobase wiki!
 
 - [[Installation|Installation]]
 - [[Tutorial|Tutorial]]
-- [[Examples|Examples]]
+- [[Pipeline Examples|Pipeline Examples]]
