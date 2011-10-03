@@ -1,9 +1,8 @@
 Tutorial
 ========
-This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed XenoBase by following the instructions giving our [[Installation Guide|Installation]]. For simplicity we will assume that all components are installed locally on your computer. If you have installed them separately simply replace ``localhost`` with your server address as needed.  
+This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed XenoBase by following the instructions giving our [[Installation Guide|Installation]]. For simplicity we will assume that all components are installed locally on your computer, if you have installed on separate computers simply replace ``localhost`` with your server's address as needed.  
 
-
-Using the Web App
+Starting the Web App
 -----------------
 Head to http://localhost:8080/xenobase and log in to gain access to the web app.    
 
@@ -21,7 +20,7 @@ If you are using LDAP make sure you are in the xenobase group. Admins should be 
 
 Adding a New User
 ~~~~~~~~~~~~~~~~~
-If you want user-access-control, you can add users to the XenoBase database. You update access control - *but NOT passwords* - even if you are using LDAP as your log in server:
+If you want user-access-control, you can add users to the XenoBase database:
  
 - Click admin tab
 - Create new user
@@ -88,6 +87,7 @@ Now that we have our project setup we can enter data using the pipeline.
 
 Running the Pipeline
 --------------------
+For a detailed look at using the Pipeline, see our [[Examples|Examples]]
 Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for XenoBase and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server::
 
     $ xenobase configure
@@ -109,23 +109,28 @@ Make sure you have the address right and that MongoDB is running and accepting c
 
 Adding Genomes
 ~~~~~~~~~~~~~~
-Add Genomes using GenBank files::
+Use the ``gbloader`` to add Genomes and their features to the Database::
 
     $ xenobase gbloader gb1.gbff gb2.gbff
 
+Creating a Fasta file
+~~~~~~~~~~~~~~~~~~~~~
+If you want, you can now output the Genomes in ``fasta`` format::
+
+    $ xenobase fasta 
+
 Adding Data from Bam Files
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
-Add Genomes using GenBank files::
+Run the ``subtraction`` on Xeno and Human Bam files using the alignment name we created in the webapp::
 
     $ xenobase subtraction virus.bam human.bam myAlign
 
 Calculating the Statistics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
-Stats:
+Calculate the statistics of your data by running ``statistics`` on your project::
 
     $ xenobase statistics testproject
 
-
-w: check out
-
- 
+Viewing your Data
+-----------------
+Return to http://localhost:8080/xenobase to view the results of the pipeline.
