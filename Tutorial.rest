@@ -9,36 +9,44 @@ Head to http://localhost:8080/xenobase and log in to gain access to the web app.
 
 Logging In
 ~~~~~~~~~~
-log in with admin/admin
-click your username at the top right
-change the password
-Add a new user and give them admin access by following the steps outlined below
+If you are logging in for the first time, and not using LDAP, you will need to log in as *admin*:
+
+- log in with the credentials: **u** admin **p** admin
+- click your username at the top right
+- change the password
 
 LDAP
 ````
-If you are using LDAP make sure you are in the xenobase group.
-Admin should be in the xenobase_admin group or given admin access directly through XenoBase by follwoing the steps below.
+If you are using LDAP make sure you are in the xenobase group. Admins should be in the xenobase_admin group or given admin access directly through XenoBase.
 
 Adding a New User
 ~~~~~~~~~~~~~~~~~
-Click admin tab
-Create new user
-Enter username/email
-Click on the new users name in teh users table
-Click admin checkbox
-Save changes
-Logout 
-Login as new user
+If you want user-access-control, you can add users to the XenoBase database. You update access control - *but NOT passwords* - even if you are using LDAP as your log in server:
+ 
+- Click admin tab
+- Create new user
+- Enter username/email
+- Click on the new users name in teh users table
+- Click admin checkbox
+- Save changes
 
-Deleting 'Admin' user
-`````````````````````
-There is no interface for deleting users at the moment, but if you want to remove access for the default admin user, go the page ``/user/show/admin`` with another admin-level user and deselect both ``Admin`` and ``Enabled`` options, then save changes. 
+Deleting a User
+~~~~~~~~~~~~~~~~~~~~~
+There is no interface for deleting users at the moment, but to remove a user's access:
+
+- Log in as an admin-level user
+- Click on the admin tab
+- Select the user from the list  
+- deselect both Admin and Enabled options, 
+- save changes. 
+
 You can delete the user directly from the DB by enter the following commands into the mongoDB console::
 
     $ mongo xenobase
-    >>username = ""
-    >>id = db.user.find(...)
-    >>db.user.remove(...)
+    >>username = "username_to_delete"
+    >>id = db.user.findOne({username:username}, {_id:1})
+    >>db.user.remove({_id:id})
+    >>db.userRole.remove({userId:id})
 
 Adding a Project
 ~~~~~~~~~~~~~~~~
@@ -49,7 +57,7 @@ Click ``Add project`` and enter the following project details::
     Description: Just for testing
     wikiLink: '' 
 
-After submitting you will be taken to the project's details page. From here you can .. ... .. add a sample.
+After submitting you will be taken to the project's details page. From here you can look at your projects details and add a sample.
 
 Adding a Sample
 ~~~~~~~~~~~~~~~
@@ -63,7 +71,7 @@ Click ``Add sample`` and enter the following project details::
     Source: C
     Role: CASE
 
-After submitting the sample should show up in the project's ``Samples`` tab. Click on the samples name to view the Samples's details page. From here you can .. ... .. add an alignment.
+After submitting the sample should show up in the project's ``Samples`` tab. Click on the samples name to view the Samples's details page. From here you can add a new alignment for the Sample.
 
 Add Alignment
 ~~~~~~~~~~~~~
@@ -80,13 +88,24 @@ Now that we have our project setup we can enter data using the pipeline.
 
 Running the Pipeline
 --------------------
-Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for XenoBase and setup MongoDB with the required indexes and javascript functions::
+Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for XenoBase and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server::
 
     $ xenobase configure
-    Setting up MongoDB...
+    Please enter the settings for your MongoDB server:
+    Host [localhost]: 
+    Port [27017]: 
+    Database [xenobase]: 
+    Username [xenobase]: 
+    Password: 
     Adding Indices...
     Adding JavaScript...
     Done!
+
+If XenoBase cannot find your MongoDB server, you will recieve an error similar to this:
+
+    AutoReconnect: could not connect to localhost:27017: [Errno 111] Connection refused
+
+Make sure you have the address right and that MongoDB is running and accepting connections.
 
 Adding Genomes
 ~~~~~~~~~~~~~~
