@@ -76,18 +76,19 @@ Add Alignment
 ~~~~~~~~~~~~~
 Click ``Add alignment`` and enter the following project details::
 
-    aligner: 
-    name:
-    platform: 
-    type:
-    input file: 
-    output file:
+    aligner: novalign
+    name: myAlign
+    platform: Illumina
+    type: WT
+    input file: in.cfasta 
+    output file: out.bam
 
 Now that we have our project setup we can enter data using the pipeline. 
 
 Running the Pipeline
 --------------------
 For a detailed look at using the Pipeline, see our [[Examples|Examples]]
+
 Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for XenoBase and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server::
 
     $ xenobase configure
