@@ -1,6 +1,6 @@
 Pipeline Examples
 =================
-Run pipeline with bash alias::
+Run pipeline without bash alias::
 
     Replace 
     $ xenobase
