@@ -10,7 +10,7 @@ Configure
 
     $ xenobase configure -h
     usage: xenobase configure [-h] [--host h] [--port p] [--database db]
-                          [--username user] [--password pass] [-q | -d]
+                              [--username user] [--password pass] [-q | -d]
 
     XenoBase Configuration
 
