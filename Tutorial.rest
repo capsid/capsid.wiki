@@ -51,9 +51,9 @@ Adding a Project
 ~~~~~~~~~~~~~~~~
 Click ``Add project`` and enter the following project details::
 
-    Name: Test Project
-    Label: testproject
-    Description: Just for testing
+    Name: Simulated
+    Label: simu
+    Description: Simulated DataSet
     wikiLink: '' 
 
 After submitting you will be taken to the project's details page. From here you can look at your projects details and add a sample.
@@ -62,28 +62,28 @@ Adding a Sample
 ~~~~~~~~~~~~~~~
 There are two ways to add a sample: either from your project's details page or the sample overview page. First we will add a sample from within our project:
 
-Click ``Add sample`` and enter the following project details::
+Click ``Add sample`` and enter the following details::
 
-    Name: Test Sample
-    Description: Test sample for testing
-    Cancer: Ovarian
-    Source: C
+    Name: SIMU0001
+    Description: Simulated Sample
+    Cancer: simulated
+    Source: P
     Role: CASE
 
-After submitting the sample should show up in the project's ``Samples`` tab. Click on the samples name to view the Samples's details page. From here you can add a new alignment for the Sample.
+After submitting the sample should show up in the project's ``Samples`` tab. Click on the sample's name to view the details page. From here you can add a new alignment for the sample.
 
 Add Alignment
 ~~~~~~~~~~~~~
-Click ``Add alignment`` and enter the following project details::
+Click ``Add alignment`` and enter the following details::
 
-    aligner: novalign
-    name: myAlign
+    name: simulated
+    aligner: aligner
     platform: Illumina
     type: WT
-    input file: in.cfasta 
-    output file: out.bam
+    input file: infile 
+    output file: outfile
 
-Now that we have our project setup we can enter data using the pipeline. 
+Now that we have our project setup, we can enter data using the pipeline. 
 
 Running the Pipeline
 --------------------
@@ -115,7 +115,7 @@ If XenoBase cannot find your MongoDB server, you will recieve an error similar t
 
 Make sure you have the address right and that MongoDB is running and accepting connections.
 
-You can find the created files in your ``~/.xenobase`` folder.
+You can find the created log and configuration files in your ``~/.xenobase`` folder.
 
 Adding Genomes
 ~~~~~~~~~~~~~~
@@ -148,7 +148,7 @@ Adding Data from Bam Files
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 Run the ``subtraction`` on Xeno and Human Bam files using the alignment name we created in the webapp::
     
-    $ xenobase subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam myAlign --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
+    $ xenobase subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam simulated --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
     16:38:18 Finding mapped alignments in the Xeno BAM file...
     16:38:18 Scanning Xeno BAM file...
     16:38:33 Updating database for reads that hit a gene...
@@ -166,7 +166,9 @@ Calculating the Statistics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 Calculate the statistics of your data by running ``statistics`` on your project::
 
-    $ xenobase statistics testproject
+    $ xenobase statistics simu
+    16:42:18 Calculating the statistics for Simulated
+    16:42:36 Updating Genome collection to show which samples hit the genome...
 
 Viewing your Data
 -----------------
