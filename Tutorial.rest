@@ -89,6 +89,13 @@ Running the Pipeline
 --------------------
 For a detailed look at using the Pipeline, see our [[Examples|Examples]]
 
+Download Simulated Data
+~~~~~~~~~~~~~~~~~~~~~~~
+You can download the simulated data used in this tutorial for `here <dropbox>`_ or by entering the following commands in your terminal::
+
+   $ wget dropbox
+   $ tar -xvf ~/xenobase-demo
+
 Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for XenoBase and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server::
 
     $ xenobase configure
@@ -108,17 +115,34 @@ If XenoBase cannot find your MongoDB server, you will recieve an error similar t
 
 Make sure you have the address right and that MongoDB is running and accepting connections.
 
+You can find the created files in your ``~/.xenobase`` folder.
+
 Adding Genomes
 ~~~~~~~~~~~~~~
+Download the viral RefSeq release from NCBI and extract to a folder::
+
+    $ cd ~/xenobase
+    $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
+    $ gunzip viral.1.genomic.gbff.gz
+
 Use the ``gbloader`` to add Genomes and their features to the Database::
 
-    $ xenobase gbloader gb1.gbff gb2.gbff
+    $ xenobase gbloader viral.1.genomic.gbff
+    16:16:44 Scanning GenBank File viral.1.genomic.gbff
+    16:16:44 Getting list of Genomes from the Database
+    16:17:31 Adding Genomes...
+    16:17:33 3959 Genomes found, 3959 new Genomes added.
+    16:17:33 Adding Features...
+    16:17:45 190804 Features added successfully!
+    16:17:45 Adding Sequences...
+    16:18:03 3959 Sequences added successfully!
+
 
 Creating a Fasta file
 ~~~~~~~~~~~~~~~~~~~~~
-If you want, you can now output the Genomes in ``fasta`` format::
+If you want, you can now output the Genomes in ``fasta`` format. You do not need to do this step to complete the tutorial::
 
-    $ xenobase fasta 
+    $ xenobase fasta
 
 Adding Data from Bam Files
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
