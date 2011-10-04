@@ -147,8 +147,20 @@ If you want, you can now output the Genomes in ``fasta`` format. You do not need
 Adding Data from Bam Files
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 Run the ``subtraction`` on Xeno and Human Bam files using the alignment name we created in the webapp::
-
-    $ xenobase subtraction virus.bam human.bam myAlign
+    
+    $ xenobase subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam myAlign --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
+    16:38:18 Finding mapped alignments in the Xeno BAM file...
+    16:38:18 Scanning Xeno BAM file...
+    16:38:33 Updating database for reads that hit a gene...
+    16:38:33 Finding mapped/unmapped alignments in the Human BAM file...
+    16:38:33 Scanning Human BAM file...
+    16:38:58 Updating database for reads that map in both Xeno and Human...
+    16:38:58 Total mapped alignments found in Xeno BAM file: 142428
+    16:38:58 Total mapped alignments found in Human BAM file: 142428
+    16:38:58 Total mapped alignments added to database: 284856
+    16:38:58 Xeno reads that hit a gene ("mapsGene":1): 16991
+    16:38:58 Reads that map in Xeno and Human: 17499
+    16:38:58 Intersecting unmapped alignments added to database: 0
 
 Calculating the Statistics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
