@@ -2,7 +2,7 @@ Examples
 ========
 Pipeline Examples
 #################
-To run the pipeline directly, without using the bash alias, simply replace ``xenobase`` with ``/path/to/xenobase/bin/xenobase`` and the following examples. This might be useful if you are running the pipeline on a cluster.
+To run the pipeline directly, without using the bash alias, simply replace ``xenobase`` with ``/path/to/xenobase/bin/xenobase`` in the following examples. This might be useful if you are running the pipeline on a cluster.
 
 Configure
 ---------
