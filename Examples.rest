@@ -1,5 +1,7 @@
+Examples
+========
 Pipeline Examples
-=================
+#################
 To run the pipeline directly, without using the bash alias, simply replace ``xenobase`` with ``/path/to/xenobase/bin/xenobase`` and the following examples. This might be useful if you are running the pipeline on a cluster.
 
 Configure
@@ -28,6 +30,12 @@ Configure
       --database db    Database name used for XenoBase
       --username user  Set Username if needed
       --password pass  Set Password
+
+Adding params on the command line
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+If you want to automate the configuration you can add the parameters directly to the command line::
+
+    $ xenobase configure --host localhost --port 27010 --database xenobase --username xenobase --password xenobase
 
 Gbloader
 --------
