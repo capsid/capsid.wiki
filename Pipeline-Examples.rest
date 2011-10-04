@@ -1,11 +1,6 @@
 Pipeline Examples
 =================
-Run pipeline without bash alias::
-
-    Replace 
-    $ xenobase
-    With
-    $ /path/to/xenobase/bin/xenobase
+To run the pipeline directly, without using the bash alias, simply replace ``xenobase`` with ``/path/to/xenobase/bin/xenobase`` and the following examples. This might be useful if you are running the pipeline on a cluster.
 
 Configure
 ---------
@@ -156,9 +151,23 @@ Subtraction
       --lookup_separator S S
                             Separator values - escape using a backslash(\)
 
-bam file stuff
-~~~~~~~~~~~~~~
-words
+Subtracting BAM files with Fasta header
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+::
+
+    $ xenobase subtraction xeno.bam human.bam align --lookup_method fasta fasta
+
+Subtracting BAM files with custom headers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+::
+
+    $ xenobase subtraction xeno.bam human.bam align --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession --lookup_separator \; \;
+
+Subtracting BAM files with different headers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+::
+
+    $ xenobase subtraction xeno.bam human.bam align --lookup_method fasta custom --lookup_file None lookup.csv --lookup_column None accession --lookup_separator None \;
 
 Statistics
 ----------
