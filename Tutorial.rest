@@ -102,7 +102,7 @@ Since this is the first time running the pipeline you should run the ``configure
     Adding JavaScript...
     Done!
 
-If XenoBase cannot find your MongoDB server, you will recieve an error similar to this:
+If XenoBase cannot find your MongoDB server, you will recieve an error similar to this::
 
     AutoReconnect: could not connect to localhost:27017: [Errno 111] Connection refused
 
