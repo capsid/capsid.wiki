@@ -1,9 +1,9 @@
 Tutorial
 ========
-This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed XenoBase by following the instructions giving our [[Installation Guide|Installation]]. For simplicity we will assume that all components are installed locally on your computer, if you have installed on separate computers simply replace ``localhost`` with your server's address as needed.  
+This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed XenoBase by following the instructions given in our [[Installation Guide|Installation]]. For simplicity, we will assume that all components are installed locally on your computer. If you have installed on separate computers simply replace ``localhost`` with your server's address as needed.  
 
 Starting the Web App
------------------
+--------------------
 Head to http://localhost:8080/xenobase and log in to gain access to the web app.    
 
 Logging In
@@ -25,8 +25,8 @@ If you want user-access-control, you can add users to the XenoBase database:
 - Click admin tab
 - Create new user
 - Enter username/email
-- Click on the new users name in teh users table
-- Click admin checkbox
+- Select the user from the users table
+- Give the user admin access
 - Save changes
 
 Deleting a User
@@ -42,10 +42,10 @@ There is no interface for deleting users at the moment, but to remove a user's a
 You can delete the user directly from the DB by enter the following commands into the mongoDB console::
 
     $ mongo xenobase
-    >>username = "username_to_delete"
-    >>id = db.user.findOne({username:username}, {_id:1})
-    >>db.user.remove({_id:id})
-    >>db.userRole.remove({userId:id})
+    >> username = "username_to_delete"
+    >> id = db.user.findOne({username:username}, {_id:1})._id
+    >> db.user.remove({_id:id})
+    >> db.userRole.remove({userId:id})
 
 Adding a Project
 ~~~~~~~~~~~~~~~~
