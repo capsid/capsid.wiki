@@ -1,28 +1,25 @@
-Installing on Ubuntu
-====================
 These instructions are for Ubuntu 10.04+. You will need to make sure that your username is on the sudo authorized list located at ``/etc/sudoers``.
 
-Installing Python Modules
--------------------------
+## Installing Python Modules
 The recommended way of installing Python modules is through pip_. To do that we will need to run the following commands:
 
-Ubuntu 10.04::
+Ubuntu 10.04:
 
     $ sudo apt-get python python-dev
     $ sudo easy_install pip
     $ sudo pip install --upgrade pip
 
-Ubuntu 10.10+::
+Ubuntu 10.10+:
 
     $ sudo apt-get python python-pip
     $ sudo pip install --upgrade pip
 
 .. _pip: http://pypi.python.org/pypi/pip
 
-After that we will need to install the dependencies of the modules we are going to use::
+After that we will need to install the dependencies of the modules we are going to use:
   
     $ sudo pip install numpy Cython
 
-And finally we can install the pipeline's dependencies:: 
+And finally we can install the pipeline's dependencies: 
 
     $ sudo pip install biopython pymongo pysam bx-python
