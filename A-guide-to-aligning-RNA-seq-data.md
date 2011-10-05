@@ -45,7 +45,9 @@ The human reference genome can be downloaded from http://hgdownload.cse.ucsc.edu
 In order to make the human genome more complete a human splice junction library can be built using the Useq set of tools as explained below:
 
 1) Download Useq from http://useq.sourceforge.net/ unpack and install
+
 2) Download the gene information file from http://hgdownload.cse.ucsc.edu/goldenPath/hg19/database/knownGene.txt.gz    
+
 3) Produce a fasta file with junction information (i.e. junctions_hg.fa) using Useq:
 
 $ java -jar /PATH_TO_USEQ/USeq_7.8.3/Apps/MakeSpliceJunctionFasta -s 100 -f /PATH_TO_HUMAN_GENOME/ -u /PATH_TO_HUMAN_GENES/knownGene.txt -r /PATH_TO_HUMAN_GENOME/junctions_hg.fa
