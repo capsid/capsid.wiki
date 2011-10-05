@@ -1,13 +1,6 @@
-Examples
-========
-Pipeline Examples
-#################
-To run the pipeline directly, without using the bash alias, simply replace ``capsid`` with ``/path/to/capsid/bin/capsid`` in the following examples. This might be useful if you are running the pipeline on a cluster.
+To run the pipeline directly, without using the bash alias, simply replace ``capsid`` with ``/PATH_TO_CAPSID/bin/capsid`` in the following examples. This might be useful if you are running the pipeline on a cluster.
 
-Configure
----------
-::
-
+### Configure
     $ capsid configure -h
     usage: capsid configure [-h] [--host h] [--port p] [--database db]
                               [--username user] [--password pass] [-q | -d]
@@ -31,16 +24,12 @@ Configure
       --username user  Set Username if needed
       --password pass  Set Password
 
-Adding params on the command line
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-If you want to automate the configuration you can add the parameters directly to the command line::
+#### Adding params on the command line
+If you want to automate the configuration you can add the parameters directly to the command line:
 
     $ capsid configure --host localhost --port 27010 --database capsid --username capsid --password capsid
 
-Gbloader
---------
-::
-
+### Gbloader
     $ capsid gbloader -h
     usage: capsid gbloader [-h] [-q | -d] F [F ...]
 
@@ -57,9 +46,8 @@ Gbloader
       -q, --quiet  Set logging output to WARNING
       -d, --debug  Set logging output to DEBUG
 
-Loading Genomes
-~~~~~~~~~~~~~~~
-The ``gbloader`` will load genomes and their features (genes, cds) found in a **.gbff** file::
+#### Loading Genomes
+The ``gbloader`` will load genomes and their features (genes, cds) found in a **.gbff** file:
 
     $ capsid gbloader adeno_virus.gbff
     16:06:20 Scanning GenBank File adeno_viruses.gbff
@@ -71,7 +59,7 @@ The ``gbloader`` will load genomes and their features (genes, cds) found in a **
     16:06:20 Adding Sequences...
     16:06:20 31 Sequences added successfully!
 
-If a genome with the same **gi** already exists in the database it will not be loaded again::
+If a genome with the same **gi** already exists in the database it will not be loaded again:
 
     $ capsid gbloader adeno_virus.gbff
     16:06:20 Scanning GenBank File adeno_viruses.gbff
@@ -81,10 +69,7 @@ If a genome with the same **gi** already exists in the database it will not be l
     16:06:20 No Features found.
     16:06:20 No Sequences found.
 
-Fasta
------
-::
-
+### Fasta
     $ capsid fasta -h
     usage: capsid fasta [-h] [--organism O [O ...]] [--taxonomy T [T ...]]
                           [--output F] [-q | -d]
@@ -104,26 +89,22 @@ Fasta
       --taxonomy T [T ...]  List of taxonomy descriptors
       --output F            Path of the created fasta file [./genomes.fa]
 
-Creating a Fasta file
-~~~~~~~~~~~~~~~~~~~~~
-By default the created fasta file will include all non-human genomes::
-   
-    $ capsid fasta                                                                                                                                
+#### Creating a Fasta file
+By default the created fasta file will include all non-human genomes:
+
+    $ capsid fasta                         
     16:17:01 Found 31 genomes
     16:17:01 Output genomes in Fasta format...
     16:17:01 Done.
 
-You can narrow the search by specifying *taxonomy* or *organism*::
+You can narrow the search by specifying *taxonomy* or *organism*:
 
-    $ capsid fasta --organism 'Human adenovirus 19'                                                                                                                                
+    $ capsid fasta --organism 'Human adenovirus 19'
     16:17:01 Found 1 genomes
     16:17:01 Output genomes in Fasta format...
     16:17:01 Done.
 
-Subtraction
------------
-::
-
+### Subtraction
     $ capsid subtraction -h
     usage: capsid subtraction [-h] [--lookup_method M M] [--lookup_file F F]
                                 [--lookup_column C C] [--lookup_separator S S]
@@ -159,28 +140,16 @@ Subtraction
       --lookup_separator S S
                             Separator values - escape using a backslash(\)
 
-Subtracting BAM files with Fasta header
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-::
-
+#### Subtracting BAM files with Fasta header
     $ capsid subtraction xeno.bam human.bam align --lookup_method fasta fasta
 
-Subtracting BAM files with custom headers
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-::
-
+#### Subtracting BAM files with custom headers
     $ capsid subtraction xeno.bam human.bam align --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession --lookup_separator \; \;
 
-Subtracting BAM files with different headers
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-::
-
+#### Subtracting BAM files with different headers
     $ capsid subtraction xeno.bam human.bam align --lookup_method fasta custom --lookup_file None lookup.csv --lookup_column None accession --lookup_separator None \;
 
-Statistics
-----------
-::
-
+### Statistics
     $ capsid statistics -h
     usage: capsid statistics [-h] [-q | -d] P [P ...]
 
@@ -199,8 +168,5 @@ Statistics
 
       P            Project Label from Database
 
-Statistics for multiple projects
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-::
-    
+#### Statistics for multiple projects
     $ capsid statistics project1 project2
