@@ -1,6 +1,6 @@
-XenoBase Wiki
+CaPSID Wiki
 =============
-Welcome to the xenobase wiki!
+Welcome to the CaPSID wiki!
 
 - [[Installation|Installation]]
 - [[Tutorial|Tutorial]]
