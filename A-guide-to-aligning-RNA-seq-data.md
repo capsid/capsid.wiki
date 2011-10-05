@@ -50,7 +50,10 @@ In order to make the human genome more complete a human splice junction library 
 
 3) Produce a fasta file with junction information (i.e. junctions_hg.fa) using Useq:
 
-$ java -jar /PATH_TO_USEQ/USeq_7.8.3/Apps/MakeSpliceJunctionFasta -s 100 -f /PATH_TO_HUMAN_GENOME/ -u /PATH_TO_HUMAN_GENES/knownGene.txt -r /PATH_TO_HUMAN_GENOME/junctions_hg.fa
+$ java -jar /PATH_TO_USEQ/USeq_7.8.3/Apps/MakeSpliceJunctionFasta -s 64 -f /PATH_TO_HUMAN_GENOME/ -u /PATH_TO_HUMAN_GENES/knownGene.txt -r /PATH_TO_HUMAN_GENOME/junctions_hg.fa
+
+Note the -s parameter which is set to one less than the read length. -s tells the
+algorithm how many bases to take on either side of the splice junction. 
 
 4) Combine the human reference genome fasta file with the junctions_hg.fa:
 
