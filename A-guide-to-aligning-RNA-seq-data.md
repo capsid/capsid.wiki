@@ -35,7 +35,7 @@ Novoalign will attempt to align short reads against a specified pre-built index 
 
 The non-human reference genome can be built using 'xenobase fasta' command (see Creating a Fasta file in https://github.com/xenobase/xenobase/wiki/Examples) that will create the 'genomes.fa' fasta file.
 
-$ xenobase fasta 
+$ xenobase fasta <br /> 
 $ mv genomes.fa /PATH_TO_PATHOGEN_GENOMES/
 
 ## Building a human reference genome
