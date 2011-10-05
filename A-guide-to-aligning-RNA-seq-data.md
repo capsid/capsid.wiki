@@ -17,7 +17,7 @@ $ head -n 8 complete_set.fq
 @SRR222175.1 HWI-EAS382:1:1:11:660 length=65
 CGTTTATGGTCGGAACTACGACGGTATCTGATCGTCTGCGAACCCCCGCGTTCCGTCCTTGATTA
 
-+SRR222175.1 HWI-EAS382:1:1:11:660 length=65
++SRR222175.1 HWI-EAS382:1:1:11:660 length=65<br /> 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 @SRR222175.2 HWI-EAS382:1:1:11:605 length=65
