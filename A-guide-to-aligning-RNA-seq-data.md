@@ -2,7 +2,9 @@ The purpose of this tutorial is to guide users from the raw fastq files produced
 
 ## FASTQ format
 
-The fastq format stores four lines of information for each read. The first line begins with a "@" character followed by a read identifier, the second line consists of basis called by the sequencer (an N in the sequence means that a call by the sequencer could not be made for that base), the third line starts with a '+' character usually followed by a read identifier, the fourth line contains quality scores (or Q scores) for each base call. Each sequencer might have its own definition of quality scores, usually quality scores refer to Phred quality scores Q, which are logarithmically related to the base-calling error probabilities P (i.e P is the probability that the corresponding base call is incorrect) as shown in eq.1 belowQ = -10log_10(P) (1) 
+The fastq format stores four lines of information for each read. The first line begins with a "@" character followed by a read identifier, the second line consists of basis called by the sequencer (an N in the sequence means that a call by the sequencer could not be made for that base), the third line starts with a '+' character usually followed by a read identifier, the fourth line contains quality scores (or Q scores) for each base call. Each sequencer might have its own definition of quality scores, usually quality scores refer to Phred quality scores Q, which are logarithmically related to the base-calling error probabilities P (i.e P is the probability that the corresponding base call is incorrect) as shown in eq.1 below
+
+Q = -10log_10(P) (1) 
 
 In order to keep the size of FASTQ files small the Q score is rounded to the nearest integer and then converted to the ascii character corresponding to that integer, thus only ascii characters appear on the fourth line for each read in a FASTQ file.
 
