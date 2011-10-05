@@ -2,20 +2,20 @@ Examples
 ========
 Pipeline Examples
 #################
-To run the pipeline directly, without using the bash alias, simply replace ``xenobase`` with ``/path/to/xenobase/bin/xenobase`` in the following examples. This might be useful if you are running the pipeline on a cluster.
+To run the pipeline directly, without using the bash alias, simply replace ``capsid`` with ``/path/to/capsid/bin/capsid`` in the following examples. This might be useful if you are running the pipeline on a cluster.
 
 Configure
 ---------
 ::
 
-    $ xenobase configure -h
-    usage: xenobase configure [-h] [--host h] [--port p] [--database db]
+    $ capsid configure -h
+    usage: capsid configure [-h] [--host h] [--port p] [--database db]
                               [--username user] [--password pass] [-q | -d]
 
-    XenoBase Configuration
+    CaPSID Configuration
 
     Example
-	    xenobase configure
+	    capsid configure
 
     optional arguments:
       -h, --help       show this help message and exit
@@ -27,7 +27,7 @@ Configure
 
       --host h         MongoDB Server address
       --port p         Port used to connect to MongoDB
-      --database db    Database name used for XenoBase
+      --database db    Database name used for CaPSID
       --username user  Set Username if needed
       --password pass  Set Password
 
@@ -35,19 +35,19 @@ Adding params on the command line
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 If you want to automate the configuration you can add the parameters directly to the command line::
 
-    $ xenobase configure --host localhost --port 27010 --database xenobase --username xenobase --password xenobase
+    $ capsid configure --host localhost --port 27010 --database capsid --username capsid --password capsid
 
 Gbloader
 --------
 ::
 
-    $ xenobase gbloader -h
-    usage: xenobase gbloader [-h] [-q | -d] F [F ...]
+    $ capsid gbloader -h
+    usage: capsid gbloader [-h] [-q | -d] F [F ...]
 
     GenBank Loader
 
     Example:
-            xenobase gbloader gb1.gbff gb2.gbff
+            capsid gbloader gb1.gbff gb2.gbff
 
     positional arguments:
       F            List of GenBank files
@@ -61,7 +61,7 @@ Loading Genomes
 ~~~~~~~~~~~~~~~
 The ``gbloader`` will load genomes and their features (genes, cds) found in a **.gbff** file::
 
-    $ xenobase gbloader adeno_virus.gbff
+    $ capsid gbloader adeno_virus.gbff
     16:06:20 Scanning GenBank File adeno_viruses.gbff
     16:06:20 Getting list of Genomes from the Database
     16:06:20 Adding Genomes...
@@ -73,7 +73,7 @@ The ``gbloader`` will load genomes and their features (genes, cds) found in a **
 
 If a genome with the same **gi** already exists in the database it will not be loaded again::
 
-    $ xenobase gbloader adeno_virus.gbff
+    $ capsid gbloader adeno_virus.gbff
     16:06:20 Scanning GenBank File adeno_viruses.gbff
     16:06:20 Getting list of Genomes from the Database
     16:06:20 Adding Genomes...
@@ -85,14 +85,14 @@ Fasta
 -----
 ::
 
-    $ xenobase fasta -h
-    usage: xenobase fasta [-h] [--organism O [O ...]] [--taxonomy T [T ...]]
+    $ capsid fasta -h
+    usage: capsid fasta [-h] [--organism O [O ...]] [--taxonomy T [T ...]]
                           [--output F] [-q | -d]
     
     Generate Fasta File
     
     Example
-            xenobase fasta
+            capsid fasta
     
     optional arguments:
       -h, --help            show this help message and exit
@@ -108,14 +108,14 @@ Creating a Fasta file
 ~~~~~~~~~~~~~~~~~~~~~
 By default the created fasta file will include all non-human genomes::
    
-    $ xenobase fasta                                                                                                                                
+    $ capsid fasta                                                                                                                                
     16:17:01 Found 31 genomes
     16:17:01 Output genomes in Fasta format...
     16:17:01 Done.
 
 You can narrow the search by specifying *taxonomy* or *organism*::
 
-    $ xenobase fasta --organism 'Human adenovirus 19'                                                                                                                                
+    $ capsid fasta --organism 'Human adenovirus 19'                                                                                                                                
     16:17:01 Found 1 genomes
     16:17:01 Output genomes in Fasta format...
     16:17:01 Done.
@@ -124,8 +124,8 @@ Subtraction
 -----------
 ::
 
-    $ xenobase subtraction -h
-    usage: xenobase subtraction [-h] [--lookup_method M M] [--lookup_file F F]
+    $ capsid subtraction -h
+    usage: capsid subtraction [-h] [--lookup_method M M] [--lookup_file F F]
                                 [--lookup_column C C] [--lookup_separator S S]
                                 [--fetch_unmapped | --fetch_only_unmapped]
                                 [-q | -d]
@@ -134,7 +134,7 @@ Subtraction
     BAM Alignment Loader
     
     Example:
-            xenobase subtraction xeno_file.bam ref_file.bam alignmentName
+            capsid subtraction xeno_file.bam ref_file.bam alignmentName
     
     positional arguments:
       xeno                  Xeno BAM File
@@ -163,31 +163,31 @@ Subtracting BAM files with Fasta header
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ::
 
-    $ xenobase subtraction xeno.bam human.bam align --lookup_method fasta fasta
+    $ capsid subtraction xeno.bam human.bam align --lookup_method fasta fasta
 
 Subtracting BAM files with custom headers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ::
 
-    $ xenobase subtraction xeno.bam human.bam align --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession --lookup_separator \; \;
+    $ capsid subtraction xeno.bam human.bam align --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession --lookup_separator \; \;
 
 Subtracting BAM files with different headers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ::
 
-    $ xenobase subtraction xeno.bam human.bam align --lookup_method fasta custom --lookup_file None lookup.csv --lookup_column None accession --lookup_separator None \;
+    $ capsid subtraction xeno.bam human.bam align --lookup_method fasta custom --lookup_file None lookup.csv --lookup_column None accession --lookup_separator None \;
 
 Statistics
 ----------
 ::
 
-    $ xenobase statistics -h
-    usage: xenobase statistics [-h] [-q | -d] P [P ...]
+    $ capsid statistics -h
+    usage: capsid statistics [-h] [-q | -d] P [P ...]
 
     Statistics
 
     Example
-    	    xenobase statistics proj_label_one proj_label_two
+    	    capsid statistics proj_label_one proj_label_two
 
     optional arguments:
       -h, --help   show this help message and exit
@@ -203,4 +203,4 @@ Statistics for multiple projects
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ::
     
-    $ xenobase statistics project1 project2
+    $ capsid statistics project1 project2
