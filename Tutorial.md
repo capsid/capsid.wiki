@@ -1,25 +1,19 @@
-Tutorial
-========
 This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed CaPSID by following the instructions given in our [[Installation Guide|Installation]]. For simplicity, we will assume that all components are installed locally on your computer. If you have installed on separate computers simply replace ``localhost`` with your server's address as needed.  
 
-Starting the Web App
---------------------
+## Starting the Web App
 Head to http://localhost:8080/capsid and log in to gain access to the web app.    
 
-Logging In
-~~~~~~~~~~
+### Logging In
 If you are logging in for the first time, and not using LDAP, you will need to log in as *admin*:
 
 - log in with the credentials: **u** admin **p** admin
 - click your username at the top right
 - change the password
 
-LDAP
-````
+#### LDAP
 If you are using LDAP make sure you are in the capsid group. Admins should be in the capsid_admin group or given admin access directly through CaPSID.
 
-Adding a New User
-~~~~~~~~~~~~~~~~~
+### Adding a New User
 If you want user-access-control, you can add users to the CaPSID database:
  
 - Click admin tab
@@ -29,8 +23,7 @@ If you want user-access-control, you can add users to the CaPSID database:
 - Give the user admin access
 - Save changes
 
-Deleting a User
-~~~~~~~~~~~~~~~~~~~~~
+### Deleting a User
 There is no interface for deleting users at the moment, but to remove a user's access:
 
 - Log in as an admin-level user
@@ -39,7 +32,7 @@ There is no interface for deleting users at the moment, but to remove a user's a
 - deselect both Admin and Enabled options, 
 - save changes. 
 
-You can delete the user directly from the DB by enter the following commands into the mongoDB console::
+You can delete the user directly from the DB by enter the following commands into the mongoDB console:
 
     $ mongo capsid
     >> username = "username_to_delete"
@@ -47,9 +40,8 @@ You can delete the user directly from the DB by enter the following commands int
     >> db.user.remove({_id:id})
     >> db.userRole.remove({userId:id})
 
-Adding a Project
-~~~~~~~~~~~~~~~~
-Click ``Add project`` and enter the following project details::
+### Adding a Project
+Click ``Add project`` and enter the following project details:
 
     Name: Simulated
     Label: simu
@@ -58,11 +50,8 @@ Click ``Add project`` and enter the following project details::
 
 After submitting you will be taken to the project's details page. From here you can look at your projects details and add a sample.
 
-Adding a Sample
-~~~~~~~~~~~~~~~
-There are two ways to add a sample: either from your project's details page or the sample overview page. First we will add a sample from within our project:
-
-Click ``Add sample`` and enter the following details::
+### Adding a Sample
+There are two ways to add a sample: either from your project's details page or the sample overview page. Click ``Add sample`` and enter the following details:
 
     Name: SIMU0001
     Description: Simulated Sample
@@ -72,8 +61,7 @@ Click ``Add sample`` and enter the following details::
 
 After submitting the sample should show up in the project's ``Samples`` tab. Click on the sample's name to view the details page. From here you can add a new alignment for the sample.
 
-Add Alignment
-~~~~~~~~~~~~~
+### Add Alignment
 Click ``Add alignment`` and enter the following details::
 
     name: simulated
@@ -85,18 +73,16 @@ Click ``Add alignment`` and enter the following details::
 
 Now that we have our project setup, we can enter data using the pipeline. 
 
-Running the Pipeline
---------------------
+## Running the Pipeline
 For a detailed look at using the Pipeline, see our [[Examples|Examples]]
 
-Download Simulated Data
-~~~~~~~~~~~~~~~~~~~~~~~
-You can download the simulated data used in this tutorial for `here <dropbox>`_ or by entering the following commands in your terminal::
+### Download Simulated Data
+You can download the simulated data used in this tutorial for `here <dropbox>`_ or by entering the following commands in your terminal:
 
    $ wget dropbox
    $ tar -xvf ~/capsid-demo
 
-Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for CaPSID and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server::
+Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for CaPSID and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server:
 
     $ capsid configure
     Please enter the settings for your MongoDB server:
@@ -109,7 +95,7 @@ Since this is the first time running the pipeline you should run the ``configure
     Adding JavaScript...
     Done!
 
-If CaPSID cannot find your MongoDB server, you will recieve an error similar to this::
+If CaPSID cannot find your MongoDB server, you will recieve an error similar to this:
 
     AutoReconnect: could not connect to localhost:27017: [Errno 111] Connection refused
 
@@ -117,15 +103,14 @@ Make sure you have the address right and that MongoDB is running and accepting c
 
 You can find the created log and configuration files in your ``~/.capsid`` folder.
 
-Adding Genomes
-~~~~~~~~~~~~~~
-Download the viral RefSeq release from NCBI and extract to a folder::
+### Adding Genomes
+Download the viral RefSeq release from NCBI and extract to a folder:
 
     $ cd ~/capsid
     $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
     $ gunzip viral.1.genomic.gbff.gz
 
-Use the ``gbloader`` to add Genomes and their features to the Database::
+Use the ``gbloader`` to add Genomes and their features to the Database:
 
     $ capsid gbloader viral.1.genomic.gbff
     16:16:44 Scanning GenBank File viral.1.genomic.gbff
@@ -137,15 +122,12 @@ Use the ``gbloader`` to add Genomes and their features to the Database::
     16:17:45 Adding Sequences...
     16:18:03 3959 Sequences added successfully!
 
-
-Creating a Fasta file
-~~~~~~~~~~~~~~~~~~~~~
-If you want, you can now output the Genomes in ``fasta`` format. You do not need to do this step to complete the tutorial::
+### Creating a Fasta file
+If you want, you can now output the Genomes in ``fasta`` format. You do not need to do this step to complete the tutorial:
 
     $ capsid fasta
 
-Adding Data from Bam Files
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+### Adding Data from Bam Files
 Run the ``subtraction`` on Xeno and Human Bam files using the alignment name we created in the webapp::
     
     $ capsid subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam simulated --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
@@ -162,14 +144,12 @@ Run the ``subtraction`` on Xeno and Human Bam files using the alignment name we 
     16:38:58 Reads that map in Xeno and Human: 17499
     16:38:58 Intersecting unmapped alignments added to database: 0
 
-Calculating the Statistics
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-Calculate the statistics of your data by running ``statistics`` on your project::
+### Calculating the Statistics
+Calculate the statistics of your data by running ``statistics`` on your project:
 
     $ capsid statistics simu
     16:42:18 Calculating the statistics for Simulated
     16:42:36 Updating Genome collection to show which samples hit the genome...
 
-Viewing your Data
------------------
+## Viewing your Data
 Return to http://localhost:8080/capsid to view the results of the pipeline.
