@@ -1,15 +1,15 @@
 Installation
 ============
-XenoBase distributions are located at ftp://oicr. To install and run XenoBase you will need to download the pipeline and the web application. See the release notes for links to the latest version.
+CaPSID distributions are located at ftp://oicr. To install and run CaPSID you will need to download the pipeline and the web application. See the release notes for links to the latest version.
 
-On the FTP the pipeline releases use the naming scheme xenobase-pipeline-X.Y.Z.tar.gz where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called xenobase-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
+On the FTP the pipeline releases use the naming scheme capsid-pipeline-X.Y.Z.tar.gz where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called capsid-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
-XenoBase is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
+CaPSID is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
 
 Dependencies
 ------------
 - MongoDb_ - Scalable, high-performance, open source, document-oriented database. 
-- `Apache Tomcat`_ - Needed to run the XenoBase web application
+- `Apache Tomcat`_ - Needed to run the CaPSID web application
 - Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
 - SamTools_
 - Picard_
@@ -22,7 +22,7 @@ Dependencies
 
 Database
 --------
-To start running XenoBase you will need a working installation of MongoDB (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running::
+To start running CaPSID you will need a working installation of MongoDB (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running::
 
     $ mongod
 
@@ -31,11 +31,11 @@ For full instructions on how to install MongoDB see their `Quick Start Guide <ht
 
 Pipeline
 --------
-XenoBase's pipline is available as a package in the `Python Package Index <http://pypi.python.org/pypi/xenobase/>`_.
+CaPSID's pipline is available as a package in the `Python Package Index <http://pypi.python.org/pypi/capsid/>`_.
 
 Dependencies
 ~~~~~~~~~~~~
-In order to run XenoBase's pipeline, you will need to install the following dependencies:
+In order to run CaPSID's pipeline, you will need to install the following dependencies:
 
 - BioPython_ - Tools for biological computation.
 - PyMongo_ - Python module needed for working with MongoDB.
@@ -49,40 +49,40 @@ In order to run XenoBase's pipeline, you will need to install the following depe
 
 For more detailed instructions on how to install the dependencies, pick your operating system from this list:
 
-- [[Installing XenoBase dependencies on Ubuntu|Installing on Ubuntu]]
+- [[Installing CaPSID dependencies on Ubuntu|Installing on Ubuntu]]
 
 Installing with Pip
 ~~~~~~~~~~~~~~~~~~~
 Pip_ is the preferred installation method on platforms other than Windows::
 
-    $ sudo pip install xenobase  
+    $ sudo pip install capsid  
 
-To get a specific version of XenoBase::
+To get a specific version of CaPSID::
 
-    $ pip install xenobase==1.0
+    $ pip install capsid==1.0
 
 To upgrade using pip::
 
-    $ pip install --upgrade xenobase
+    $ pip install --upgrade capsid
 
 .. _Pip: http://www.pip-installer.org/en/latest/index.html
 
 Installing with easy_install
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-If you must install XenoBase using `setuptools <http://pypi.python.org/pypi/setuptools>`_ do::
+If you must install CaPSID using `setuptools <http://pypi.python.org/pypi/setuptools>`_ do::
     
-    $ easy_install xenobase
+    $ easy_install capsid
 
 To upgrade do::
 
-    $ easy_install -U xenobase
+    $ easy_install -U capsid
 
 Building from sources
 ~~~~~~~~~~~~~~~~~~~~~
 If you'd rather install directly from the source (i.e. to stay on the bleeding edge), check out the latest source from github::
 
-    $ git clone git://github.com/xenobase/xenobase-pipeline.git xenobase
-    $ cd xenobase
+    $ git clone git://github.com/capsid/capsid-pipeline.git capsid
+    $ cd capsid
     $ python setup.py install --user   # installs to your home directory -- requires Python >= 2.6
     or
     $ python setup.py build
@@ -90,26 +90,26 @@ If you'd rather install directly from the source (i.e. to stay on the bleeding e
 
 Web Application
 ---------------
-From the same FTP location as the pipeline releases (ftp:oicr) you can download the XenoBase web application. The web app is released as an archive with the following files::
+From the same FTP location as the pipeline releases (ftp:oicr) you can download the CaPSID web application. The web app is released as an archive with the following files::
 
-    xenobase-webapp-X.Y.Z.war    WAR file containing the web application
-    xenobase-config.groovy       Configuration file written in Groovy
-    xenobase-datasource.groovy   Data Sources file written in Groovy
+    capsid-webapp-X.Y.Z.war    WAR file containing the web application
+    capsid-config.groovy       Configuration file written in Groovy
+    capsid-datasource.groovy   Data Sources file written in Groovy
 
-Web app releases are in war - *web application archive* - files, with the .war extension, e.g., xenobase-webapp-1.0.war. To install the XenoBase web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it::
+Web app releases are in war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war. To install the CaPSID web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it::
 
-    $ tar -xvf xenobase-webapp-X.Y.Z.tar.gz /tmp/
-    $ mv /tmp/xenobase-webpapp-X.Y.Z.war /var/lib/apache-tomcat-6/webapps/xenobase.war
+    $ tar -xvf capsid-webapp-X.Y.Z.tar.gz /tmp/
+    $ mv /tmp/capsid-webpapp-X.Y.Z.war /var/lib/apache-tomcat-6/webapps/capsid.war
 
-Next you should move the xenobase configuration files. For now lets put them in the same folder as the war file::
+Next you should move the capsid configuration files. For now lets put them in the same folder as the war file::
 
-    $ mv /tmp/xenobase-config.groovy /var/lib/apache-tomcat-6/webapps/
-    $ mv /tmp/xenobase-datasource.groovy /var/lib/apache-tomcat-6/webapps/ 
+    $ mv /tmp/capsid-config.groovy /var/lib/apache-tomcat-6/webapps/
+    $ mv /tmp/capsid-datasource.groovy /var/lib/apache-tomcat-6/webapps/ 
 
-Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``XENOBASE_CONFIG_LOCATION`` and ``XENOBASE_DATASOURCE_LOCATION`` that will point to the location of ``xenobase-config.groovy`` and  ``xenobase-config.groovy`` respectively:: 
+Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG_LOCATION`` and ``CAPSID_DATASOURCE_LOCATION`` that will point to the location of ``capsid-config.groovy`` and  ``capsid-config.groovy`` respectively:: 
 
-    $ export XENOBASE_CONFIG_LOCATION=/var/lib/apache-6-tomcat/webapps/xenobase-config.groovy
-    $ export XENOBASE_DATASOURCE_LOCATION=/var/lib/apache-6-tomcat/webapps/xenobase-datasource.groovy
+    $ export CAPSID_CONFIG_LOCATION=/var/lib/apache-6-tomcat/webapps/capsid-config.groovy
+    $ export CAPSID_DATASOURCE_LOCATION=/var/lib/apache-6-tomcat/webapps/capsid-datasource.groovy
 
 You can add those lines to your ``~/.bashrc`` so they are automatically set when the server restarts.
 
@@ -117,7 +117,7 @@ Configuration
 ~~~~~~~~~~~~~
 LDAP
 ````
-You can connect to XenoBase using you LDAP server by uncommenting the following lines ``xenobase-config.groovy`` and using your LDAP settings::
+You can connect to CaPSID using you LDAP server by uncommenting the following lines ``capsid-config.groovy`` and using your LDAP settings::
 
     grails.plugins.springsecurity.ldap.context.anonymousReadOnly = true
     grails.plugins.springsecurity.ldap.context.server = 'ldap://'
@@ -132,10 +132,10 @@ See the spring-security-ldap_ documentation for more details.
 
 DataSource
 ``````````
-Point the XenoBase webapp to your MongoDB server by editing the following lines in ``xenobase-datasource.groovy``::
+Point the CaPSID webapp to your MongoDB server by editing the following lines in ``capsid-datasource.groovy``::
 
     grails.mongo.host = ""
-    grails.mongo.databaseName = "xenobase"
+    grails.mongo.databaseName = "capsid"
     // Comment username and password if your database doesn't have a login
     grails.mongo.username = ""
     grails.mongo.password = ""
@@ -150,4 +150,4 @@ You may need to restart Tomcat at this point::
     $ /etc/init.d/tomcat6 start
     Starting Tomcat 6 servlet engine: tomcat6.
 
-If Tomcat is running on your local computer you should be able to see XenoBase running at http://localhost:8080/xenobase
+If Tomcat is running on your local computer you should be able to see CaPSID running at http://localhost:8080/capsid
