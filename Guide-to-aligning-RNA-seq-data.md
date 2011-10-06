@@ -1,4 +1,3 @@
-## A guide to aligning RNA seq data
 The purpose of this tutorial is to guide users from the raw fastq files produced by the sequencer to obtaining aligned short reads in the SAM report format. In this tutorial we will consider Illumina single end reads although most of this tutorial applies to pair end reads as well. 
 
 ### FASTQ format
