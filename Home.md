@@ -1,4 +1,4 @@
-Welcome to the CaPSID wiki!
+Welcome to the CAPSID wiki!
 
 - [[Installation|Installation]]
 - [[Tutorial|Tutorial]]
