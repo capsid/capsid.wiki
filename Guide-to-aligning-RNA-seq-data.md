@@ -32,7 +32,7 @@ Novoalign will attempt to align short reads against a specified pre-built index 
 The non-human reference genome can be built using ``capsid fasta`` command (see Creating a Fasta file in https://github.com/capsid/capsid/wiki/Examples) that will create the ``genomes.fa`` fasta file:
 
     $ capsid fasta
-    $ mv genomes.fa PATH_TO_PATHOGEN_GENOMES
+    $ mv genomes.fa /PATH_TO_PATHOGEN_GENOMES/
 
 ### Building a human reference genome
 The human reference genome can be downloaded from http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/hg19.2bit then a utility program, twoBitToFa (available from the src tree), can be used to extract .fa file(s) from this file.  See also: http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/
@@ -56,19 +56,19 @@ algorithm how many bases to take on either side of the splice junction.
 
 ### Build a human reference index with novoalign using hg19_junctions.fa and novoalign's novoindex 
 
-    $ cd PATH_TO_HUMAN_GENOME
-    $ PATH_TO_NOVOALIGN/novoindex hg19_junctions.nix ./hg19_random_with_junctions.fa
+    $ cd /PATH_TO_HUMAN_GENOME
+    $ /PATH_TO_NOVOALIGN/novoindex hg19_junctions.nix ./hg19_random_with_junctions.fa
 
 ### Build a non-human reference index using genomes.fa and novoalign's novoindex
 
-    $ cd PATH_TO_PATHOGEN_GENOMES
-    $ PATH_TO_NOVOALIGN/novoindex genomes.nix genomes.fa
+    $ cd /PATH_TO_PATHOGEN_GENOMES
+    $ /PATH_TO_NOVOALIGN/novoindex genomes.nix genomes.fa
 
 ### Align the simulated short reads against a human reference using novoalign and set the output file to the SAM format
-    $ PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/complete_set.fq -o SAM -r Random 
+    $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/complete_set.fq -o SAM -r Random 
 
 ### Aligning the simulated short reads against the pathogen reference using novoalign and set the output file to the SAM format  
-    $ PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_PATHOGEN_GENOMES/genomes.nix -f /PATH_TO_SIMULATED_DATA/reads/complete_set.fq -o SAM **-r All**
+    $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_PATHOGEN_GENOMES/genomes.nix -f /PATH_TO_SIMULATED_DATA/reads/complete_set.fq -o SAM **-r All**
 
 Note that here we use **-r All** argument which tells novoalign to report all reads with multiple alignment locations
 
