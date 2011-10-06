@@ -11,7 +11,7 @@ If you are logging in for the first time, and not using LDAP, you will need to l
 - change the password
 
 #### LDAP
-If you are using LDAP make sure you are in the capsid group. Admins should be in the capsid_admin group or given admin access directly through CaPSID.
+If you are using LDAP make sure you are in the *capsid* group. Admins should be in the *capsid_admin* group or given admin access directly through CaPSID.
 
 ### Adding a New User
 If you want user-access-control, you can add users to the CaPSID database:
