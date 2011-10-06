@@ -1,12 +1,12 @@
-CaPSID distributions are located at ftp://oicr. To install and run CaPSID you will need to download the pipeline and the web application. See the release notes for links to the latest version.
+CAPSID distributions are located at ftp://oicr. To install and run CAPSID you will need to download the pipeline and the web application. See the release notes for links to the latest version.
 
 On the FTP the pipeline releases use the naming scheme capsid-pipeline-X.Y.Z.tar.gz where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called capsid-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
-CaPSID is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
+CAPSID is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
 
 ## Dependencies
 - MongoDb_ - Scalable, high-performance, open source, document-oriented database. 
-- `Apache Tomcat`_ - Needed to run the CaPSID web application
+- `Apache Tomcat`_ - Needed to run the CAPSID web application
 - Python_ - Python 2.6+ supported. No support for Python 3 at the moment.
 - SamTools_
 - Picard_
@@ -18,17 +18,17 @@ CaPSID is designed as three separate components: A database, a pipeline and a we
 .. _Picard: http://picard.sourceforge.net/index.shtml
 
 ## Database
-To start running CaPSID you will need a working installation of MongoDB (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running:
+To start running CAPSID you will need a working installation of MongoDB (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running:
 
     $ mongod
 
 For full instructions on how to install MongoDB see their `Quick Start Guide <http://www.mongodb.org/display/DOCS/Quickstart>`_.
 
 ## Pipeline
-CaPSID's pipline is available as a package in the `Python Package Index <http://pypi.python.org/pypi/capsid/>`_.
+CAPSID's pipline is available as a package in the `Python Package Index <http://pypi.python.org/pypi/capsid/>`_.
 
 ### Dependencies
-In order to run CaPSID's pipeline, you will need to install the following dependencies:
+In order to run CAPSID's pipeline, you will need to install the following dependencies:
 
 - BioPython_ - Tools for biological computation.
 - PyMongo_ - Python module needed for working with MongoDB.
@@ -42,14 +42,14 @@ In order to run CaPSID's pipeline, you will need to install the following depend
 
 For more detailed instructions on how to install the dependencies, pick your operating system from this list:
 
-- [[Installing CaPSID dependencies on Ubuntu|Installing on Ubuntu]]
+- [[Installing CAPSID dependencies on Ubuntu|Installing on Ubuntu]]
 
 ### Installing with Pip
 Pip_ is the preferred installation method on platforms other than Windows:
 
     $ sudo pip install capsid  
 
-To get a specific version of CaPSID:
+To get a specific version of CAPSID:
 
     $ pip install capsid==1.0
 
@@ -60,7 +60,7 @@ To upgrade using pip:
 .. _Pip: http://www.pip-installer.org/en/latest/index.html
 
 ### Installing with easy_install
-If you must install CaPSID using `setuptools <http://pypi.python.org/pypi/setuptools>`_ do:
+If you must install CAPSID using `setuptools <http://pypi.python.org/pypi/setuptools>`_ do:
     
     $ easy_install capsid
 
@@ -79,13 +79,13 @@ If you'd rather install directly from the source (i.e. to stay on the bleeding e
     $ sudo python setup.py install --prefix=/usr/local   # installs to /usr/local
 
 ### Web Application
-From the same FTP location as the pipeline releases (ftp:oicr) you can download the CaPSID web application. The web app is released as an archive with the following files:
+From the same FTP location as the pipeline releases (ftp:oicr) you can download the CAPSID web application. The web app is released as an archive with the following files:
 
     capsid-webapp-X.Y.Z.war    WAR file containing the web application
     capsid-config.groovy       Configuration file written in Groovy
     capsid-datasource.groovy   Data Sources file written in Groovy
 
-Web app releases are in war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war. To install the CaPSID web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it:
+Web app releases are in war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war. To install the CAPSID web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it:
 
     $ tar -xvf capsid-webapp-X.Y.Z.tar.gz /tmp/
     $ mv /tmp/capsid-webpapp-X.Y.Z.war /var/lib/apache-tomcat-6/webapps/capsid.war
@@ -104,7 +104,7 @@ You can add those lines to your ``~/.bashrc`` so they are automatically set when
 
 ### Configuration
 #### LDAP
-You can connect to CaPSID using you LDAP server by uncommenting the following lines ``capsid-config.groovy`` and using your LDAP settings:
+You can connect to CAPSID using you LDAP server by uncommenting the following lines ``capsid-config.groovy`` and using your LDAP settings:
 
     grails.plugins.springsecurity.ldap.context.anonymousReadOnly = true
     grails.plugins.springsecurity.ldap.context.server = 'ldap://'
@@ -118,7 +118,7 @@ See the spring-security-ldap_ documentation for more details.
 .. _spring-security-ldap: http://burtbeckwith.github.com/grails-spring-security-ldap/docs/manual/index.html
 
 #### DataSource
-Point the CaPSID webapp to your MongoDB server by editing the following lines in ``capsid-datasource.groovy``:
+Point the CAPSID webapp to your MongoDB server by editing the following lines in ``capsid-datasource.groovy``:
 
     grails.mongo.host = ""
     grails.mongo.databaseName = "capsid"
@@ -134,4 +134,4 @@ You may need to restart Tomcat at this point:
     $ /etc/init.d/tomcat6 start
     Starting Tomcat 6 servlet engine: tomcat6.
 
-If Tomcat is running on your local computer you should be able to see CaPSID running at http://localhost:8080/capsid
+If Tomcat is running on your local computer you should be able to see CAPSID running at http://localhost:8080/capsid
