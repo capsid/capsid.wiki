@@ -1,4 +1,4 @@
-This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed CAPSID by following the instructions given in our [[Installation Guide|Installation]]. For simplicity, we will assume that all components are installed locally on your computer. If you have installed on separate computers simply replace ``localhost`` with your server's address as needed.  
+This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed CaPSID by following the instructions given in our [[Installation Guide|Installation]]. For simplicity, we will assume that all components are installed locally on your computer. If you have installed on separate computers simply replace ``localhost`` with your server's address as needed.  
 
 ## Starting the Web App
 Head to http://localhost:8080/capsid and log in to gain access to the web app.    
@@ -11,10 +11,10 @@ If you are logging in for the first time, and not using LDAP, you will need to l
 - change the password
 
 #### LDAP
-If you are using LDAP make sure you are in the capsid group. Admins should be in the capsid_admin group or given admin access directly through CAPSID.
+If you are using LDAP make sure you are in the capsid group. Admins should be in the capsid_admin group or given admin access directly through CaPSID.
 
 ### Adding a New User
-If you want user-access-control, you can add users to the CAPSID database:
+If you want user-access-control, you can add users to the CaPSID database:
  
 - Click admin tab
 - Create new user
@@ -82,7 +82,7 @@ You can download the simulated data used in this tutorial for `here <dropbox>`_ 
    $ wget dropbox
    $ tar -xvf ~/capsid-demo
 
-Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for CAPSID and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server:
+Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for CaPSID and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server:
 
     $ capsid configure
     Please enter the settings for your MongoDB server:
@@ -95,7 +95,7 @@ Since this is the first time running the pipeline you should run the ``configure
     Adding JavaScript...
     Done!
 
-If CAPSID cannot find your MongoDB server, you will recieve an error similar to this:
+If CaPSID cannot find your MongoDB server, you will recieve an error similar to this:
 
     AutoReconnect: could not connect to localhost:27017: [Errno 111] Connection refused
 
