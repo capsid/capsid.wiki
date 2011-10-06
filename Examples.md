@@ -5,7 +5,7 @@ To run the pipeline directly, without using the bash alias, simply replace ``cap
     usage: capsid configure [-h] [--host h] [--port p] [--database db]
                               [--username user] [--password pass] [-q | -d]
 
-    CAPSID Configuration
+    CaPSID Configuration
 
     Example
 	    capsid configure
@@ -16,11 +16,11 @@ To run the pipeline directly, without using the bash alias, simply replace ``cap
       -d, --debug      Set logging output to DEBUG
 
     MongoDB Settings:
-      Values set through the commandline will not be prompted for during setup
+      Values set through the command line will not be prompted for during setup
 
       --host h         MongoDB Server address
       --port p         Port used to connect to MongoDB
-      --database db    Database name used for CAPSID
+      --database db    Database name used for CaPSID
       --username user  Set Username if needed
       --password pass  Set Password
 
