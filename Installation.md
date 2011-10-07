@@ -103,6 +103,8 @@ Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG
 You can add those lines to your ``/etc/environment`` so they are automatically set when the server restarts.
 
 ### Configuration
+[[Templates for Configuration files|Templates for Configuration files]] 
+
 #### LDAP
 You can connect to CaPSID using you LDAP server by uncommenting the following lines ``capsid-config.groovy`` and using your LDAP settings:
 
