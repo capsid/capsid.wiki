@@ -62,12 +62,12 @@ The ``gbloader`` will load genomes and their features (genes, cds) found in a **
 If a genome with the same **gi** already exists in the database it will not be loaded again:
 
     $ capsid gbloader adeno_virus.gbff
-    16:06:20 Scanning GenBank File adeno_viruses.gbff
-    16:06:20 Getting list of Genomes from the Database
-    16:06:20 Adding Genomes...
-    16:06:20 31 Genomes found, 0 new Genomes added.
-    16:06:20 No Features found.
-    16:06:20 No Sequences found.
+    16:06:24 Scanning GenBank File adeno_viruses.gbff
+    16:06:24 Getting list of Genomes from the Database
+    16:06:24 Adding Genomes...
+    16:06:24 31 Genomes found, 0 new Genomes added.
+    16:06:24 No Features found.
+    16:06:24 No Sequences found.
 
 ### Fasta
     $ capsid fasta -h
