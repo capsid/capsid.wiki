@@ -120,3 +120,13 @@
     //grails.mongo.username = ""
     //grails.mongo.password = ""
     
+## Configuration Files for the Pipeline
+### lookup.csv
+The lookup.csv file is used to map the genome headers of your BAM files with the genome's ID in the MongoDB using either the gi or accession number. 
+
+    GENOME_IDENTIFIER_IN_BAM;ACCESSION
+    chr1;NC_000001
+    chr2;NC_000002
+    chr3;NC_000003
+    chr4;NC_000004
+    ...  
