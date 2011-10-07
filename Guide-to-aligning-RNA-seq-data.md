@@ -72,5 +72,18 @@ algorithm how many bases to take on either side of the splice junction.
 
 Note that here we use **-r All** argument which tells novoalign to report all reads with multiple alignment locations
 
+### Converting SAM format to BAM format
 
-
+    # Convert SAM to BAM
+    $ samtools view -bS -o nova.1.bam nova.1.sam
+    $ samtools view -bS -o nova.2.bam nova.2.sam
+    # Merge all BAM files
+    $ samtools merge merged.bam nova.1.bam nova.2.bam
+    # Sort bam file alignment by left most coordinate
+    $ samtools sort merged.bam merged.sorted
+    # Index sorted alignments for fast random access - creates .bai file
+    $ samtools index merged.sorted.bam
+    # Remove duplicates using Picard
+    $ java -jar /PATH_TO_PICARD/MarkDuplicates.jar INPUT=merged.sorted.bam OUTPUT=merged.sorted.marked.bam METRICS_FILE=duplicateMETRICS.txt REMOVE_DUPLICATES=true ASSUME_SORTED=true VALIDATION_STRINGENCY=LENIENT
+    # Index final BAM file
+    samtools index merged.sorted.marked.bam
