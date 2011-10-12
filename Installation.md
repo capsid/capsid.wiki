@@ -1,4 +1,4 @@
-CaPSID distributions are located at https://github.com/capsid/capsid/downloads. To install and run CaPSID you will need to download the pipeline and the web application. See the release notes for links to the latest version.
+To install and run CaPSID you will need to download the pipeline and the web application. See the release notes for links to the latest version.
 
 The web application archives are called capsid-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
@@ -79,7 +79,7 @@ If you'd rather install directly from the source (i.e. to stay on the bleeding e
     $ sudo python setup.py install --prefix=/usr/local   # installs to /usr/local
 
 ### Web Application
-From the same FTP location as the pipeline releases (ftp:oicr) you can download the CaPSID web application. The web app is released as an archive with the following files:
+CaPSID distributions are located at https://github.com/capsid/capsid/downloads.  The web app is released as an archive with the following files:
 
     capsid-webapp-X.Y.Z.war    WAR file containing the web application
     capsid-config.groovy       Configuration file written in Groovy
