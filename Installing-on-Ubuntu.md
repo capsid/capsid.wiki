@@ -5,13 +5,13 @@ The recommended way of installing Python modules is through pip_. To do that we 
 
 Ubuntu 10.04:
 
-    $ sudo apt-get python python-dev
+    $ sudo apt-get install python python-dev
     $ sudo easy_install pip
     $ sudo pip install --upgrade pip
 
 Ubuntu 10.10+:
 
-    $ sudo apt-get python python-pip
+    $ sudo apt-get install python python-pip
     $ sudo pip install --upgrade pip
 
 .. _pip: http://pypi.python.org/pypi/pip
