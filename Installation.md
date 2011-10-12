@@ -1,4 +1,4 @@
-To install and run CaPSID you will need to download the pipeline and the web application. See the release notes for links to the latest version.
+To install and run CaPSID you will need to download the pipeline and the web application. See the [[Release Notes|Release Notes]] for links to the latest version.
 
 The web application archives are called capsid-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
