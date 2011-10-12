@@ -11,7 +11,7 @@ Ubuntu 10.04:
 
 Ubuntu 10.10+:
 
-    $ sudo apt-get install python python-pip
+    $ sudo apt-get install python python-dev python-pip
     $ sudo pip install --upgrade pip
 
 After that we will need to install the dependencies of the modules we are going to use:
