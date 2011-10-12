@@ -1,7 +1,7 @@
 These instructions are for Ubuntu 10.04+. You will need to make sure that your username is on the sudo authorized list located at ``/etc/sudoers``.
 
 ## Installing Python Modules
-The recommended way of installing Python modules is through pip_. To do that we will need to run the following commands:
+The recommended way of installing Python modules is through [pip](http://pypi.python.org/pypi/pip). To do that we will need to run the following commands:
 
 Ubuntu 10.04:
 
@@ -13,8 +13,6 @@ Ubuntu 10.10+:
 
     $ sudo apt-get install python python-pip
     $ sudo pip install --upgrade pip
-
-.. _pip: http://pypi.python.org/pypi/pip
 
 After that we will need to install the dependencies of the modules we are going to use:
   
