@@ -14,8 +14,8 @@ Read [[Installation|Installation]] instructions for how to set up the software a
 <tr>
 <td>7 Oct 2011</td>
 <td>1.0</td>
-<td><a herf="http://dropbox/pipeline">capsid-pipeline-1.0.gz</a></td>
-<td><a herf="http://dropbox/webapp">capsid-webapp-1.0.gz</a></td>
-<td>Initial Release. Demo files found <a href="http://dropbox/demo">here</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-pipeline/caspid-pipeline-1.0.tar.gz">capsid-pipeline-1.0.tar.gz</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/caspid-webapp-1.0.tar.gz">caspid-webapp-1.0.tar.gz</a></td>
+<td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
