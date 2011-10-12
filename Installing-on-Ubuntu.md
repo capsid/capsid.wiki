@@ -16,8 +16,8 @@ Ubuntu 10.10+:
 
 After that we will need to install the dependencies of the modules we are going to use:
   
-    $ sudo pip install numpy Cython
+    $ sudo pip install numpy Cython -U
 
 And finally we can install the pipeline's dependencies: 
 
-    $ sudo pip install biopython pymongo pysam bx-python
+    $ sudo pip install biopython pymongo pysam bx-python -U
