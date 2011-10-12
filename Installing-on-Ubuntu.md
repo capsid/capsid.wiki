@@ -7,12 +7,12 @@ Ubuntu 10.04:
 
     $ sudo apt-get install python python-dev
     $ sudo easy_install pip
-    $ sudo pip install --upgrade pip
+    $ sudo pip install pip -U
 
 Ubuntu 10.10+:
 
     $ sudo apt-get install python python-dev python-pip
-    $ sudo pip install --upgrade pip
+    $ sudo pip install pip -U
 
 After that we will need to install the dependencies of the modules we are going to use:
   
