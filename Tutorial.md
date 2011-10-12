@@ -79,8 +79,8 @@ For a detailed look at using the Pipeline, see our [[Examples|Examples]]
 ### Download Simulated Data
 You can download the simulated data used in this tutorial for `here <dropbox>`_ or by entering the following commands in your terminal:
 
-   $ wget dropbox
-   $ tar -xvf ~/capsid-demo
+    $ wget dropbox
+    $ tar -xvf ~/capsid-demo
 
 Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for CaPSID and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server:
 
@@ -106,7 +106,6 @@ You can find the created log and configuration files in your ``~/.capsid`` folde
 ### Adding Genomes
 Download the viral RefSeq release from NCBI and extract to a folder:
 
-    $ cd ~/capsid
     $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
     $ gunzip viral.1.genomic.gbff.gz
 
@@ -128,7 +127,7 @@ If you want, you can now output the Genomes in ``fasta`` format. You do not need
     $ capsid fasta
 
 ### Adding Data from Bam Files
-Run the ``subtraction`` on Xeno and Human Bam files using the alignment name we created in the webapp::
+Run the ``subtraction`` on Virus and Human BAM files using the alignment name we created in the webapp::
     
     $ capsid subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam simulated --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
     16:38:18 Finding mapped alignments in the Xeno BAM file...
