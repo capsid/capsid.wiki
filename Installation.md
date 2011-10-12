@@ -1,6 +1,6 @@
-CaPSID distributions are located at ftp://oicr. To install and run CaPSID you will need to download the pipeline and the web application. See the release notes for links to the latest version.
+CaPSID distributions are located at https://github.com/capsid/capsid/downloads. To install and run CaPSID you will need to download the pipeline and the web application. See the release notes for links to the latest version.
 
-On the FTP the pipeline releases use the naming scheme capsid-pipeline-X.Y.Z.tar.gz where X.Y.Z is the version, e.g. “1.0.2”. The web application archives are called capsid-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
+The web application archives are called capsid-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
 CaPSID is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
 
