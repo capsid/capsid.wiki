@@ -79,7 +79,7 @@ If you'd rather install directly from the source (i.e. to stay on the bleeding e
     $ sudo python setup.py install --prefix=/usr/local   # installs to /usr/local
 
 ### Web Application
-CaPSID distributions are located at https://github.com/capsid/capsid/downloads.  The web app is released as an archive with the following files:
+CaPSID Web Application distributions are located at https://github.com/capsid/capsid-webapp/downloads.  The web app is released as an archive with the following files:
 
     capsid-webapp-X.Y.Z.war    WAR file containing the web application
     capsid-config.groovy       Configuration file written in Groovy
