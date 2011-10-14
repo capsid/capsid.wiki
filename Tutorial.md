@@ -62,7 +62,7 @@ There are two ways to add a sample: either from your project's details page or t
 After submitting the sample should show up in the project's ``Samples`` tab. Click on the sample's name to view the details page. From here you can add a new alignment for the sample.
 
 ### Add Alignment
-Click ``Add alignment`` and enter the following details::
+Click ``Add alignment`` and enter the following details:
 
     name: simulated
     aligner: aligner
@@ -128,7 +128,7 @@ If you want, you can now output the Genomes in ``fasta`` format. You do not need
     $ capsid fasta
 
 ### Adding Data from Bam Files
-Run the ``subtraction`` on Virus and Human BAM files using the alignment name we created in the webapp::
+Run the ``subtraction`` on Virus and Human BAM files using the alignment name we created in the webapp:
     
     $ capsid subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam simulated --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
     16:38:18 Finding mapped alignments in the Xeno BAM file...
