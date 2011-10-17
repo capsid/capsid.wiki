@@ -1,4 +1,4 @@
-The purpose of this tutorial is to guide users from the raw fastq files produced by the sequencer to obtaining aligned short reads to human and non-human (pathogen) references in the SAM report format. In this tutorial we will consider Illumina single end reads although most of this tutorial applies to pair end reads as well. 
+The purpose of this tutorial is to guide users from the raw fastq files produced by the sequencer to obtaining aligned short reads to human and non-human (pathogen) references in the sequence Alignment/Map (SAM) report format. In this tutorial we will consider Illumina single end reads although most of this tutorial applies to pair end reads as well. 
 
 ### FASTQ format
 The fastq format stores four lines of information for each read. The first line begins with a "@" character followed by a read identifier, the second line consists of basis called by the sequencer (an N in the sequence means that a call by the sequencer could not be made for that base), the third line starts with a '+' character usually followed by a read identifier, the fourth line contains quality scores (or Q scores) for each base call. Each sequencer might have its own definition of quality scores, usually quality scores refer to Phred quality scores Q, which are logarithmically related to the base-calling error probabilities P (i.e P is the probability that the corresponding base call is incorrect) as shown in eq.1 below:
@@ -54,12 +54,12 @@ algorithm how many bases to take on either side of the splice junction.
 
     $ cat hg19.fa junctions_hg.fa > hg19_junctions.fa
 
-### Build a human reference index with novoalign using hg19_junctions.fa and novoalign's novoindex 
+### Build a human reference index for novoalign using hg19_junctions.fa and novoalign's novoindex 
 
     $ cd /PATH_TO_HUMAN_GENOME
     $ /PATH_TO_NOVOALIGN/novoindex hg19_junctions.nix ./hg19_random_with_junctions.fa
 
-### Build a non-human reference index using genomes.fa and novoalign's novoindex
+### Build a non-human reference index for novoalign using genomes.fa and novoalign's novoindex
 
     $ cd /PATH_TO_PATHOGEN_GENOMES
     $ /PATH_TO_NOVOALIGN/novoindex genomes.nix genomes.fa
