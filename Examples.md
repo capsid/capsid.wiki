@@ -140,6 +140,8 @@ You can narrow the search by specifying *taxonomy* or *organism*:
       --lookup_separator S S
                             Separator values - escape using a backslash(\)
 
+#### Mapped/Unmapped
+
 #### Subtracting BAM files with Fasta header
     $ capsid subtraction xeno.bam human.bam align --lookup_method fasta fasta
 
