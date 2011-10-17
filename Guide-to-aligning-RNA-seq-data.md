@@ -64,26 +64,54 @@ algorithm how many bases to take on either side of the splice junction.
     $ cd /PATH_TO_PATHOGEN_GENOMES
     $ /PATH_TO_NOVOALIGN/novoindex genomes.nix genomes.fa
 
-### Align the simulated short reads against a human reference using novoalign and set the output file to the SAM format
+### Align simulated short reads against a human reference using novoalign and set the output file to the SAM format
     $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/complete_set.fq -o SAM -r Random 
 
-### Aligning the simulated short reads against the pathogen reference using novoalign and set the output file to the SAM format  
+### Align simulated short reads against the pathogen reference using novoalign and set the output file to the SAM format  
     $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_PATHOGEN_GENOMES/genomes.nix -f /PATH_TO_SIMULATED_DATA/reads/complete_set.fq -o SAM -r All
 
 Note that here we use **-r All** argument which tells novoalign to report all reads with multiple alignment locations
 
 ### Converting SAM format to BAM format
 
-    # Convert SAM to BAM
-    $ samtools view -bS -o nova.1.bam nova.1.sam
-    $ samtools view -bS -o nova.2.bam nova.2.sam
-    # Merge all BAM files
-    $ samtools merge merged.bam nova.1.bam nova.2.bam
-    # Sort bam file alignment by left most coordinate
-    $ samtools sort merged.bam merged.sorted
-    # Index sorted alignments for fast random access - creates .bai file
-    $ samtools index merged.sorted.bam
-    # Remove duplicates using Picard
+In this section we will show how to convert files in the SAM format to Binary alignment/Map (BAM) format.  
+
+Here we will show how to convert the pathogen.sam to pathogen.bam.
+
+For this we first need to index reference sequences in the FASTA format using samtool's faidx which will generate a genomes.fa.fai indexed reference file.
+
+    $ /PATH_TO_SAMTOOLS/samtools faidx genomes.fa
+
+we can now convert a SAM to BAM as shown below:
+
+    $ /PATH_TO_SAMTOOLS/samtools view -bh -t genomes.fa.fai -o pathogen.bam pathogen.sam
+
+Note that in case @SQ header lines are present in pathogen.sam the same conversion could be done as shown below
+
+    $ /PATH_TO_SAMTOOLS/samtools view -bhS -o pathogen.bam pathogen.sam
+
+
+### Collapsing of BAM files
+
+Some datasets may contain a large number of PCR duplicates after the alignment phase. PCR duplicates are reads that arise from the same parent molecule throughout the course of many PCR cycles, because they align to the exact same location and have identical sequences these reads are uninformative and could potentially bias the analysis. PCR duplicates can be removed from a datasets using Picard's command line tool MarkDuplicates (http://picard.sourceforge.net/command-line-overview.shtml#MarkDuplicates) as we show below.
+
+In the case where a single sample produces several BAM files these could be collpased into a single BAM file. Before this can be done BAM files need to be merged first.
+
+Merging of several bam files into a single merged.bam file is done using a samtool's command merge as shown below:
+
+    $ /PATH_TO_SAMTOOLS/samtools merge merged.bam file_1.bam file_2.bam ... etc 
+
+before the collapsing step the merged.bam file will first need to be sorted by chromosomal coordinates 
+
+    $ /PATH_TO_SAMTOOLS/samtools sort merged.bam merged.sorted
+
+and the sorted alignment can be indexed for fast random access
+
+    $ /PATH_TO_SAMTOOLS/samtools index merged.sorted.bam
+
+In order to remove PCR duplicates we use MarkDuplicates Picard's http://picard.sourceforge.net/index.shtml command-line tool. 
+
     $ java -jar /PATH_TO_PICARD/MarkDuplicates.jar INPUT=merged.sorted.bam OUTPUT=merged.sorted.marked.bam METRICS_FILE=duplicateMETRICS.txt REMOVE_DUPLICATES=true ASSUME_SORTED=true VALIDATION_STRINGENCY=LENIENT
-    # Index final BAM file
-    samtools index merged.sorted.marked.bam
+
+
+ 
