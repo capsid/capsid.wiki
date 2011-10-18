@@ -80,14 +80,18 @@ If you'd rather install directly from the source (i.e. to stay on the bleeding e
     $ python setup.py build
     $ sudo python setup.py install --prefix=/usr/local   # installs to /usr/local
 
-### Web Application
-**Make sure you are using Sun/Oracle's Java and not OpenJDK**
+## Web Application
 
 CaPSID Web Application distributions are located at https://github.com/capsid/capsid-webapp/downloads.  The web app is released as an archive with the following files:
 
     capsid-webapp-X.Y.Z.war    WAR file containing the web application
     capsid-config.groovy       Configuration file written in Groovy
     capsid-datasource.groovy   Data Sources file written in Groovy
+
+### Dependencies
+To run the Grails web application you will have to install Sun/Oracle JDK and JRE:
+
+- [[Installing Oracle Java on Ubuntu|Installing Oracle Java on Ubuntu]]
 
 Web app releases are in war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war. To install the CaPSID web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it:
 
@@ -141,3 +145,4 @@ You may need to restart Tomcat at this point:
     Starting Tomcat 6 servlet engine: tomcat6.
 
 If Tomcat is running on your local computer you should be able to see CaPSID running at http://localhost:8080/capsid
+**Make sure you are using Sun/Oracle's Java and not OpenJDK**
