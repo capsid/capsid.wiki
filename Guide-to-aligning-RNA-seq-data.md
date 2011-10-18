@@ -95,7 +95,7 @@ Note that in case @SQ header lines are present in pathogen.sam the same conversi
 
 Some datasets may contain a large number of PCR duplicates after the alignment phase. PCR duplicates are reads that arise from the same parent molecule throughout the course of many PCR cycles, because they align to the exact same location and have identical sequences these reads are uninformative and could potentially bias the analysis. PCR duplicates can be removed from a datasets using Picard's command line tool MarkDuplicates (http://picard.sourceforge.net/command-line-overview.shtml#MarkDuplicates) as we show below.
 
-In the case where a single sample produces several BAM files these could be collpased into a single BAM file. Before this can be done BAM files need to be merged first.
+In the case where a single sample produces several BAM files these could be collapsed into a single BAM file. Before this can be done BAM files need to be merged first.
 
 Merging of several bam files into a single merged.bam file is done using a samtool's command merge as shown below:
 
