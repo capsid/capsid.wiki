@@ -95,13 +95,13 @@ To run the Grails web application you will have to install Sun/Oracle JDK and JR
 
 Web app releases are in war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war. To install the CaPSID web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it:
 
-    $ tar -xvf capsid-webapp-X.Y.Z.tar.gz /tmp/
-    $ mv /tmp/capsid-webpapp-X.Y.Z.war /var/lib/apache-tomcat-6/webapps/capsid.war
+    $ tar -xvf capsid-webapp-X.Y.Z.tar.gz
+    $ mv capsid-webpapp-X.Y.Z.war /var/lib/tomcat6/webapps/capsid.war
 
 Next you should move the capsid configuration files. For now lets put them in the same folder as the war file:
 
-    $ mv /tmp/capsid-config.groovy /var/lib/apache-tomcat-6/webapps/
-    $ mv /tmp/capsid-datasource.groovy /var/lib/apache-tomcat-6/webapps/ 
+    $ mv /tmp/capsid-config.groovy /var/lib/tomcat6/webapps/
+    $ mv /tmp/capsid-datasource.groovy /var/lib/tomcat6/webapps/ 
 
 Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG_LOCATION`` and ``CAPSID_DATASOURCE_LOCATION`` that will point to the location of ``capsid-config.groovy`` and  ``capsid-config.groovy`` respectively:
 
@@ -130,7 +130,7 @@ See the [spring-security-ldap][] documentation for more details.
 #### DataSource
 Point the CaPSID webapp to your MongoDB server by editing the following lines in ``capsid-datasource.groovy``:
 
-    grails.mongo.host = ""
+    grails.mongo.host = "localhost"
     grails.mongo.databaseName = "capsid"
     // Comment username and password if your database doesn't have a login
     grails.mongo.username = ""
