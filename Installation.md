@@ -100,8 +100,8 @@ Web app releases are in war - *web application archive* - files, with the .war e
 
 Next you should move the capsid configuration files. For now lets put them in the same folder as the war file:
 
-    $ mv /tmp/capsid-config.groovy /var/lib/tomcat6/webapps/
-    $ mv /tmp/capsid-datasource.groovy /var/lib/tomcat6/webapps/ 
+    $ mv capsid-config.groovy /var/lib/tomcat6/webapps/
+    $ mv capsid-datasource.groovy /var/lib/tomcat6/webapps/ 
 
 Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG_LOCATION`` and ``CAPSID_DATASOURCE_LOCATION`` that will point to the location of ``capsid-config.groovy`` and  ``capsid-config.groovy`` respectively:
 
