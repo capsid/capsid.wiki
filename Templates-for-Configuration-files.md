@@ -88,15 +88,15 @@
     grails.plugins.springsecurity.userLookup.userDomainClassName = 'ca.on.oicr.capsid.User'
     grails.plugins.springsecurity.userLookup.authorityJoinClassName = 'ca.on.oicr.capsid.UserRole'
     grails.plugins.springsecurity.authority.className = 'ca.on.oicr.capsid.Role'
-    /*
+    
     // Added by the Spring Security LDAP plugin:
-    grails.plugins.springsecurity.ldap.context.anonymousReadOnly = true
-    grails.plugins.springsecurity.ldap.context.server = 'ldap://'
-    grails.plugins.springsecurity.ldap.search.base = 'dc=,dc=,dc='
-    grails.plugins.springsecurity.ldap.authorities.groupSearchBase = 'ou=Groups,dc=,dc=,dc='
-    grails.plugins.springsecurity.ldap.authorities.groupSearchFilter = 'memberUid={1}'
-    grails.plugins.springsecurity.ldap.authorities.retrieveDatabaseRoles = true
-    */
+    //grails.plugins.springsecurity.ldap.context.anonymousReadOnly = true
+    //grails.plugins.springsecurity.ldap.context.server = 'ldap://'
+    //grails.plugins.springsecurity.ldap.search.base = 'dc=,dc=,dc='
+    //grails.plugins.springsecurity.ldap.authorities.groupSearchBase = 'ou=Groups,dc=,dc=,dc='
+    //grails.plugins.springsecurity.ldap.authorities.groupSearchFilter = 'memberUid={1}'
+    //grails.plugins.springsecurity.ldap.authorities.retrieveDatabaseRoles = true
+    
 
     // UI Performance
     uiperformance.enabled = false
