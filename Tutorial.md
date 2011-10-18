@@ -77,7 +77,7 @@ Now that we have our project setup, we can enter data using the pipeline.
 For a detailed look at using the Pipeline, see our [[Examples|Examples]]
 
 ### Download Simulated Data
-You can download the simulated data used in this tutorial [here](http://dl.dropbox.com/u/477908/caspid-demo.tar.gz) or by entering the following commands in your terminal:
+You can download the simulated data together with the human genome GenBank file (human-genomes.gbff) used in this tutorial [here](http://dl.dropbox.com/u/477908/caspid-demo.tar.gz) or by entering the following commands in your terminal:
 
     $ wget http://dl.dropbox.com/u/477908/caspid-demo.tar.gz
     $ tar xvf caspid-demo.tar.gz
