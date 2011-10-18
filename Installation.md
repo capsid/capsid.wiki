@@ -105,8 +105,8 @@ Next you should move the capsid configuration files. For now lets put them in th
 
 Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG_LOCATION`` and ``CAPSID_DATASOURCE_LOCATION`` that will point to the location of ``capsid-config.groovy`` and  ``capsid-config.groovy`` respectively:
 
-    CAPSID_CONFIG_LOCATION=/var/lib/apache-tomcat-6/webapps/capsid-config.groovy
-    CAPSID_DATASOURCE_LOCATION=/var/lib/apache-tomcat-6/webapps/capsid-datasource.groovy
+    CAPSID_CONFIG_LOCATION=/var/lib/tomcat6/webapps/capsid-config.groovy
+    CAPSID_DATASOURCE_LOCATION=/var/lib/tomcat6/webapps/capsid-datasource.groovy
 
 You can add those lines to your ``/etc/environment`` so they are automatically set when the server restarts.
 
