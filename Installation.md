@@ -7,12 +7,14 @@ CaPSID is designed as three separate components: A database, a pipeline and a we
 ## Dependencies
 - [MongoDb][] - Scalable, high-performance, open source, document-oriented database. 
 - [Apache Tomcat][Tomcat] - Needed to run the CaPSID web application
+- [Sun Java 6][Java] - Needed for Grails Applications
 - [Python][] - Python 2.6+ supported. No support for Python 3 at the moment.
 - [SamTools][]
 - [Picard][]
 
 [MongoDB]: http://www.mongodb.org/
 [Tomcat]: http://tomcat.apache.org/ 
+[Java]: http://www.java.com/en/
 [Python]: http://www.python.org/
 [SamTools]: http://samtools.sourceforge.net/
 [Picard]: http://picard.sourceforge.net/index.shtml
@@ -79,6 +81,8 @@ If you'd rather install directly from the source (i.e. to stay on the bleeding e
     $ sudo python setup.py install --prefix=/usr/local   # installs to /usr/local
 
 ### Web Application
+**Make sure you are using Sun/Oracle's Java and not OpenJDK**
+
 CaPSID Web Application distributions are located at https://github.com/capsid/capsid-webapp/downloads.  The web app is released as an archive with the following files:
 
     capsid-webapp-X.Y.Z.war    WAR file containing the web application
