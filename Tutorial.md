@@ -110,7 +110,7 @@ Download the viral RefSeq release from NCBI and extract to a folder:
     $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
     $ gunzip viral.1.genomic.gbff.gz
 
-Use the ``gbloader`` to add Genomes and their features to the Database:
+Use the ``gbloader`` to add viral genomes and their features to the Database:
 
     $ capsid gbloader viral.1.genomic.gbff
     16:16:44 Scanning GenBank File viral.1.genomic.gbff
