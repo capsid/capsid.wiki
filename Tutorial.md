@@ -122,6 +122,10 @@ Use the ``gbloader`` to add Genomes and their features to the Database:
     16:17:45 Adding Sequences...
     16:18:03 3959 Sequences added successfully!
 
+Use the ``gbloader`` to add human genomes to the Database:
+
+    $ capsid gbloader human-genomes.gbff
+
 ### Creating a Fasta file
 If you want, you can now output the Genomes in ``fasta`` format. You do not need to do this step to complete the tutorial:
 
