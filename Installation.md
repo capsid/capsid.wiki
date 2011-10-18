@@ -2,7 +2,7 @@ To install and run CaPSID you will need to download the pipeline and the web app
 
 The web application archives are called capsid-webapp-X.Y.Z.war where X.Y.Z is the version, e.g. “1.0.2”.
 
-CaPSID is designed as three separate components: A database, a pipeline and a web application. These can components can be installed together or on separate computers.
+CaPSID is designed as three separate components: A database, a pipeline and a web application. These components can be installed together or on separate computers.
 
 ## Dependencies
 - [MongoDb][] - Scalable, high-performance, open source, document-oriented database. 
