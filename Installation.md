@@ -24,7 +24,7 @@ To start running CaPSID you will need a working installation of MongoDB (1.8.3+)
 
     $ mongod
 
-For full instructions on how to install MongoDB see their [Quick Start Guide](http://www.mongodb.org/display/DOCS/Quickstart).
+For full instructions on how to install MongoDB on Ubuntu see their [Installation Guide](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages).
 
 ## Pipeline
 CaPSID's pipline is available as a package in the [Python Package Index](http://pypi.python.org/pypi/capsid).
