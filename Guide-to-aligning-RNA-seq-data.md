@@ -105,7 +105,7 @@ before the collapsing step the merged.bam file will first need to be sorted by c
 
     $ /PATH_TO_SAMTOOLS/samtools sort merged.bam merged.sorted
 
-and the sorted alignment can be indexed for fast random access
+and sorted alignment need to be indexed using samtools' **index** command
 
     $ /PATH_TO_SAMTOOLS/samtools index merged.sorted.bam
 
