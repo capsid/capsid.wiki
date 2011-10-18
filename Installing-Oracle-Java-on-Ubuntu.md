@@ -12,4 +12,10 @@ Installing Oracle Java on Ubuntu 11.04+ using apt-get:
     sudo apt-get install sun-java6-jre sun-java6-bin sun-java6-jdk sun-java6-plugin sun-java6-fonts
     update-java-alternatives -s java-6-sun
 
+Adding `JAVA_HOME` to `/etc/environment`:
+
+    JAVA_HOME=/usr/lib/jvm/java-6-sun
     
+You may need to source the file before it will work:
+    
+    source /etc/environment
