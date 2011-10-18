@@ -78,7 +78,7 @@ In this section we will show how to convert files in the SAM format to Binary al
 
 Here we will show how to convert the pathogen.sam to pathogen.bam.
 
-For this we first need to index reference sequences in the FASTA format using samtool's faidx which will generate a genomes.fa.fai indexed reference file.
+To do this we first need to index reference sequences in the FASTA format using samtool's **faidx** which will generate a genomes.fa.fai indexed reference file.
 
     $ /PATH_TO_SAMTOOLS/samtools faidx genomes.fa
 
