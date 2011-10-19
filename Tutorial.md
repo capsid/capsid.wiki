@@ -61,10 +61,12 @@ Note: Admin can delete the user directly from the DB by enter the following comm
 
 ## Creating projects and loading samples using CaPSID's web application 
 
-Before running the CaPSID's pipeline the user will first need to create a project under which all of the samples (and their meta-data) will be stored.  
+Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. For each sample the user needs to provide alignment information such as the type of aligner, sequencing and platform used.    
+
+As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. 
 
 ### 1. Adding a Project
-Click ``Add project`` and enter the following project details:
+Click ``Create Project`` and enter the following project details:
 
     Name: Simulated
     Label: simu
