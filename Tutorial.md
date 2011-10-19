@@ -20,7 +20,7 @@ If the user is logging for the first time, and not using LDAP, the user will nee
 - click your username at the top right
 - change the password
 
-#### LDAP
+#### Note: LDAP
 If users are using LDAP they need to make sure that they are in the *capsid* group. Admins should be in the *capsid_admin* group or given admin access directly through CaPSID.
 
 ### 3. Adding a New User
