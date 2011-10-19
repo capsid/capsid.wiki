@@ -138,4 +138,4 @@ Point the CaPSID webapp to your MongoDB server by editing the following lines in
 ### Restart Web Server
 You may need to restart your Java Web Server at this point. If it is running on your local computer you should be able to see CaPSID running at http://localhost:8080/capsid
 
-**Make sure you are using Sun/Oracle's Java and not OpenJDK**
+**Make sure you are using Sun/Oracle's Java and not OpenJDK and that your Web Server is pointing to the right JDK**
