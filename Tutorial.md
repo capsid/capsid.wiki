@@ -4,7 +4,7 @@ CaPSID (Computational Pathogen Sequence IDentification) is a comprehensive bioin
 
 The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
-## Starting CAPSID's Web application and logging as the administrative user
+## Starting CAPSID's web application and logging as the administrative user
 
 The first thing that a user needs to do after installation is to login in order to get access to the web application, the steps on how to do that are shown below:
 
@@ -51,7 +51,7 @@ Note: Admin can delete the user directly from the DB by enter the following comm
     >> db.userRole.remove({userId:id})
 
 
-### Creating projects and loading samples 
+## Creating projects and loading samples with CaPSID's web application 
 
 The CaPSID platform has three components: 
 
