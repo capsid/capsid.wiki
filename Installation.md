@@ -6,14 +6,13 @@ CaPSID is designed as three separate components: A database, a pipeline and a we
 
 ## Dependencies
 - [MongoDb][] - Scalable, high-performance, open source, document-oriented database. 
-- [Apache Tomcat][Tomcat] - Needed to run the CaPSID web application
 - [Sun Java 6][Java] - Needed for Grails Applications
 - [Python][] - Python 2.6+ supported. No support for Python 3 at the moment.
+- Java Web Server needed to run the CaPSID web application
 - [SamTools][]
 - [Picard][]
 
-[MongoDB]: http://www.mongodb.org/
-[Tomcat]: http://tomcat.apache.org/ 
+[MongoDB]: http://www.mongodb.org/ 
 [Java]: http://www.java.com/en/
 [Python]: http://www.python.org/
 [SamTools]: http://samtools.sourceforge.net/
@@ -96,17 +95,17 @@ To run the Grails web application you will have to install Sun/Oracle JDK and JR
 Web app releases are in war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war. To install the CaPSID web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it:
 
     $ tar -xvf capsid-webapp-X.Y.Z.tar.gz
-    $ mv capsid-webpapp-X.Y.Z.war /var/lib/tomcat6/webapps/capsid.war
+    $ mv capsid-webpapp-X.Y.Z.war /PATH_TO_WEBSERVER/capsid.war
 
 Next you should move the capsid configuration files. For now lets put them in the same folder as the war file:
 
-    $ mv capsid-config.groovy /var/lib/tomcat6/webapps/
-    $ mv capsid-datasource.groovy /var/lib/tomcat6/webapps/ 
+    $ mv capsid-config.groovy /PATH_TO_WEBSERVER/
+    $ mv capsid-datasource.groovy /PATH_TO_WEBSERVER/ 
 
 Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG_LOCATION`` and ``CAPSID_DATASOURCE_LOCATION`` that will point to the location of ``capsid-config.groovy`` and  ``capsid-config.groovy`` respectively:
 
-    CAPSID_CONFIG_LOCATION=/var/lib/tomcat6/webapps/capsid-config.groovy
-    CAPSID_DATASOURCE_LOCATION=/var/lib/tomcat6/webapps/capsid-datasource.groovy
+    CAPSID_CONFIG_LOCATION=/PATH_TO_WEBSERVER/capsid-config.groovy
+    CAPSID_DATASOURCE_LOCATION=/PATH_TO_WEBSERVER/capsid-datasource.groovy
 
 You can add those lines to your ``/etc/environment`` so they are automatically set when the server restarts.
 
@@ -136,13 +135,7 @@ Point the CaPSID webapp to your MongoDB server by editing the following lines in
     grails.mongo.username = ""
     grails.mongo.password = ""
 
-### Restart Tomcat
-You may need to restart Tomcat at this point:
+### Restart Web Server
+You may need to restart your Java Web Server at this point. If it is running on your local computer you should be able to see CaPSID running at http://localhost:8080/capsid
 
-    $ /etc/init.d/tomcat6 stop
-    Stopping Tomcat 6 servlet engine: tomcat6.
-    $ /etc/init.d/tomcat6 start
-    Starting Tomcat 6 servlet engine: tomcat6.
-
-If Tomcat is running on your local computer you should be able to see CaPSID running at http://localhost:8080/capsid
 **Make sure you are using Sun/Oracle's Java and not OpenJDK**
