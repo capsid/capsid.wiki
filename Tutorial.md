@@ -61,7 +61,7 @@ Note: Admin can delete the user directly from the DB by enter the following comm
     >> db.userRole.remove({userId:id})
 
 
-## Creating projects and loading samples with CaPSID's web application 
+## Creating projects and loading samples using CaPSID's web application 
 
 Before running the CaPSID's pipeline the user will first need to create a project under which all of the samples (and their meta-data) will be stored  
 
