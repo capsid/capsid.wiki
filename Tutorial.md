@@ -1,3 +1,7 @@
+CaPSID (Computational Pathogen Sequence IDentification) is a comprehensive bioinformatics platform for identifying, querying and visualizing both exogenous and endogenous pathogen nucleotide sequences in tumor genomes and transcriptomes.
+
+The purpose of this tutorial is to take users from creating a project and loading sequencing data to visualizing results using CaSPID's web application.  
+
 This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed CaPSID by following the instructions given in our [[Installation Guide|Installation]]. For simplicity, we will assume that all components are installed locally on your computer. If you have installed on separate computers simply replace ``localhost`` with your server's address as needed.  
 
 ## Starting the Web App
