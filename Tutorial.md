@@ -1,24 +1,30 @@
-CaPSID (Computational Pathogen Sequence IDentification) is a comprehensive bioinformatics platform for identifying, querying and visualizing both exogenous and endogenous pathogen nucleotide sequences in tumor genomes and transcriptomes.
+This tutorial assumes that Ubuntu 10.04+ is running and that CaPSID has been installed by following the instructions given in our [[Installation Guide|Installation]]. For simplicity, we will assume that all components are installed locally on the users' computer. 
 
-The purpose of this tutorial is to take users from creating a project and loading sequencing data to visualizing results using CaSPID's web application.  
+CaPSID (Computational Pathogen Sequence IDentification) is a comprehensive bioinformatics platform for identifying, querying and visualizing both exogenous and endogenous pathogen nucleotide sequences in tumor genomes and transcriptomes. 
 
-This tutorial assumes your system is running Ubuntu 10.04+ and you have already installed CaPSID by following the instructions given in our [[Installation Guide|Installation]]. For simplicity, we will assume that all components are installed locally on your computer. If you have installed on separate computers simply replace ``localhost`` with your server's address as needed.  
+The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
-## Starting the Web App
-Head to http://localhost:8080/capsid and log in to gain access to the web app.    
+## Starting CAPSID's Web application and logging as the administrative user
 
-### Logging In
-If you are logging in for the first time, and not using LDAP, you will need to log in as *admin*:
+The first thing that a user needs to do after installation is to login in order to get access to the web application, the steps on how to do that are shown below:
+
+## 1. Starting the Web App
+Point to http://localhost:8080/capsid and log in to gain access to the web app.    
+
+Note: If CaPSID was installed on separate computers the ``localhost`` in (http://localhost:8080/capsid) will need to be replaced with the server's address that is being used.  
+
+### 2. Logging In
+If the user is logging for the first time, and not using LDAP, the user will need to log in as *admin*:
 
 - log in with the credentials: **u** admin **p** admin
 - click your username at the top right
 - change the password
 
 #### LDAP
-If you are using LDAP make sure you are in the *capsid* group. Admins should be in the *capsid_admin* group or given admin access directly through CaPSID.
+If users are using LDAP they need to make sure that they are in the *capsid* group. Admins should be in the *capsid_admin* group or given admin access directly through CaPSID.
 
-### Adding a New User
-If you want user-access-control, you can add users to the CaPSID database:
+### 3. Adding a New User
+If a user wants user-access-control, the admin can add users to the CaPSID database:
  
 - Click admin tab
 - Create new user
@@ -27,7 +33,7 @@ If you want user-access-control, you can add users to the CaPSID database:
 - Give the user admin access
 - Save changes
 
-### Deleting a User
+### 4. Deleting a User
 There is no interface for deleting users at the moment, but to remove a user's access:
 
 - Log in as an admin-level user
@@ -36,13 +42,24 @@ There is no interface for deleting users at the moment, but to remove a user's a
 - deselect both Admin and Enabled options, 
 - save changes. 
 
-You can delete the user directly from the DB by enter the following commands into the mongoDB console:
+Note: Admin can delete the user directly from the DB by enter the following commands into the mongoDB console:
 
     $ mongo capsid
     >> username = "username_to_delete"
     >> id = db.user.findOne({username:username}, {_id:1})._id
     >> db.user.remove({_id:id})
     >> db.userRole.remove({userId:id})
+
+
+### Creating projects and loading samples 
+
+The CaPSID platform has three components: 
+
+(i)   A computational pipeline written in Python for executing digital subtraction.
+(ii)  A core MongoDB database for storing reference sequences and alignment results.
+(iii) A web application for visualizing and querying data. 
+
+Before running the CaPSID's pipeline the user will first need to create a project under which all of the samples (and their meta-data) will be stored  
 
 ### Adding a Project
 Click ``Add project`` and enter the following project details:
@@ -52,10 +69,10 @@ Click ``Add project`` and enter the following project details:
     Description: Simulated DataSet
     wikiLink: '' 
 
-After submitting you will be taken to the project's details page. From here you can look at your projects details and add a sample.
+After clicking on the submit button the user will be taken to the project's details page. From here the user can look at a project's details and add a sample.
 
 ### Adding a Sample
-There are two ways to add a sample: either from your project's details page or the sample overview page. Click ``Add sample`` and enter the following details:
+There are two ways to add a sample: either from user's project's details page or the sample overview page. Click ``Add sample`` and enter the following details:
 
     Name: SIMU0001
     Description: Simulated Sample
