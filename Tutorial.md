@@ -53,12 +53,6 @@ Note: Admin can delete the user directly from the DB by enter the following comm
 
 ## Creating projects and loading samples with CaPSID's web application 
 
-The CaPSID platform has three components: 
-
-(i)   A computational pipeline written in Python for executing digital subtraction.
-(ii)  A core MongoDB database for storing reference sequences and alignment results.
-(iii) A web application for visualizing and querying data. 
-
 Before running the CaPSID's pipeline the user will first need to create a project under which all of the samples (and their meta-data) will be stored  
 
 ### Adding a Project
