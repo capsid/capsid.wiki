@@ -65,10 +65,10 @@ algorithm how many bases to take on either side of the splice junction.
     $ /PATH_TO_NOVOALIGN/novoindex genomes.nix genomes.fa
 
 ### Align simulated short reads against a human reference using novoalign and set the output file to the SAM format
-    $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/complete_set.fq -o SAM -r Random > human.sam
+    $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/simulated_set.fq -o SAM -r Random > human.sam
 
 ### Align simulated short reads against the pathogen reference using novoalign and set the output file to the SAM format  
-    $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_PATHOGEN_GENOMES/genomes.nix -f /PATH_TO_SIMULATED_DATA/reads/complete_set.fq -o SAM -r All > pathogen.sam
+    $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_PATHOGEN_GENOMES/genomes.nix -f /PATH_TO_SIMULATED_DATA/reads/simulated_set.fq -o SAM -r All > pathogen.sam
 
 Note that here we use **-r All** argument which tells novoalign to report all reads with multiple alignment locations
 
