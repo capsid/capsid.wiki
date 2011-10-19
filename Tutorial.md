@@ -8,7 +8,7 @@ The purpose of this tutorial is to take users from creating a project and loadin
 
 The first thing that a user needs to do after installation is to login in order to get access to the web application, the steps on how to do that are shown below:
 
-## 1. Starting the Web App
+### 1. Starting the Web App
 Point to http://localhost:8080/capsid and log in to gain access to the web app.    
 
 Note: If CaPSID was installed on separate computers the ``localhost`` in (http://localhost:8080/capsid) will need to be replaced with the server's address that is being used.  
