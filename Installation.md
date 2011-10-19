@@ -52,29 +52,29 @@ For more detailed instructions on how to install the dependencies, pick your ope
 
 To get a specific version of CaPSID:
 
-    $ pip install capsid==1.0
+    $ sudo pip install capsid==1.0
 
 To upgrade using pip:
 
-    $ pip install --upgrade capsid
+    $ sudo pip install --upgrade capsid
 
 [Pip]: http://www.pip-installer.org/en/latest/index.html
 
 ### Installing with easy_install
 If you must install CaPSID using [setuptools](http://pypi.python.org/pypi/setuptools) do:
     
-    $ easy_install capsid
+    $ sudo easy_install capsid
 
 To upgrade do:
 
-    $ easy_install -U capsid
+    $ sudo easy_install -U capsid
 
 ### Building from sources
 If you'd rather install directly from the source (i.e. to stay on the bleeding edge), check out the latest source from github:
 
     $ git clone git://github.com/capsid/capsid-pipeline.git capsid
     $ cd capsid
-    $ python setup.py install --user   # installs to your home directory -- requires Python >= 2.6
+    $ sudo python setup.py install --user   # installs to your home directory -- requires Python >= 2.6
     or
     $ python setup.py build
     $ sudo python setup.py install --prefix=/usr/local   # installs to /usr/local
