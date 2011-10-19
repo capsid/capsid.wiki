@@ -61,7 +61,7 @@ Note: Admin can delete the user directly from the DB by enter the following comm
 
 ## Creating projects and loading samples using CaPSID's web application 
 
-Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. For each sample the user needs to provide alignment information such as the type of aligner, sequencing and platform used.    
+Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition for each sample he/she needs to provide alignment information including the type of aligner, sequencing and platform used.    
 
 As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. 
 
@@ -76,7 +76,7 @@ Click ``Create Project`` and enter the following project details:
 After clicking on the submit button the user will be taken to the project's details page. From here the user can look at a project's details and add a sample.
 
 ### 2. Adding a Sample
-There are two ways to add a sample: either from user's project's details page or the sample overview page. Click ``Add sample`` and enter the following details:
+There are two ways to add a sample: either from user's project's details page or the sample overview page. Click ``Add Sample`` and enter the following details:
 
     Name: SIMU0001
     Description: Simulated Sample
@@ -87,7 +87,7 @@ There are two ways to add a sample: either from user's project's details page or
 After submitting the sample should show up in the project's ``Samples`` tab. Click on the sample's name to view the details page. From here you can add a new alignment for the sample.
 
 ### 3. Add Alignment
-Click ``Add alignment`` and enter the following details:
+Click ``Add Alignment`` and enter the following details:
 
     name: simulated
     aligner: aligner
