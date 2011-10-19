@@ -10,8 +10,6 @@ The CaPSID platform has three components:
 
 (iii) A web application for visualizing and querying data. 
 
-
-
 The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
 ## Starting CAPSID's web application and logging as the administrative user
@@ -63,9 +61,9 @@ Note: Admin can delete the user directly from the DB by enter the following comm
 
 ## Creating projects and loading samples using CaPSID's web application 
 
-Before running the CaPSID's pipeline the user will first need to create a project under which all of the samples (and their meta-data) will be stored  
+Before running the CaPSID's pipeline the user will first need to create a project under which all of the samples (and their meta-data) will be stored.  
 
-### Adding a Project
+### 1. Adding a Project
 Click ``Add project`` and enter the following project details:
 
     Name: Simulated
@@ -75,7 +73,7 @@ Click ``Add project`` and enter the following project details:
 
 After clicking on the submit button the user will be taken to the project's details page. From here the user can look at a project's details and add a sample.
 
-### Adding a Sample
+### 2. Adding a Sample
 There are two ways to add a sample: either from user's project's details page or the sample overview page. Click ``Add sample`` and enter the following details:
 
     Name: SIMU0001
@@ -86,7 +84,7 @@ There are two ways to add a sample: either from user's project's details page or
 
 After submitting the sample should show up in the project's ``Samples`` tab. Click on the sample's name to view the details page. From here you can add a new alignment for the sample.
 
-### Add Alignment
+### 3. Add Alignment
 Click ``Add alignment`` and enter the following details:
 
     name: simulated
