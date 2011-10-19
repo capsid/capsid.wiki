@@ -6,7 +6,7 @@ CaPSID is designed as three separate components: A database, a pipeline and a we
 
 ## Dependencies
 - [MongoDb][] - Scalable, high-performance, open source, document-oriented database. 
-- [Sun Java 6][Java] - Needed for Grails Applications
+- [Sun Java 6][Java] - Needed for Grails Applications - Version >= **1.6.0_26**
 - [Python][] - Python 2.6+ supported. No support for Python 3 at the moment.
 - Java Web Server needed to run the CaPSID web application
 - [SamTools][]
