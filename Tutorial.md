@@ -84,7 +84,7 @@ There are two ways to add a sample: either from user's project's details page or
     Source: P
     Role: CASE
 
-After submitting the sample should show up in the project's ``Samples`` tab. Click on the sample's name to view the details page. From here you can add a new alignment for the sample.
+After submitting, the sample should show up in the project's ``Samples`` tab. The user can now click on the sample's name and view its details page. From here the user can add the alignment information for the sample.
 
 ### 3. Add Alignment
 Click ``Add Alignment`` and enter the following details:
@@ -96,14 +96,14 @@ Click ``Add Alignment`` and enter the following details:
     input file: infile 
     output file: outfile
 
-Now that we have our project setup, we can enter data using the pipeline. 
+After the alignment information for the sample was entered, the user has completed the project setup part of this tutorial. Next step involves loading alignment records for the sample created as described above using the CaPSID's pipeline.
 
-## Running the Pipeline
-In this section we will explain how to run the CaPSID's pipeline. The CaPSID's pipeline executes  
+## Running CaPSID's Pipeline
+The CaPSID's pipeline implements a computational approach known as “digital subtraction” which subtracts known human short read sequences from human samples leaving candidate nonhuman sequences to be aligned against known pathogen reference sequences. In order to execute the digital subtraction CaPSID's pipeline needs two BAM files for each sequenced sample. **The first BAM file should contain sample's reads aligned to a pathogen genome(s) and a second BAM file should contain reads aligned to a human reference genome.** 
 
+**Note: The short read aligner algorithm should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported.** 
 
-
-For a more detailed look at using the Pipeline, see our [[Examples|Examples]]
+For a more detailed on how to run the Pipeline, see our [[Examples|Examples]]
 
 ### Download Simulated Data
 You can download the simulated data together with the human genome GenBank file (human-genomes.gbff) used in this tutorial [here](http://dl.dropbox.com/u/477908/caspid-demo.tar.gz) or by entering the following commands in your terminal:
