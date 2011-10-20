@@ -1,13 +1,13 @@
-The purpose of this tutorial is to guide users from the raw fastq files produced by the sequencer to obtaining aligned short reads to human and non-human (pathogen) references in the sequence Alignment/Map (SAM) report format. In this tutorial we will consider Illumina single end reads although most of this tutorial applies to pair end reads as well. 
+The purpose of this tutorial is to guide users from the raw FASTQ files produced by the sequencer to obtaining aligned short reads to human and non-human (pathogen) references in the sequence Alignment/Map (SAM) report format. In this tutorial we will consider Illumina single end reads although most of this tutorial applies to pair end reads as well. 
 
 ### FASTQ format
-The fastq format stores four lines of information for each read. The first line begins with a "@" character followed by a read identifier, the second line consists of basis called by the sequencer (an N in the sequence means that a call by the sequencer could not be made for that base), the third line starts with a '+' character usually followed by a read identifier, the fourth line contains quality scores (or Q scores) for each base call. Each sequencer might have its own definition of quality scores, usually quality scores refer to Phred quality scores Q, which are logarithmically related to the base-calling error probabilities P (i.e P is the probability that the corresponding base call is incorrect) as shown in eq.1 below:
+The FASTQ format stores four lines of information for each read. The first line begins with a "@" character followed by a read identifier, the second line consists of basis called by the sequencer (an N in the sequence means that a call by the sequencer could not be made for that base), the third line starts with a '+' character usually followed by a read identifier, the fourth line contains quality scores (or Q scores) for each base call. Each sequencer might have its own definition of quality scores, usually quality scores refer to Phred quality scores Q, which are logarithmically related to the base-calling error probabilities P (i.e P is the probability that the corresponding base call is incorrect) as shown in eq.1 below:
 
     Q = -10log_10(P) (1) 
 
 In order to keep the size of FASTQ files small the Q score is rounded to the nearest integer and then converted to the ascii character corresponding to that integer, thus only ascii characters appear on the fourth line for each read in a FASTQ file.
 
-In this tutorial we will use our simulated FASTAQ file 'complete_set.fq':
+In this tutorial we will use our simulated FASTQ file 'complete_set.fq':
 
     $ cd /PATH_TO_SIMULATED_DATA/reads/
     $ head -n 8 complete_set.fq
@@ -63,6 +63,10 @@ algorithm how many bases to take on either side of the splice junction.
 
     $ cd /PATH_TO_PATHOGEN_GENOMES
     $ /PATH_TO_NOVOALIGN/novoindex genomes.nix genomes.fa
+
+### Simulated dataset
+
+We have created a test sample by combining short read sequences from a real human transcriptome sample  that can be downloaded here(ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR222/SRR222175/SRR222175.sra) with 1000 short read sequences simulated from 10 viral genomes each, the simulated FASTQ file can be downloaded from here. 
 
 ### Align simulated short reads against a human reference using novoalign and set the output file to the SAM format
     $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/simulated_set.fq -o SAM -r Random > human.sam
