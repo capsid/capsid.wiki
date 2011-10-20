@@ -4,11 +4,11 @@ CaPSID (Computational Pathogen Sequence IDentification) is a comprehensive bioin
 
 The CaPSID platform has three components: 
 
-(i)   A computational pipeline written in Python for executing digital subtraction.
+1. A computational pipeline written in Python for executing digital subtraction.
 
-(ii)  A core MongoDB database for storing reference sequences and alignment results.
+2. A core MongoDB database for storing reference sequences and alignment results.
 
-(iii) A web application for visualizing and querying data. 
+3. A web application for visualizing and querying data. 
 
 The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
@@ -24,7 +24,7 @@ This tutorial contains the following four sections:
 
 ## A. Starting the CAPSID's web application and logging as the administrative user
 
-The first thing that a user needs to do after installation is to login in order to get access to the web application, the steps on how to do that are shown below:
+### The first thing that a user needs to do after installation is to login in order to get access to the web application, the steps on how to do that are shown below:
 
 ### 1. Starting the Web App
 Point to http://localhost:8080/capsid and log in to gain access to the web app.    
@@ -71,9 +71,9 @@ Note: Admin can delete the user directly from the DB by enter the following comm
 
 ## B. Creating projects and loading samples using the CaPSID's web application 
 
-Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.    
+### Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.    
 
-As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].
+### As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].
 
 ### 1. Adding a Project
 Click ``Create Project`` and enter the following project details:
@@ -115,7 +115,7 @@ The CaPSID's pipeline implements a computational approach known as “digital su
 
 For more details on how to use the Pipeline, see our [[Examples|Examples]]
 
-To run the pipeline the user will first need to execute following steps:
+### To run the pipeline the user will first need to execute following steps:
 
 ### 1. Download Demo data
 For this tutorial the user will need to download the compressed demo data that we have made available from [here](http://dl.dropbox.com/u/477908/caspid-demo.tar.gz) or by entering the following commands in the terminal:
