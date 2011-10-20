@@ -12,7 +12,14 @@ The CaPSID platform has three components:
 
 The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
-## A. Starting CAPSID's web application and logging as the administrative user
+This tutorial contains the following four sections:
+
+ **A. Starting the CAPSID's web application and logging as the administrative user**
+ **B. Creating projects and loading samples using the CaPSID's web application**
+ **C. Running the CaPSID's Pipeline**
+ **D. Viewing Data**
+
+## A. Starting the CAPSID's web application and logging as the administrative user
 
 The first thing that a user needs to do after installation is to login in order to get access to the web application, the steps on how to do that are shown below:
 
@@ -59,7 +66,7 @@ Note: Admin can delete the user directly from the DB by enter the following comm
     >> db.userRole.remove({user:id})
 
 
-## B. Creating projects and loading samples using CaPSID's web application 
+## B. Creating projects and loading samples using the CaPSID's web application 
 
 Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.    
 
@@ -199,7 +206,7 @@ The user can now generate the table of statistics for the simulated dataset by r
     16:42:18 Calculating the statistics for Simulated
     16:42:36 Updating Genome collection to show which samples hit the genome...
 
-## D. Viewing your Data
+## D. Viewing Data
 The user can now view records stored in CaPSID by clicking on http://localhost:8080/capsid 
 To view the statistics table of all the hits across viral genomes the user can click in the Projects table in column "Name" on "Simulated" that will lead him to the table of statistics ("Stats") of hits across all of the genomes. The user can use the "Stats" table to rank genomes hit by using any of the four metrics that were calculated by CaPSID for each genome (Hits on Genomes, Hist on Genes, Genome Coverage, Average Gene Coverage and Max Gene Coverage).
 
