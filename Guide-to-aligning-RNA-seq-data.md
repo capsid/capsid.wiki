@@ -68,7 +68,7 @@ algorithm how many bases to take on either side of the splice junction.
 
 We have created a simulated sample by combining short read sequences from a real human transcriptome sample (that can be downloaded from [here](http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?cmd=viewer&m=data&s=viewer&run=SRR222175)) with 10000 short read sequences simulated from 10 viral genomes.
 
-The compressed simulated FASTQ file can be downloaded from [here]( 
+The compressed simulated FASTQ file (574MB) can be downloaded from [here](http://dl.dropbox.com/u/12013999/simulated_set.fq.gz). 
 
 ### Align simulated short reads against a human reference using novoalign and set the output file to the SAM format
     $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/simulated_set.fq -o SAM -r Random > human.sam
