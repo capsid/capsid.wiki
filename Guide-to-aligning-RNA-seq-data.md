@@ -29,7 +29,7 @@ Reads with too many low quality base positions are not aligned by the algorithm.
 Novoalign will attempt to align short reads against a specified pre-built index constructed from some reference genome. 
 
 ### Building a non-human reference genome
-The non-human reference genome can be built using ``capsid fasta`` command (see Creating a Fasta file in [Examples|Examples]) that will create the ``genomes.fa`` fasta file:
+The non-human reference genome can be built using ``capsid fasta`` command (see Creating a Fasta file in [[Examples|Examples]]) that will create the ``genomes.fa`` fasta file:
 
     $ capsid fasta
     $ mv genomes.fa /PATH_TO_PATHOGEN_GENOMES/
@@ -66,7 +66,7 @@ algorithm how many bases to take on either side of the splice junction.
 
 ### Simulated dataset
 
-We have created a test sample by combining short read sequences from a real human transcriptome sample  that can be downloaded here(ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR222/SRR222175/SRR222175.sra) with 1000 short read sequences simulated from 10 viral genomes each, the simulated FASTQ file can be downloaded from here. 
+We have created a test sample by combining short read sequences from a real human transcriptome sample  that can be downloaded [here](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR222/SRR222175/SRR222175.sra) with 1000 short read sequences simulated from 10 viral genomes each, the simulated FASTQ file can be downloaded from here. 
 
 ### Align simulated short reads against a human reference using novoalign and set the output file to the SAM format
     $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/simulated_set.fq -o SAM -r Random > human.sam
