@@ -64,9 +64,11 @@ algorithm how many bases to take on either side of the splice junction.
     $ cd /PATH_TO_PATHOGEN_GENOMES
     $ /PATH_TO_NOVOALIGN/novoindex genomes.nix genomes.fa
 
-### Simulated dataset
+## Simulated dataset
 
-We have created a test sample by combining short read sequences from a real human transcriptome sample  that can be downloaded [here](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByRun/sra/SRR/SRR222/SRR222175/SRR222175.sra) with 1000 short read sequences simulated from 10 viral genomes each, the simulated FASTQ file can be downloaded from here. 
+We have created a simulated sample by combining short read sequences from a real human transcriptome sample (that can be downloaded from [here](http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?cmd=viewer&m=data&s=viewer&run=SRR222175)) with 10000 short read sequences simulated from 10 viral genomes.
+
+The compressed simulated FASTQ file can be downloaded from [here]( 
 
 ### Align simulated short reads against a human reference using novoalign and set the output file to the SAM format
     $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/simulated_set.fq -o SAM -r Random > human.sam
