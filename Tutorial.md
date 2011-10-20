@@ -63,7 +63,7 @@ Note: Admin can delete the user directly from the DB by enter the following comm
 
 Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.    
 
-As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated sample dataset see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].
+As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].
 
 ### 1. Adding a Project
 Click ``Create Project`` and enter the following project details:
@@ -99,7 +99,11 @@ Click ``Add Alignment`` and enter the following details:
 Now that we have our project setup, we can enter data using the pipeline. 
 
 ## Running the Pipeline
-For a detailed look at using the Pipeline, see our [[Examples|Examples]]
+In this section we will explain how to run the CaPSID's pipeline. The CaPSID's pipeline executes  
+
+
+
+For a more detailed look at using the Pipeline, see our [[Examples|Examples]]
 
 ### Download Simulated Data
 You can download the simulated data together with the human genome GenBank file (human-genomes.gbff) used in this tutorial [here](http://dl.dropbox.com/u/477908/caspid-demo.tar.gz) or by entering the following commands in your terminal:
