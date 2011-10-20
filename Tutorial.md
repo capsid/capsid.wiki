@@ -98,7 +98,7 @@ Click ``Add Alignment`` and enter the following details:
 
 After the alignment information for the sample was entered, the user has completed the project setup part of this tutorial. Next step involves loading alignment records for the sample created as described above using the CaPSID's pipeline.
 
-## Running CaPSID's Pipeline
+## C. Running the CaPSID's Pipeline
 The CaPSID's pipeline implements a computational approach known as “digital subtraction” which subtracts known human short read sequences from human samples leaving candidate nonhuman sequences to be aligned against known pathogen reference sequences. In order to execute the digital subtraction CaPSID's pipeline needs two BAM files for each sequenced sample. The first BAM file should contain sample's reads aligned to a pathogen genome(s) and a second BAM file should contain reads aligned to a human reference genome.
 
 **Note: The choice of the short read aligner algorithm is up to the user, however the aligner should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported.** 
@@ -199,5 +199,10 @@ The user can now generate the table of statistics for the simulated dataset by r
     16:42:18 Calculating the statistics for Simulated
     16:42:36 Updating Genome collection to show which samples hit the genome...
 
-## Viewing your Data
-Return to http://localhost:8080/capsid to view the results of the pipeline.
+## D. Viewing your Data
+The user can now view records stored in CaPSID by clicking on http://localhost:8080/capsid 
+To view the statistics table of all the hits across viral genomes the user can click in the Projects table in column "Name" on "Simulated" that will lead him to the table of statistics ("Stats") of hits across all of the genomes. The user can use the "Stats" table to rank genomes hit by using any of the four metrics that were calculated by CaPSID for each genome (Hits on Genomes, Hist on Genes, Genome Coverage, Average Gene Coverage and Max Gene Coverage).
+
+### Browsing across genomes hit 
+In the "Stats" table the user can click on any genome of his choice under "Links" or "Accession", this should lead him to a table with statistics for that genome, when clicking on Map with JBrowse the user can examine the distribution of hits across the genome across any given sample.
+     
