@@ -63,7 +63,7 @@ Note: Admin can delete the user directly from the DB by enter the following comm
 
 Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.    
 
-As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. 
+As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated sample dataset see [[Examples|Examples]]
 
 ### 1. Adding a Project
 Click ``Create Project`` and enter the following project details:
