@@ -56,7 +56,7 @@ Note: Admin can delete the user directly from the DB by enter the following comm
     >> username = "username_to_delete"
     >> id = db.user.findOne({username:username}, {_id:1})._id
     >> db.user.remove({_id:id})
-    >> db.userRole.remove({userId:id})
+    >> db.userRole.remove({user:id})
 
 
 ## Creating projects and loading samples using CaPSID's web application 
