@@ -15,8 +15,11 @@ The purpose of this tutorial is to take users from creating a project and loadin
 This tutorial contains the following four sections:
 
  **A. Starting the CAPSID's web application and logging as the administrative user**
+
  **B. Creating projects and loading samples using the CaPSID's web application**
+
  **C. Running the CaPSID's Pipeline**
+
  **D. Viewing Data**
 
 ## A. Starting the CAPSID's web application and logging as the administrative user
