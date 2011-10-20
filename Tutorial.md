@@ -12,7 +12,7 @@ The CaPSID platform has three components:
 
 The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
-## Starting CAPSID's web application and logging as the administrative user
+## A. Starting CAPSID's web application and logging as the administrative user
 
 The first thing that a user needs to do after installation is to login in order to get access to the web application, the steps on how to do that are shown below:
 
@@ -59,7 +59,7 @@ Note: Admin can delete the user directly from the DB by enter the following comm
     >> db.userRole.remove({user:id})
 
 
-## Creating projects and loading samples using CaPSID's web application 
+## B. Creating projects and loading samples using CaPSID's web application 
 
 Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.    
 
@@ -99,14 +99,16 @@ Click ``Add Alignment`` and enter the following details:
 After the alignment information for the sample was entered, the user has completed the project setup part of this tutorial. Next step involves loading alignment records for the sample created as described above using the CaPSID's pipeline.
 
 ## Running CaPSID's Pipeline
-The CaPSID's pipeline implements a computational approach known as “digital subtraction” which subtracts known human short read sequences from human samples leaving candidate nonhuman sequences to be aligned against known pathogen reference sequences. In order to execute the digital subtraction CaPSID's pipeline needs two BAM files for each sequenced sample. **The first BAM file should contain sample's reads aligned to a pathogen genome(s) and a second BAM file should contain reads aligned to a human reference genome.** 
+The CaPSID's pipeline implements a computational approach known as “digital subtraction” which subtracts known human short read sequences from human samples leaving candidate nonhuman sequences to be aligned against known pathogen reference sequences. In order to execute the digital subtraction CaPSID's pipeline needs two BAM files for each sequenced sample. The first BAM file should contain sample's reads aligned to a pathogen genome(s) and a second BAM file should contain reads aligned to a human reference genome.
 
-**Note: The short read aligner algorithm should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported.** 
+**Note: The choice of the short read aligner algorithm is up to the user, however the aligner should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported.** 
 
-For a more detailed on how to run the Pipeline, see our [[Examples|Examples]]
+For more details on how to use the Pipeline, see our [[Examples|Examples]]
 
-### Download Simulated Data
-You can download the simulated data together with the human genome GenBank file (human-genomes.gbff) used in this tutorial [here](http://dl.dropbox.com/u/477908/caspid-demo.tar.gz) or by entering the following commands in your terminal:
+To run the pipeline the user will first need to execute following steps:
+
+### 1. Download Demo data
+For this tutorial the user will need to download the compressed demo data that we have made available from [here](http://dl.dropbox.com/u/477908/caspid-demo.tar.gz) or by entering the following commands in the terminal:
 
     $ wget http://dl.dropbox.com/u/477908/caspid-demo.tar.gz
     $ tar xvf caspid-demo.tar.gz
@@ -122,8 +124,8 @@ The following files should be contained in the download:
     nova_a1.virus.sortedBycoord.bam         Virus BAM file
     nova_a1.virus.sortedBycoord.bam.bai     Virus BAM index
 
-### Configuration
-Since this is the first time running the pipeline you should run the ``configure`` command to create the config and log files for CaPSID and setup MongoDB with the required indexes and javascript functions. make sure to enter the correct information for your MongoDB server:
+### 2. Configure the pipeline 
+Since the pipeline is run for the first time the user should run the ``configure`` command to create the config and log files for CaPSID and setup MongoDB with the required indexes and javascript functions. The user should make sure to enter the correct information for its MongoDB server:
 
     $ capsid configure
     Please enter the settings for your MongoDB server:
@@ -136,21 +138,21 @@ Since this is the first time running the pipeline you should run the ``configure
     Adding JavaScript...
     Done!
 
-If CaPSID cannot find your MongoDB server, you will recieve an error similar to this:
+Note : If CaPSID cannot find user's  MongoDB server, the user will recieve an error similar to this:
 
     AutoReconnect: could not connect to localhost:27017: [Errno 111] Connection refused
 
-Make sure you have the address right and that MongoDB is running and accepting connections.
+The user should make sure to have the IP address right and that MongoDB is running and accepting connections.
 
-You can find the created log and configuration files in your ``~/.capsid`` folder.
+The user can find additional information in the created log and configuration files in his ``~/.capsid`` folder.
 
-### Adding Genomes
-Download the viral RefSeq release from NCBI and extract to a folder:
+### 3. Add Genomes to the database 
+CaSPID's database is for now empty and the user will have to populate it with genomes of his choice. **Note that CaPSID for now can only process files in the GenBank format.** In this tutorial the user will have to download viral genomes from NCBI and extract it to a folder of his choice as shown below: 
 
     $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
     $ gunzip viral.1.genomic.gbff.gz
 
-Use the ``gbloader`` to add viral genomes and their features to the Database:
+The user can now use CaPSID's ``gbloader`` to add viral genomes and their features to the database:
 
     $ capsid gbloader viral.1.genomic.gbff
     16:16:44 Scanning GenBank File viral.1.genomic.gbff
@@ -162,17 +164,19 @@ Use the ``gbloader`` to add viral genomes and their features to the Database:
     16:17:45 Adding Sequences...
     16:18:03 3959 Sequences added successfully!
 
-Use the ``gbloader`` to add human genomes to the Database:
+The next step for the user is to load the human genome in the database using ``gbloader``:
 
     $ capsid gbloader human-genomes.gbff
 
-### Creating a Fasta file
-If you want, you can now output the Genomes in ``fasta`` format. You do not need to do this step to complete the tutorial:
+Note that both the human and pathogen reference genomes are necessary for the execution of the digital subtraction.
 
-    $ capsid fasta
+Note: The user can create a fasta reference files from genomes stored in the database by using the CaPSID's **fasta** command as shown below:
 
-### Adding Data from Bam Files
-Run the ``subtraction`` on Virus and Human BAM files using the alignment name we created in the webapp:
+    $ capsid fasta pathogen.fa
+
+
+### 4. Load alignment records into CaPSID's database 
+To execute the digital subtraction the user will need to run CaPSID's ``subtraction`` command on Virus and Human BAM files that were downloaded in step 1 of this section. The user will need to use the alignment name that he/she has created in the above section B step 2. 
     
     $ capsid subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam simulated --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
     16:38:18 Finding mapped alignments in the Xeno BAM file...
@@ -188,8 +192,8 @@ Run the ``subtraction`` on Virus and Human BAM files using the alignment name we
     16:38:58 Reads that map in Xeno and Human: 17499
     16:38:58 Intersecting unmapped alignments added to database: 0
 
-### Calculating the Statistics
-Calculate the statistics of your data by running ``statistics`` on your project:
+### 5. Generate the table of hits and statistics  
+The user can now generate the table of statistics for the simulated dataset by running the CaSPID's ``statistics`` command and making sure that he/she specifies the project name as specified in section B step 1 under Label (in this case Label: simu)
 
     $ capsid statistics simu
     16:42:18 Calculating the statistics for Simulated
