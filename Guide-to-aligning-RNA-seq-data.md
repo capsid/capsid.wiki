@@ -78,7 +78,7 @@ The compressed simulated FASTQ file can be downloaded from [here](
 
 Note that here we use **-r All** argument which tells novoalign to report all reads with multiple alignment locations
 
-## Converting SAM format to BAM format
+## Converting SAM to BAM format
 
 In this section we will show how to convert files in the SAM format to Binary alignment/Map (BAM) format.  
 
