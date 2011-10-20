@@ -12,7 +12,7 @@ The CaPSID platform has three components:
 
 The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
-This tutorial contains the following four sections:
+**This tutorial contains the following four sections:**
 
  **A. Starting the CAPSID's web application and logging as the administrative user**
 
