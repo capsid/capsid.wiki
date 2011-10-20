@@ -184,7 +184,6 @@ Note: The user can create a fasta reference files from genomes stored in the dat
 
     $ capsid fasta pathogen.fa
 
-
 ### 4. Load alignment records into CaPSID's database 
 To execute the digital subtraction the user will need to run CaPSID's ``subtraction`` command on Virus and Human BAM files that were downloaded in step 1 of this section. The user will need to use the alignment name that he/she has created in the above section B step 2. 
     
@@ -211,6 +210,7 @@ The user can now generate the table of statistics for the simulated dataset by r
 
 ## D. Viewing Data
 The user can now view records stored in CaPSID by clicking on http://localhost:8080/capsid 
+
 To view the statistics table of all the hits across viral genomes the user can click in the Projects table in column "Name" on "Simulated" that will lead him to the table of statistics ("Stats") of hits across all of the genomes. The user can use the "Stats" table to rank genomes hit by using any of the four metrics that were calculated by CaPSID for each genome (Hits on Genomes, Hist on Genes, Genome Coverage, Average Gene Coverage and Max Gene Coverage).
 
 ### Browsing across genomes hit 
