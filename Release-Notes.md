@@ -4,7 +4,6 @@ Read [[Installation|Installation]] instructions for how to set up the software a
 <thead>
 <tr>
 <th>Date</th>
-<th>Release</th>
 <th>Pipeline</th>
 <th>Web Application</th>
 <th>Comments</th>
@@ -12,10 +11,23 @@ Read [[Installation|Installation]] instructions for how to set up the software a
 </thead>
 <tbody>
 <tr>
+<td>20 Oct 2011</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0.1">Version 1.0.1</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.1.war">Version 1.0.1</a></td>
+<td>Web Application Updates</td>
+</tr>
+
+<tr>
+<td>19 Oct 2011</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0.1">Version 1.0.1</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.war">Version 1.0</a></td>
+<td>Pipeline Updates</td>
+</tr>
+
+<tr>
 <td>7 Oct 2011</td>
-<td>1.0</td>
-<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0">capsid-pipeline-1.0.tar.gz</a></td>
-<td><a href="https://github.com/downloads/capsid/capsid-webapp/caspid-webapp-1.0.tar.gz">caspid-webapp-1.0.tar.gz</a></td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0">Version 1.0</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.war">Version 1.0</a></td>
 <td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
