@@ -213,8 +213,8 @@ The user can now view records stored in CaPSID by clicking on http://localhost:8
 
 To view the statistics table of all the hits across viral genomes the user can click in the Projects table in column "Name" on "Simulated" that will lead him to the table of statistics ("Stats") of hits across all of the genomes. The user can use the "Stats" table to rank genomes hit by using any of the four metrics that were calculated by CaPSID for each genome (Hits on Genomes, Hist on Genes, Genome Coverage, Average Gene Coverage and Max Gene Coverage).
 
-### Browsing across genomes hit 
-In the "Stats" table the user can click on any genome of his choice under "Links" or "Accession", this should lead him to a table with statistics for that genome, when clicking on "Map with JBrowse" the user can examine the distribution of hits across the genome across any given sample.
+### Browsing across significantly hit genomes 
+In the "Stats" table the user can click on any genome of his choice under "Links" or "Accession", this should lead him to the table of statistics for that genome, when clicking on "Map with JBrowse" the user can examine the distribution of reads (or hits) across the genome's sequence for any given sample.
 ***
 
      
