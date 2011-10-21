@@ -51,7 +51,7 @@ If a user wants user-access-control, the admin can add users to the CaPSID datab
 - Give the user admin access
 - Save changes
 
-#### Note: Deleting a User
+##### Note: Deleting a User
 There is no interface for deleting users at the moment, but to remove a user's access:
 
 - Log in as an admin-level user
