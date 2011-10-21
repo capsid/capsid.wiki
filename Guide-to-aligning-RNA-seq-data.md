@@ -66,7 +66,7 @@ algorithm how many bases to take on either side of the splice junction.
 
 ## Simulated dataset
 
-We have created a simulated sample by combining short read sequences from a real human transcriptome sample (that can be downloaded from [here](http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?cmd=viewer&m=data&s=viewer&run=SRR222175)) with 10000 short read sequences simulated from 10 viral genomes.
+We have created a simulated dataset by combining short read sequences from a real human transcriptome sample (which can be downloaded from [here](http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?cmd=viewer&m=data&s=viewer&run=SRR222175)) with 10000 short read sequences simulated from 10 viral genomes.
 
 The compressed simulated FASTQ file (574MB) can be downloaded from [here](http://dl.dropbox.com/u/12013999/simulated_set.fq.gz). 
 
