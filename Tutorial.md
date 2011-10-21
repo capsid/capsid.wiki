@@ -185,7 +185,7 @@ Note: The user can create a fasta reference files from genomes stored in the dat
     $ capsid fasta pathogen.fa
 
 ### 4. Load alignment records into CaPSID's database 
-To execute the digital subtraction the user will need to run CaPSID's ``subtraction`` command on Virus and Human BAM files that were downloaded in step 1 of this section. The user will need to use the alignment name that he/she has created in the above section B step 2. 
+To execute the digital subtraction the user will need to run CaPSID's ``subtraction`` command on Virus and Human BAM files that were downloaded in step 1 of this section. The user will need to use the alignment name that he/she has created in the above section B step 3 under ``name``. 
     
     $ capsid subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam simulated --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
     16:38:18 Finding mapped alignments in the Xeno BAM file...
