@@ -201,6 +201,8 @@ To execute the digital subtraction the user will need to run CaPSID's ``subtract
     16:38:58 Reads that map in Xeno and Human: 17499
     16:38:58 Intersecting unmapped alignments added to database: 0
 
+Note: If both the mapped and unmapped reads are to be loaded use the optional argument: --fetch_unmapped 
+
 ### 5. Generate the table of hits and statistics  
 The user can now generate the table of statistics for the simulated dataset by running the CaSPID's ``statistics`` command and making sure that he/she specifies the project name as specified in section B step 1 under Label (in this case Label: simu)
 
