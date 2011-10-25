@@ -174,11 +174,11 @@ The user can now use CaPSID's ``gbloader`` to add viral genomes and their featur
     16:17:45 Adding Sequences...
     16:18:03 3959 Sequences added successfully!
 
+Note that both the human and pathogen reference genomes are necessary for the execution of the digital subtraction.
+
 The next step for the user is to load the human genome in the database using ``gbloader``:
 
     $ capsid gbloader human-genomes.gbff
-
-Note that both the human and pathogen reference genomes are necessary for the execution of the digital subtraction.
 
 Note: The user can create a fasta reference files from genomes stored in the database by using the CaPSID's **fasta** command as shown below:
 
@@ -201,7 +201,7 @@ To execute the digital subtraction the user will need to run CaPSID's ``subtract
     16:38:58 Reads that map in Xeno and Human: 17499
     16:38:58 Intersecting unmapped alignments added to database: 0
 
-Note: If both the mapped and unmapped reads are to be loaded use the optional argument: --fetch_unmapped 
+Note: If both the mapped and unmapped reads are to be loaded use the optional argument: --fetch_unmapped in the command line above. 
 
 ### 5. Generate the table of hits and statistics  
 The user can now generate the table of statistics for the simulated dataset by running the CaSPID's ``statistics`` command and making sure that he/she specifies the project name as specified in section B step 1 under Label (in this case Label: simu)
