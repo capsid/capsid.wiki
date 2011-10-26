@@ -182,7 +182,7 @@ The next step for the user is to load the human genome in the database using ``g
 
 Note: The user can create a fasta reference files from genomes stored in the database by using the CaPSID's **fasta** command as shown below:
 
-    $ capsid fasta pathogen.fa
+    $ capsid fasta 
 
 ### 4. Load alignment records into CaPSID's database 
 To execute the digital subtraction the user will need to run CaPSID's ``subtraction`` command on Virus and Human BAM files that were downloaded in step 1 of this section. The user will need to use the alignment name that he/she has created in the above section B step 3 under ``name``. 
