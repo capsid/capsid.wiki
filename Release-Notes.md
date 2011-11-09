@@ -11,6 +11,12 @@ Read [[Installation|Installation]] instructions for how to set up the software a
 </thead>
 <tbody>
 <tr>
+<td>28 Oct 2011</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0.1">Version 1.0.1</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.2.war">Version 1.0.2</a></td>
+<td>Web Application Updates</td>
+</tr>
+<tr>
 <td>20 Oct 2011</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0.1">Version 1.0.1</a></td>
 <td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.1.war">Version 1.0.1</a></td>
@@ -29,6 +35,11 @@ Read [[Installation|Installation]] instructions for how to set up the software a
 <td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
+
+## 28 Oct 2011
+### Web Application - v1.0.2
+#### Fixes
+* Fixes JBrowse caching old tracks
 
 ## 20 Oct 2011
 ### Web Application - v1.0.1
