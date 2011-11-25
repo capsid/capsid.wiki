@@ -4,6 +4,7 @@ Read [[Installation|Installation]] instructions for how to set up the software a
 <thead>
 <tr>
 <th>Date</th>
+<th>Version</th>
 <th>Pipeline</th>
 <th>Web Application</th>
 <th>Comments</th>
@@ -11,30 +12,67 @@ Read [[Installation|Installation]] instructions for how to set up the software a
 </thead>
 <tbody>
 <tr>
+<td>25 Nov 2011</td>
+<td>1.1</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.1">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.1.tgz">Download</a></td>
+<td>Admin UI; Pair-end support</td>
+</tr>
+<tr>
 <td>28 Oct 2011</td>
+<td>N/A</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0.1">Version 1.0.1</a></td>
 <td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.2.war">Version 1.0.2</a></td>
 <td>Web Application Updates</td>
 </tr>
 <tr>
 <td>20 Oct 2011</td>
+<td>N/A</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0.1">Version 1.0.1</a></td>
 <td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.1.war">Version 1.0.1</a></td>
 <td>Web Application Updates</td>
 </tr>
 <tr>
 <td>19 Oct 2011</td>
+<td>N/A</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0.1">Version 1.0.1</a></td>
 <td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.war">Version 1.0</a></td>
 <td>Pipeline Updates</td>
 </tr>
 <tr>
 <td>7 Oct 2011</td>
+<td>N/A</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.0">Version 1.0</a></td>
 <td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.0.war">Version 1.0</a></td>
 <td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
+
+## Version 1.1 - 25 Nov 2011
+
+### Web Application
+
+**FEATURES**  
+
+* New Admin Interface
+* Role have access levels for more control over user access
+* LDAP option when creating a new user to stop credentials from being sent to keep login control with the LDAP server
+* Project owners can control the visibility of their project and user access levels
+* Create Alignments from Project page
+* Project/Samples/Alignemnts and Users can all be edited and delete
+* Reads that map to both pathogen and reference genomes are highlighted
+
+**FIXES**  
+
+* Popups populated through ajax calls
+* Grids refreshed rather than forcing page reload
+* Moved Admin link to nav bar
+
+### Pipeline
+
+**FEATURES**  
+
+* Adds support for pair-end reads
 
 ## 28 Oct 2011
 ### Web Application - v1.0.2
