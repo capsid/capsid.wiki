@@ -4,5 +4,5 @@ Welcome to the CaPSID wiki!
 - [[Tutorial|Tutorial]]
 - [[Examples|Examples]]
 - [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]]
-- [[Templates for Configuration files|Templates for Configuration files]] 
+- [[Configuration file template|Configuration file template]] 
 - [[Release Notes|Release Notes]]
