@@ -22,7 +22,7 @@ The purpose of this tutorial is to take users from creating a project and loadin
 
  **B. Creating projects and loading samples using the CaPSID's web application**
 
- **C. **
+ **C.**
    *a) Running the CaPSID's Pipeline*
    *b) Pre-processing of FATSQ files using CaPSID's Utilities*  
  
