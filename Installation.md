@@ -5,45 +5,15 @@ The web application archives are called capsid-webapp-X.Y.Z.war where X.Y.Z is t
 CaPSID is designed as three separate components: A database, a pipeline and a web application. These components can be installed together or on separate computers.
 
 ## Dependencies
-- [MongoDb][] - Scalable, high-performance, open source, document-oriented database. 
-- [Sun Java 6][Java] - Needed for Grails Applications - Version >= **1.6.0_26**
-- [Python][] - Python 2.6+ supported. No support for Python 3 at the moment.
-- Java Web Server needed to run the CaPSID web application
-- [SamTools][]
-- [Picard][]
-
-[MongoDB]: http://www.mongodb.org/ 
-[Java]: http://www.java.com/en/
-[Python]: http://www.python.org/
-[SamTools]: http://samtools.sourceforge.net/
-[Picard]: http://picard.sourceforge.net/index.shtml
+The following instruction assume you have installed the required dependencies. See the [[Dependencies|Dependencies]] page for a installation instructions. 
 
 ## Database
 To start running CaPSID you will need a working installation of MongoDB (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running:
 
     $ mongod
 
-For full instructions on how to install MongoDB on Ubuntu see their [Installation Guide](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages).
-
 ## Pipeline
 CaPSID's pipline is available as a package in the [Python Package Index](http://pypi.python.org/pypi/capsid).
-
-### Dependencies
-In order to run CaPSID's pipeline, you will need to install the following dependencies:
-
-- [BioPython][] - Tools for biological computation.
-- [PyMongo][] - Python module needed for working with MongoDB.
-- [pysam][] -  Python module for reading and manipulating Samfiles.
-- [bx-python][] - Python library and associated set of scripts to allow for rapid implementation of genome scale analyses.
-
-[BioPython]: http://biopython.org/wiki/Main_Page
-[PyMongo]: http://api.mongodb.org/python/current/
-[pysam]: http://code.google.com/p/pysam/
-[bx-python]: https://bitbucket.org/james_taylor/bx-python/wiki/Home
-
-For more detailed instructions on how to install the dependencies, pick your operating system from this list:
-
-- [[Installing CaPSID dependencies on Ubuntu|Installing on Ubuntu]]
 
 ### Installing with Pip
 [Pip][] is the preferred installation method on platforms other than Windows:
@@ -70,7 +40,7 @@ To upgrade do:
     $ sudo easy_install -U capsid
 
 ### Building from sources
-If you'd rather install directly from the source (i.e. to stay on the bleeding edge), check out the latest source from github:
+If you'd rather install directly from the source, check out the latest source from github:
 
     $ git clone git://github.com/capsid/capsid-pipeline.git capsid
     $ cd capsid
@@ -81,26 +51,19 @@ If you'd rather install directly from the source (i.e. to stay on the bleeding e
 
 ## Web Application
 
-CaPSID Web Application distributions are located at https://github.com/capsid/capsid-webapp/downloads :
+CaPSID Web Application distributions are located at https://github.com/capsid/capsid-webapp/downloads and released as war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war:
 
     capsid-webapp-X.Y.Z.war    WAR file containing the web application
-    capsid-config.groovy       Configuration file written in Groovy
-    capsid-datasource.groovy   Data Sources file written in Groovy
 
-### Dependencies
-To run the Grails web application you will have to install Sun/Oracle JDK and JRE:
+To run the CaPSID web application you should download the war file and move it somewhere your Java web server can find it:
 
-- [[Installing Oracle Java on Ubuntu|Installing Oracle Java on Ubuntu]]
-
-Web app releases are in war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war. To install the CaPSID web application you should extract the tar.gz to a temp folder and put the war file somewhere Tomcat can find it:
-
-    $ tar -xvf capsid-webapp-X.Y.Z.tar.gz
     $ mv capsid-webpapp-X.Y.Z.war /PATH_TO_WEBSERVER/capsid.war
+
+### Configuration File (Optional)
 
 Next you should move the capsid configuration files. For now lets put them in the same folder as the war file:
 
-    $ mv capsid-config.groovy /PATH_TO_WEBSERVER/
-    $ mv capsid-datasource.groovy /PATH_TO_WEBSERVER/ 
+    $ mv capsid-config.groovy /PATH_TO_WEBSERVER/ 
 
 Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG_LOCATION`` and ``CAPSID_DATASOURCE_LOCATION`` that will point to the location of ``capsid-config.groovy`` and  ``capsid-config.groovy`` respectively:
 
@@ -108,9 +71,6 @@ Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG
     CAPSID_DATASOURCE_LOCATION=/PATH_TO_WEBSERVER/capsid-datasource.groovy
 
 You can add those lines to your ``/etc/environment`` so they are automatically set when the server restarts.
-
-### Configuration
-[[Templates for Configuration files|Templates for Configuration files]] 
 
 #### LDAP
 You can connect to CaPSID using you LDAP server by uncommenting the following lines ``capsid-config.groovy`` and using your LDAP settings:
