@@ -1,6 +1,6 @@
 ## Supported OS
 
-CaPSID supports Linux and OS X platforms. Currently tested on:
+**CaPSID** supports Linux and OS X platforms. Currently tested on:
 
 - [Ubuntu][] 10.04+ | [Mac OS X][] 10.6+
 
@@ -22,7 +22,7 @@ CaPSID supports Linux and OS X platforms. Currently tested on:
 
 ## Pipeline
 
-In order to run CaPSID's pipeline, you will need the following dependencies:
+In order to run **CaPSID**'s pipeline, you will need the following dependencies:
 
 - [Python][] - Python 2.6+ supported. No support for Python 3 at the moment.
 - Python Modules - [BioPython][] | [PyMongo][] | [pysam][] | [bx-python][] | [mongokit][]
