@@ -27,7 +27,7 @@ Make sure you version of Java is at least *1.6.0_26*:
     Java(TM) SE Runtime Environment (build 1.6.0_26-b03)
     Java HotSpot(TM) 64-Bit Server VM (build 20.1-b02, mixed mode)
 
-Adding `JAVA_HOME` to `/etc/environment`:
+Add `JAVA_HOME` to `/etc/environment`:
 
     $ JAVA_HOME=/usr/lib/jvm/java-6-sun
     
@@ -67,6 +67,21 @@ If you wish to install the pipeline dependencies on their own before the pipelin
     $ sudo pip install biopython pymongo pysam bx-python mongokit -U
 
 ### Installing Picard *(Optional)*
-[Picard][] is a  Java-based command-line program that **CaPSID** uses to convert SAM files into collapsed BAM files. This functionally is not needed for the main pipeline, but may be useful to some users. For more information on Picard, see their [wiki](http://sourceforge.net/apps/mediawiki/picard/).
+[Picard][] is a  Java-based command-line program that **CaPSID** uses to convert SAM files into collapsed BAM files. This functionally is not needed for the main pipeline, but may be useful to some users.
 
 [Picard]: http://picard.sourceforge.net/
+
+[Download the latest version](http://sourceforge.net/projects/picard/files/latest/download?source=files) of Picard and extract the zip file. This can be done on the command line with the following commands:
+
+    $ wget http://sourceforge.net/projects/picard/files/latest/download?source=files -O picard-tools.zip
+    $ unzip picard-tools.zip
+
+Add `PICARD_HOME` to `/etc/environment`:
+
+    $ PICARD_HOME=/PATH_TO/picard-tools
+    
+You may need to source the file or restart before it will work:
+    
+    $ source /etc/environment
+
+For more information on Picard, see their [wiki](http://sourceforge.net/apps/mediawiki/picard/).
