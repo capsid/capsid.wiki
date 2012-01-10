@@ -1,7 +1,7 @@
 These instructions are for Ubuntu 10.04+. You will need to make sure that your username is on the sudo authorized list located at ``/etc/sudoers``.
 
 ## Installing Python Modules
-The recommended way of installing CaPSID is using [PIP](http://pypi.python.org/pypi/pip), which will take care of the dependencies automatically. If you cannot use PIP, **CaPSID** dependencies can be installed using *easy_install* or from their sources.
+The recommended way of installing CaPSID is using [pip](http://pypi.python.org/pypi/pip), which will take care of the dependencies automatically. If you cannot use pip, **CaPSID** dependencies can be installed using *easy_install* or from their sources.
 
 Ubuntu 10.04:
 
