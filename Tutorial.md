@@ -2,13 +2,17 @@
 
 CaPSID (Computational Pathogen Sequence IDentification) is a comprehensive bioinformatics platform for identifying, querying and visualizing both exogenous and endogenous pathogen nucleotide sequences in tumor genomes and transcriptomes. 
 
-The CaPSID platform has three components: 
+The CaPSID platform has three components as shown in figure 1: 
 
 1. A computational pipeline written in Python for executing digital subtraction.
 
 2. A core MongoDB database for storing reference sequences and alignment results.
 
 3. A web application for visualizing and querying data. 
+
+
+Figure 1 - CaPSID's platform.
+
 
 The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
