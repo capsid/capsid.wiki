@@ -24,9 +24,9 @@ The purpose of this tutorial is to take users from creating a project and loadin
 
  **C.**
 
-    a) Running the CaPSID's Pipeline
+    **a) Running the CaPSID's Pipeline**
 
-    b) Pre-processing of FATSQ files using CaPSID's Utilities  
+    **b) Pre-processing of FATSQ files using CaPSID's Utilities**  
  
 **D. Viewing Data**
 
