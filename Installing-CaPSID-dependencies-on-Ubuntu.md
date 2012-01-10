@@ -65,3 +65,8 @@ If you wish to install the pipeline dependencies on their own before the pipelin
 
     $ sudo pip install numpy Cython anyjson -U
     $ sudo pip install biopython pymongo pysam bx-python mongokit -U
+
+### Installing Picard *(Optional)*
+[Picard][] is a  Java-based command-line program that **CaPSID** uses to convert SAM files into collapsed BAM files. This functionally is not needed for the main pipeline, but may be useful to some users. For more information on Picard, see their [wiki](http://sourceforge.net/apps/mediawiki/picard/).
+
+[Picard]: http://picard.sourceforge.net/
