@@ -1,9 +1,16 @@
-Welcome to the CaPSID wiki!
+CaPSID (Computational Pathogen Sequence IDentification) is a comprehensive open source platform which integrates a high-performance computational pipeline for pathogen sequence identification and characterization in human genomes and transcriptomes together with a scalable results database and a user-friendly web-based software application for managing, querying and visualizing results.
 
+### Read these first
+
+- [[Dependencies|Dependencies]]
+- [[Quick Start|Quick Start]]
 - [[Installation|Installation]]
 - [[Tutorial|Tutorial]]
-- [[Examples|Examples]]
+
+### Documentation
+
 - [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]]
 - [[CaPSID's utils howto|CaPSID's utils howto]]
 - [[Configuration file template|Configuration file template]] 
+- [[Examples|Examples]]
 - [[Release Notes|Release Notes]]
