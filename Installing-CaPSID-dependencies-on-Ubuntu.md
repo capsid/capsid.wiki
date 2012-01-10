@@ -1,22 +1,24 @@
+These instructions are for Ubuntu 10.04+. You will need to make sure that your username is on the sudo authorized list located at `/etc/sudoers`.
+
 ## Database
 MongoDB can be either be [downloaded](http://www.mongodb.org/downloads) or installed using the [Ubuntu package manager](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages).  
 
 ## Web Application
 ### Installing Oracle Java on Ubuntu
 
-Installing Oracle Java on Ubuntu 10.04/10.10 using apt-get:
+Adding repository source for Java on Ubuntu 10.04/10.10:
 
-    sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
-    sudo apt-get update
-    sudo apt-get install sun-java6-jre sun-java6-bin sun-java6-jdk sun-java6-plugin sun-java6-fonts
-    sudo update-java-alternatives -s java-6-sun
+    $ sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
 
-Installing Oracle Java on Ubuntu 11.04+ using apt-get:
+Adding repository source for Java on Ubuntu 11.04+:
 
-    sudo add-apt-repository "deb http://archive.canonical.com/ natty partner"
-    sudo apt-get update
-    sudo apt-get install sun-java6-jre sun-java6-bin sun-java6-jdk sun-java6-plugin sun-java6-fonts
-    sudo update-java-alternatives -s java-6-sun
+    $ sudo add-apt-repository "deb http://archive.canonical.com/ natty partner"
+
+Installing Oracle Java package:
+
+    $ sudo apt-get update
+    $ sudo apt-get install sun-java6-jre sun-java6-bin sun-java6-jdk sun-java6-plugin sun-java6-fonts
+    $ sudo update-java-alternatives -s java-6-sun
 
 Make sure you version of Java is at least *1.6.0_26*:
 
@@ -27,20 +29,39 @@ Make sure you version of Java is at least *1.6.0_26*:
 
 Adding `JAVA_HOME` to `/etc/environment`:
 
-    JAVA_HOME=/usr/lib/jvm/java-6-sun
+    $ JAVA_HOME=/usr/lib/jvm/java-6-sun
     
-You may need to source the file before it will work:
+You may need to source the file or restart before it will work:
     
-    source /etc/environment
+    $ source /etc/environment
 
 ### Installing a Java Web Server (Optional)
 
-If you do not wish to run CaPSID using its embedded web server, you will need to install your own. One of the following is recommend:  
+If you do not wish to run **CaPSID** using its embedded web server, you will need to install your own. One of the following is recommend:  
 
- - [Jetty][] - `sudo apt-get install jetty`
- - [Tomcat][] - `sudo apt-get install tomcat7`
+ - [Jetty][] - `$ sudo apt-get install jetty`
+ - [Tomcat][] - `$ sudo apt-get install tomcat7`
 
 [Jetty]: http://www.eclipse.org/jetty/
 [Tomcat]: http://tomcat.apache.org/
 
 ## Pipeline
+
+The recommended way of installing the **CaPSID** pipeline is using [pip](http://pypi.python.org/pypi/pip), which will take care of the dependencies automatically. If you cannot use *pip*, **CaPSID** dependencies can be installed using either *easy_install* or from their sources.
+
+Installing Python and Pip on Ubuntu 10.04:
+
+    $ sudo apt-get install python python-dev
+    $ sudo easy_install pip
+    $ sudo pip install pip -U
+
+Installing Python and Pip on Ubuntu 10.10+:
+
+    $ sudo apt-get install python python-dev python-pip
+    $ sudo pip install pip -U
+
+### Installing Python Modules *(Optional)*
+If you wish to install the pipeline dependencies on their own before the pipeline, you can do so using the following commands:
+
+    $ sudo pip install numpy Cython anyjson -U
+    $ sudo pip install biopython pymongo pysam bx-python mongokit -U
