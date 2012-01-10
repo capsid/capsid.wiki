@@ -27,15 +27,13 @@ Make sure you version of Java is at least *1.6.0_26*:
     Java(TM) SE Runtime Environment (build 1.6.0_26-b03)
     Java HotSpot(TM) 64-Bit Server VM (build 20.1-b02, mixed mode)
 
-Add `JAVA_HOME` to `/etc/environment`:
-
-    $ JAVA_HOME=/usr/lib/jvm/java-6-sun
+Add `JAVA_HOME=/usr/lib/jvm/java-6-sun` to `/etc/environment`.
     
 You may need to source the file or restart before it will work:
     
     $ source /etc/environment
 
-### Installing a Java Web Server (Optional)
+### Installing a Java Web Server *(Optional)*
 
 If you do not wish to run **CaPSID** using its embedded web server, you will need to install your own. One of the following is recommend:  
 
@@ -76,9 +74,7 @@ If you wish to install the pipeline dependencies on their own before the pipelin
     $ wget http://sourceforge.net/projects/picard/files/latest/download?source=files -O picard-tools.zip
     $ unzip picard-tools.zip
 
-Add `PICARD_HOME` to `/etc/environment`:
-
-    $ PICARD_HOME=/PATH_TO/picard-tools
+Add `PICARD_HOME=/PATH_TO/picard-tools` to `/etc/environment`.
     
 You may need to source the file or restart before it will work:
     
