@@ -25,17 +25,21 @@
 In order to run **CaPSID**'s pipeline, you will need the following dependencies:
 
 - [Python][] - Python 2.6+ supported. No support for Python 3 at the moment.
-- Python Modules - [BioPython][] | [PyMongo][] | [pysam][] | [bx-python][] | [mongokit][]
+- Python Modules - [Cython][] | [numpy][] | [BioPython][] | [PyMongo][] | [pysam][] | [bx-python][] | [anyjson][] | [mongokit][]
 - [SamTools][] | [Picard][] *(Optional)*
 
 [Python]: http://www.python.org/
-[SamTools]: http://samtools.sourceforge.net/
-[Picard]: http://picard.sourceforge.net/index.shtml
+
+[Cython]: http://cython.org/
+[numpy]: http://numpy.scipy.org/
 [BioPython]: http://biopython.org/wiki/Main_Page
 [PyMongo]: http://api.mongodb.org/python/current/
 [pysam]: http://code.google.com/p/pysam/
 [bx-python]: https://bitbucket.org/james_taylor/bx-python/wiki/Home
+[anyjson]: http://pypi.python.org/pypi/anyjson/
 [mongokit]: http://namlook.github.com/mongokit/
+[SamTools]: http://samtools.sourceforge.net/
+[Picard]: http://picard.sourceforge.net/index.shtml
 
 # Installing Dependencies
 For more detailed instructions on how to install the dependencies, pick your operating system from this list:
