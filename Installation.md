@@ -7,11 +7,6 @@ CaPSID is designed as three separate components: A database, a pipeline and a we
 ## Dependencies
 The following instruction assume you have installed the required dependencies. See the [[Dependencies|Dependencies]] page for a installation instructions. 
 
-## Database
-To start running CaPSID you will need a working installation of MongoDB (1.8.3+) that will be used by both the pipeline and web application. Start the MongoDB service by running:
-
-    $ mongod
-
 ## Pipeline
 CaPSID's pipline is available as a package in the [Python Package Index](http://pypi.python.org/pypi/capsid).
 
