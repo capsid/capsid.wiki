@@ -24,7 +24,7 @@ The following instructions assume you have installed the required dependencies. 
 
 [Download](https://github.com/capsid/capsid-webapp/downloads) the latest **CaPSID** Web Application to your computer:
 
-    capsid-webapp-X.Y.Z.war    WAR file containing the web application
+    capsid-webapp-X.Y.Z.war    WAR file containing the web application where X.Y.Z is the version number
 
 ### Starting the Embedded Jetty Server
 
