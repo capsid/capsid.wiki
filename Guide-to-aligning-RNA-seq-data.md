@@ -97,15 +97,22 @@ Note that in case @SQ header lines are present in pathogen.sam the same conversi
     $ /PATH_TO_SAMTOOLS/samtools view -bhS -o pathogen.bam pathogen.sam
 
 
+## Converting SAM to BAM using PICARD 
+
+java -jar /oicr/local/analysis/sw/picard/picard-tools-1.40/SamFormatConverter.jar INPUT=pathogen.sam OUTPUT=pathogen.bam
+
+
 ## Collapsing BAM files
 
 Some datasets may contain a large number of PCR duplicates after the alignment phase. PCR duplicates are reads that arise from the same parent molecule throughout the course of many PCR cycles, because they align to the exact same location and have identical sequences these reads are uninformative and could potentially bias the analysis. PCR duplicates can be removed from a datasets using Picard's command line tool MarkDuplicates (http://picard.sourceforge.net/command-line-overview.shtml#MarkDuplicates) as we show below.
 
 In case where a single sample produces several BAM files these (BAM) files need to be merged first before they are collapsed.
 
-Merging of several bam files into a single merged.bam file is done using samtool's command **merge** as shown below:
+## using samtools
 
-    $ /PATH_TO_SAMTOOLS/samtools merge merged.bam file_1.bam file_2.bam ... etc 
+Merging of several bam files into a single merged.bam file is done using the following samtools' commands:
+
+    $ /PATH_TO_SAMTOOLS/samtools merge merged.bam file_1.bam file_2.bam ... file_n.bam
 
 before the collapsing step the merged.bam file will first need to be sorted by chromosomal coordinates 
 
@@ -118,6 +125,16 @@ and sorted alignment need to be indexed using samtools' command **index**
 In order to remove PCR duplicates we use MarkDuplicates Picard's http://picard.sourceforge.net/index.shtml command-line tool. 
 
     $ java -jar /PATH_TO_PICARD/MarkDuplicates.jar INPUT=merged.sorted.bam OUTPUT=merged.sorted.marked.bam METRICS_FILE=duplicateMETRICS.txt REMOVE_DUPLICATES=true ASSUME_SORTED=true VALIDATION_STRINGENCY=LENIENT
+
+## using PICARD 
+
+Merging and ordering (according to coordinates) of several bam files into a single reorder_merge.bam file is done using the following PICARD's commands:
+
+    $ java -jar /PATH_TO_PICARD/MergeSamFiles.jar INPUT=file_1.bam INPUT=file_2.bam INPUT=file_3.bam ... INPUT=file_n.bam OUTPUT=reorder_merge.bam SORT_ORDER=coordinate  
+
+In order to remove PCR duplicates we use MarkDuplicates Picard's http://picard.sourceforge.net/index.shtml command-line tool. 
+
+    $ java -jar /PATH_TO_PICARD/MarkDuplicates.jar INPUT=reorder_merge.bam  OUTPUT=reorder_merge_dupl_marked.bam METRICS_FILE=duplicateMETRICS.txt REMOVE_DUPLICATES=true ASSUME_SORTED=true VALIDATION_STRINGENCY=LENIENT
 
 
  
