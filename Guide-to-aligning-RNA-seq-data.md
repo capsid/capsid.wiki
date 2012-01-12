@@ -98,7 +98,7 @@ Note that in case @SQ header lines are present in pathogen.sam the same conversi
 
 
 ## Converting SAM to BAM using PICARD 
-Note that @SQ header lines need to be present in pathogen.sam    
+Note that @SQ header lines need to be present in the sam file     
 
     $ java -jar /PATH_TO_PICARD/SamFormatConverter.jar INPUT=pathogen.sam OUTPUT=pathogen.bam
 
