@@ -14,11 +14,13 @@ By default the application's url is set to `http://localhost:8080/capsid`, but i
 environments.production.grails.serverURL = "http://your.webserver.org:8080/capsid"
 ```
 
-### LDAP server settings
+### LDAP Server Settings
 
 By default the application does not look for an LDAP server, fill in the following settings to configure it for your LDAP server:
 
 ```groovy
+// Spring Security LDAP Configuration Options:
+// http://burtbeckwith.github.com/grails-spring-security-ldap/docs/manual/index.html
 grails.plugins.springsecurity.ldap.context.anonymousReadOnly = true
 grails.plugins.springsecurity.ldap.context.server = 'ldap://'
 grails.plugins.springsecurity.ldap.search.base = 'dc=,dc=,dc='
@@ -31,7 +33,27 @@ See the [spring-security-ldap][] documentation for more details.
 
 [spring-security-ldap]: http://burtbeckwith.github.com/grails-spring-security-ldap/docs/manual/index.html
 
- 
+### Mail Server Settings 
+
+```groovy
+// Mail
+// To disable email set grails.mail.disabled=true
+grails.mail.host = "your.mail.server"
+grails.mail.default.from = "capsid@your.webserver.org"
+```
+
+### Database Server Settings
+
+By default the database is assumed to be located on the same comptuer as the web application. Change the database location from `localhost` to your server address with the following settings:
+
+```groovy
+// MongoDB Settings
+grails.mongo.host = "your.dbserver.org"
+grails.mongo.databaseName = "capsid"
+// Uncomment username and password if the database requires a login
+// grails.mongo.username = ""
+// grails.mongo.password = ""
+```
 
 ### Configuration File (Optional)
 
