@@ -29,7 +29,7 @@ In order to run **CaPSID**'s pipeline, you will need the following dependencies:
 - [Picard][] *(Optional)*
 
 [Python]: http://www.python.org/
-[pip]: http://pypi.python.org/pypi/pip
+[pip]: http://www.pip-installer.org/en/latest/index.html
 [Cython]: http://cython.org/
 [numpy]: http://numpy.scipy.org/
 [BioPython]: http://biopython.org/wiki/Main_Page
