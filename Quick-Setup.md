@@ -34,4 +34,4 @@ Start the **CaPSID** web application using the following command:
 
 The server should now be available at `http://localhost:8080/capsid/`
 
-Continue to the [[Tutorial|Tutorial]] for step-by-step instruction on how the use **CaPSID**
+See [[Installation|Installation]] for a more detailed installation guide or continue to the [[Tutorial|Tutorial]] for step-by-step instructions on how the use **CaPSID**.
