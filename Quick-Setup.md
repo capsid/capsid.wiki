@@ -1,4 +1,10 @@
 only localhost
+assumptions:
+
+- all on localhost
+- not ldap
+
+for development only, not production
 
 ## Dependencies
 
@@ -7,8 +13,12 @@ The following instructions assume you have installed the required dependencies. 
 
 ## Pipeline
 
-### Installing with Pip
-[Pip][] is the preferred installation method:
+### Installing with pip
+[pip][] is the preferred installation method:
 
     $ sudo pip install capsid
+
+[pip]: http://www.pip-installer.org/en/latest/index.html
+
+## Web Application
 
