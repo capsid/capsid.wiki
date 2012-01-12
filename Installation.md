@@ -10,8 +10,8 @@ The following instruction assume you have installed the required dependencies. S
 ## Pipeline
 CaPSID's pipline is available as a package in the [Python Package Index](http://pypi.python.org/pypi/capsid).
 
-### Installing with Pip
-[Pip][] is the preferred installation method on platforms other than Windows:
+### Installing with pip
+[pip][] is the preferred installation method on platforms other than Windows:
 
     $ sudo pip install capsid  
 
@@ -23,7 +23,7 @@ To upgrade using pip:
 
     $ sudo pip install --upgrade capsid
 
-[Pip]: http://www.pip-installer.org/en/latest/index.html
+[pip]: http://www.pip-installer.org/en/latest/index.html
 
 ### Installing with easy_install
 If you must install CaPSID using [setuptools](http://pypi.python.org/pypi/setuptools) do:
