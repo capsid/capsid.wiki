@@ -3,7 +3,7 @@
 ### Read these first
 
 - [[Dependencies|Dependencies]]
-- [[Quick Start|Quick Start]]
+- [[Quick Setup|Quick Setup]]
 - [[Installation|Installation]]
 - [[Tutorial|Tutorial]]
 
