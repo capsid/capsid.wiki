@@ -99,7 +99,7 @@ Note that in case @SQ header lines are present in pathogen.sam the same conversi
 
 ## Converting SAM to BAM using PICARD 
 
-java -jar /oicr/local/analysis/sw/picard/picard-tools-1.40/SamFormatConverter.jar INPUT=pathogen.sam OUTPUT=pathogen.bam
+    $ java -jar /oicr/local/analysis/sw/picard/picard-tools-1.40/SamFormatConverter.jar INPUT=pathogen.sam OUTPUT=pathogen.bam
 
 
 ## Collapsing BAM files
