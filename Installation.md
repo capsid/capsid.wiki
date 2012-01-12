@@ -61,7 +61,7 @@ You will need a configuration file if your setup needs *any* of the following fe
 - LDAP used for login authorization
 - Creation of new user accounts
 
-A Configuration file can usually be skipped for development, but is recommended during production. See [[Creating a Configuration File|Creating a Configuration File]] for instruction on how to properly create the configuration file for the web application.
+A Configuration file can usually be skipped for development, but is recommended during production. See [[Creating a Configuration File|Creating a Configuration File]] for instructions on how to properlyput together the configuration file for the web application.
 
 ### Using the Embedded Jetty Server
 
