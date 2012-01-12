@@ -9,7 +9,7 @@ for development only, not production
 ## Dependencies
 
 The following instructions assume you have installed the required dependencies. See the [[Dependencies|Dependencies]] page for a installation instructions.  
-**NOTE:** You will **NOT** need to install any of the *Optional* modules for this Quick Start.
+**NOTE:** You will **NOT** need to install any of the *Optional* modules for this Quick Setup.
 
 ## Pipeline
 
