@@ -45,7 +45,7 @@ If you do not wish to run **CaPSID** using its embedded web server, you will nee
 
 ## Pipeline
 
-The recommended way of installing the **CaPSID** pipeline is using [pip](http://pypi.python.org/pypi/pip), which will take care of the dependencies automatically. 
+The recommended way of installing the **CaPSID** pipeline is using [pip](http://www.pip-installer.org/en/latest/index.html), which will take care of the dependencies automatically. 
 
 Installing Python and Pip on Ubuntu 10.04:
 
