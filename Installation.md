@@ -55,13 +55,23 @@ If you'd rather install directly from the source, check out the latest source fr
 
 ### Using a Configuration File *(Optional)*
 
-You will need a configuration file if your setup needs *any* of the following features:
+A Configuration file can usually be skipped for development, but is recommended during production. You will need a configuration file if your setup needs *any* of the following features:
 
 - The database and the web application to be run on *different* computers
 - LDAP used for login authorization
 - Creation of new user accounts
 
-A Configuration file can usually be skipped for development, but is recommended during production. See [[Creating a Configuration File|Creating a Configuration File]] for instructions on how to properlyput together the configuration file for the web application.
+See [[Creating a Configuration File|Creating a Configuration File]] for instructions on how to properly put together the configuration file for the web application.
+
+After creating the Configuration file,  you should move them into the same folder as the war file:
+
+    $ mv capsid-config.groovy /DIR_CONTAINING_CAPSID/ 
+
+Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG_LOCATION`` and ``CAPSID_DATASOURCE_LOCATION`` that will point to the location of ``capsid-config.groovy`` and  ``capsid-config.groovy`` respectively:
+
+    CAPSID_CONFIG_LOCATION=/PATH_TO_WEBSERVER/capsid-config.groovy
+
+You can add those lines to your ``/etc/environment`` so they are automatically set when the server restarts.
 
 ### Using the Embedded Jetty Server
 
