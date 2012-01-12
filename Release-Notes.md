@@ -1,4 +1,4 @@
-Read [[Installation|Installation]] instructions for how to set up the software and database.
+Read the [[Installation|Installation]] instructions for how to set up the software and database.
 
 <table>
 <thead>
