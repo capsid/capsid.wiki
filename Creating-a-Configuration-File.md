@@ -48,11 +48,14 @@ By default the database is assumed to be located on the same comptuer as the web
 // MongoDB Server
 grails.mongo.host = "your.dbserver.org"
 grails.mongo.databaseName = "capsid"
+grails.mongo.port = 27107
 // Only uncomment these if MongoDB requires authorization
 // MongoDB login
 //grails.mongo.username = "capsid"
 //grails.mongo.password = "capsid"
 ```
+
+For more settings see the [Advanced Configuration](http://springsource.github.com/grails-data-mapping/mongo/manual/guide/2.%20Getting%20Started.html#2.3%20Advanced%20Configuration) page for the Grails MongoDB plugin 
 
 ## Template
 
