@@ -12,6 +12,8 @@
 [MongoDB][] - Scalable, high-performance, open source, document-oriented database. 
 [MongoDB]: http://www.mongodb.org/downloads
 
+For more information on MongoDB's security, see [Security and Authentication](http://www.mongodb.org/display/DOCS/Security+and+Authentication)
+
 ## Web Application
 - [Sun Java 6][Java] - Needed for Grails Applications - Version >= **1.6.0_26**
 - Java Web Server - [Jetty][] | [Tomcat][] *(Optional)*
