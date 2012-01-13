@@ -63,15 +63,24 @@ A Configuration file can usually be skipped for development, but is recommended 
 
 See [[Creating a Configuration File|Creating a Configuration File]] for instructions on how to properly put together the configuration file for the web application.
 
-After creating the Configuration file,  you should move them into the same folder as the war file:
+After creating the Configuration file, you can load the settings into **CaPSID** by either moving the file into the same directory as the **CaPSID** war file or setting an `ENVIRONMENT VARIABLE` pointing to the file. Both methods work with embedded and dedicated servers. 
 
-    $ mv capsid-config.groovy /DIR_CONTAINING_CAPSID/ 
+#### Same Directory
 
-Now you will need to create two ``ENVIRONMENT VARIABLES`` called ``CAPSID_CONFIG_LOCATION`` and ``CAPSID_DATASOURCE_LOCATION`` that will point to the location of ``capsid-config.groovy`` and  ``capsid-config.groovy`` respectively:
+The simplest way of making **CaPSID** load your `capsid-config.groovy` file is by putting it in the same directory as the war file:
 
-    CAPSID_CONFIG_LOCATION=/PATH_TO_WEBSERVER/capsid-config.groovy
+    $ mv capsid-config.groovy /PATH_TO_CAPSID_WAR/ 
 
-You can add those lines to your ``/etc/environment`` so they are automatically set when the server restarts.
+#### Environment Variable
+
+If you would like the keep the configuration file separate from the war file, you can do so by setting an `ENVIRONMENT VARIABLE`. Create a variable called `CAPSID_CONFIG_LOCATION` and have it point to you configuration file:
+
+    $ export CAPSID_CONFIG_LOCATION=/PATH_TO_CONFIG/capsid-config.groovy
+
+You can add this to your ``/etc/environment`` so they are set automatically when the server restarts:
+
+    $ sudo CAPSID_CONFIG_LOCATION=/PATH_TO_CONFIG/capsid-config.groovy >> /etc/environment
+    $ source /etc/environment
 
 ### Using the Embedded Jetty Server
 
