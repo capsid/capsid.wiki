@@ -1,10 +1,10 @@
-only localhost
-assumptions:
+This Quick Setup is designed to get **CaPSID** up and running as quickly and easily as possible. For production it is recommended to use the full [[Installation|Installation]] guide, but for development or testing this method should be sufficient. 
 
-- all on localhost
-- not ldap
+In order to reduce dependencies and simplify installation a couple assumptions must be made:
 
-for development only, not production
+- The Database, Pipeline and Web Application will all be run on the `localhost` computer
+- LDAP is not being used
+- No new users will be created (An admin level user will be automatically created on first run)
 
 ## Dependencies
 
