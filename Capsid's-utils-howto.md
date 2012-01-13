@@ -52,7 +52,9 @@ optional arguments:
  
 ##2. Removal of PCR duplicates (after alignment)
 
-CaPSID also allows users to manipulate BAM files through the Java-based Picard software and provides a utility script for the removal of PCR read duplicates.
+Some datasets may contain a large number of PCR duplicates after the alignment phase. PCR duplicates are reads that arise from the same parent molecule throughout the course of many PCR cycles, because they align to the exact same location and have identical sequences these reads are uninformative and could potentially bias the analysis. CaPSID allows users to manipulate BAM files through the Java-based Picard software and provides a utility script for the removal of PCR read duplicates. 
+
+
 
 ***
 
