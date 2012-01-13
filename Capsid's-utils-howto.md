@@ -65,27 +65,27 @@ CaPSID allows users to execute digital subtraction
 
      capsid intersect -h
 
-    usage: capsid intersect [-h] [-t DIR] [-q | -d] F [F ...]
+     usage: capsid intersect [-h] [-t DIR] [-q | -d] F [F ...]
 
 Intersection
 
 Example
     
-           capsid intersect f1.fastq f2.fastq f3.fastq
+     capsid intersect f1.fastq f2.fastq f3.fastq
 
 positional arguments:
 
-            F                   list of fastq files
+     F                   list of fastq files
 
 optional arguments:
 
-           -h, --help          show this help message and exit
+     -h, --help          show this help message and exit
 
-          -t DIR, --temp DIR  temp dir used for sorting
+     -t DIR, --temp DIR  temp dir used for sorting
 
-          -q, --quiet         Set logging output to ERROR
+     -q, --quiet         Set logging output to ERROR
 
-          -d, --debug         Set logging output to DEBUG
+     -d, --debug         Set logging output to DEBUG
 
 
 
