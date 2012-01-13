@@ -60,4 +60,33 @@ Some datasets may contain a large number of PCR duplicates after the alignment p
 
 ##3. Intersecting sets of unmapped reads  
 
+CaPSID allows users to execute digital subtraction   
+
+
+     capsid intersect -h
+
+    usage: capsid intersect [-h] [-t DIR] [-q | -d] F [F ...]
+
+Intersection
+
+Example
+    
+           capsid intersect f1.fastq f2.fastq f3.fastq
+
+positional arguments:
+
+            F                   list of fastq files
+
+optional arguments:
+
+           -h, --help          show this help message and exit
+
+          -t DIR, --temp DIR  temp dir used for sorting
+
+          -q, --quiet         Set logging output to ERROR
+
+          -d, --debug         Set logging output to DEBUG
+
+
+
 
