@@ -134,7 +134,29 @@ By default **CaPSID** will look for the following sequence identifiers in the BA
 
 If the BAM file uses custom headers, you will need to provide a lookup file for **CaPSID** to use to match your headers with the correct genomes.
 
+This file should be a comma separate file in the format: `custom_header_id;genome_identifier`
+
+The `genome_identifier` can be either *ReqSeq Accession* or *GenInfo Identifier*:
+    
+    chr1;224589800
+    chr2;224589811
+    chr3;224589815
+    chr4;224589816
+    ...
+
+    chr1;NC_000001
+    chr2;NC_000002
+    chr3;NC_000003
+    chr4;NC_000004
+    ...
+
 ### Subtracting BAM files with custom headers
+
+When using a lookup file for custom header, **CaPSID** will assume you are using *GenInfo Identifiers*: 
+
+    $ capsid subtraction xeno.bam reference.bam alignment_name_from_db -l lookup.csv
+
+This can be changed to *ReqSeq Accession* by adding an extra parameter to the command:
 
     $ capsid subtraction xeno.bam reference.bam alignment_name_from_db -l lookup.csv accession
 
