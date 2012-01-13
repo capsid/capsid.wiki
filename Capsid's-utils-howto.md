@@ -1,5 +1,34 @@
 CaPSID provides a convenient set of utilities for manipulating both FASTQ and BAM files. This includes a command-line script for manipulating FASTQ files that allows the filtering of low quality reads and the removal of duplicates before alignment to reference sequences. The filtering is based on two parameters set by the user, the Phred quality threshold and the number of base pairs allowed below that threshold. 
 
-...
+  $ capsid qfilter -h    
+  
+usage: capsid qfilter [-h] [-l int] [-f fastq_format] [-t DIR] [-q | -d]
+                      single [pair] threshold
+
+Quality Filter
+
+Example
+        capsid qfilter single_end.fastq 20
+        capsid qfilter pair_end1.fastq pair_end2.fastq 20
+
+positional arguments:
+  single                single-end or first pair-end fastq file
+  pair                  second pair-end fastq file
+  threshold             quality threshold
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -l int, --limit int   Maximum number of bases allowed under quality
+                        threshold [default is 3]
+  -f fastq_format, --format fastq_format
+                        Sanger style FASTQ files which encode PHRED qualities
+                        using an ASCII offset of 33. Solexa/Illumina style
+                        FASTQ files (from pipeline version 1.3 to 1.7) which
+                        encode PHRED qualities using an ASCII offset of 64
+                        {[sanger], illumina}
+  -t DIR, --temp DIR    temp dir used for sorting
+  -q, --quiet           set logging output to ERROR
+  -d, --debug           set logging output to DEBUG
+
 
 CaPSID also allows users to manipulate BAM files through the Java-based Picard software and provides a utility script that combines before digital subtraction steps (such as merging, indexing and removal of PCR read duplicates) into a single command-line operation.
