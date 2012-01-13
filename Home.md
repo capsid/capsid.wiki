@@ -12,5 +12,5 @@
 - [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]]
 - [[CaPSID's utils howto|CaPSID's utils howto]]
 - [[Creating a Configuration File|Creating a Configuration File]] 
-- [[Examples|Examples]]
+- [[Pipeline Examples|Pipeline Examples]]
 - [[Release Notes|Release Notes]]
