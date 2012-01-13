@@ -15,21 +15,17 @@ Example
 
 positional arguments:
 
-     single                                       single-end or first pair-end fastq file
-
-     pair                                         second pair-end fastq file
-
-     threshold                                    quality threshold
+     single                   single-end or first pair-end fastq file
+     pair                     second pair-end fastq file
+     threshold                quality threshold
 
 optional arguments:
 
-  -h, --help            show this help message and exit
+     -h, --help            show this help message and exit
 
-  -l int, --limit int   Maximum number of bases allowed under quality
-                        threshold [default is 3]
- 
- -f fastq_format, --format fastq_format
-
+     -l int, --limit int   Maximum number of bases allowed under quality
+                           threshold [default is 3]
+     -f fastq_format, --format fastq_format
                         Sanger style FASTQ files which encode PHRED qualities
                         using an ASCII offset of 33. Solexa/Illumina style
                         FASTQ files (from pipeline version 1.3 to 1.7) which
