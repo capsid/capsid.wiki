@@ -1,7 +1,28 @@
 To run the pipeline directly, without using the bash alias, simply replace ``capsid`` with ``/PATH_TO_CAPSID/bin/capsid`` in the following examples. This might be useful if you are running the pipeline on a cluster.
 
 ## Configure
+### Configuring the pipeline
+Configure the pipeline by entering the appropriate value when prompted, leave the value blank to use the default settings:
+
+    $ capsid configure
+    Please enter the settings for your MongoDB server:
+    Host [localhost]: your.dbserver.org
+    Port [27017]: 
+    Database [capsid]:       
+    Username [capsid]: 
+    Password: 
+    16:19:59 Setting up MongoDB...
+    16:19:59 Adding Indices...
+    16:19:59 Adding JavaScript Functions...
+    16:19:59 Done!
+
+If **CaPSID** cannot connect to the Database server during configuration you will receive the following error:
+
+    AutoReconnect: could not connect to your.dbserver.org:27017: [Errno -5] No address associated with hostname
+    
+
 ### Adding parameters on the command line
+
 If you want to automate the configuration you can add the parameters directly to the command line:
 
     $ capsid configure --host localhost --port 27010 --database capsid --username db_user --password db_pass
@@ -31,9 +52,26 @@ If you want to automate the configuration you can add the parameters directly to
     12:18:23 1508 Features added successfully!
     12:18:23 29 Sequences added successfully!
 
+### Overwrite previously loaded genomes
+
+By default **CaPSID** will skip loading genomes that have already been loaded into the database; However, you can force the genomes to be reloaded by using the `--repair` flag:
+
+    $ capsid gbloader viral.1.genomic.gbff
+    ...
+    3984 Genomes found, 3984 new Genomes added.
+    ...
+    $ capsid gbloader viral.1.genomic.gbff
+    ...
+    3984 Genomes found, 0 new Genomes added.
+    ...
+    $ capsid gbloader viral.1.genomic.gbff --repair
+    ...
+    3984 Genomes found, 3984 new Genomes added.
+    ...
 
 ## Fasta
 ### Creating a Fasta file
+
 By default the created fasta file will include all non-human genomes:
 
     $ capsid fasta
@@ -60,6 +98,7 @@ You can narrow the search by specifying *Taxonomy*, *Organism*, *ReqSeq Accessio
     13:24:50 genomes.fa created.
 
 ### Output to Custom file
+
 By default the output is saved to a file called `genomes.fa`, but this can be changed using the `--output` flag:
 
     $ capsid fasta --organism 'Human adenovirus 19' --output custom.fa
