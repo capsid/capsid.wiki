@@ -42,7 +42,7 @@ grails.mail.default.from = "capsid@your.webserver.org"
 
 ### Database Server Settings
 
-By default the database is assumed to be located on the same comptuer as the web application. Change the database location from `localhost` to your server address with the following settings:
+By default the database is assumed to be located on the same comptuer as the web application. Change the database location from `localhost:27017` to your server address with the following settings:
 
 ```groovy
 // MongoDB Server
