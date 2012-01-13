@@ -1,6 +1,6 @@
 The purpose of this tutorial is to guide users from the raw FASTQ files produced by the sequencer to obtaining aligned short reads to human and non-human (pathogen) references in the sequence Alignment/Map (SAM) report format. In this tutorial we will consider Illumina single end reads although most of this tutorial applies to pair end reads as well. 
 
-### FASTQ format
+## FASTQ format
 The FASTQ format stores four lines of information for each read. The first line begins with a "@" character followed by a read identifier, the second line consists of basis called by the sequencer (an N in the sequence means that a call by the sequencer could not be made for that base), the third line starts with a '+' character usually followed by a read identifier, the fourth line contains quality scores (or Q scores) for each base call. Each sequencer might have its own definition of quality scores, usually quality scores refer to Phred quality scores Q, which are logarithmically related to the base-calling error probabilities P (i.e P is the probability that the corresponding base call is incorrect) as shown in eq.1 below:
 
     Q = -10log_10(P) (1) 
@@ -21,7 +21,7 @@ In this tutorial we will use our simulated FASTQ file 'complete_set.fq':
     +SRR222175.2 HWI-EAS382:1:1:11:605 length=65 
     B599=/1>>;:;1@?>=6B99;:??<><>8<4.4<952(0>>>@;328>9/9%%%%%%%%%%%%% 
 
-### Aligner
+## Aligner
 There is a number of algorithms to chose from for aligning short reads against a reference. We chose in this tutorial to use the Novoalign algorithm (Novocraft Technologies, http://www.novocraft.com/main/index.php) based on its ability to align reads with both mismatches and gaps, its speed and ease of use. 
 
 Reads with too many low quality base positions are not aligned by the algorithm. For the purpose of quality control and read filtering we use Novoalign's default calculation on the minimum number of high quality base positions for the alignment to be attempted. All the reads for which the alignment was attempted are kept for further analysis.
@@ -70,15 +70,18 @@ We have created a simulated dataset by combining short read sequences from a rea
 
 The compressed simulated FASTQ file (574MB) can be downloaded from [here](http://dl.dropbox.com/u/12013999/simulated_set.fq.gz). 
 
-### Align simulated short reads against a human reference using novoalign and set the output file to the SAM format
+**Align simulated short reads against a human reference using novoalign and set the output file to the SAM format**
+
     $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_HUMAN_GENOME/hg19_junctions.nix -f /PATH_TO_SIMULATED_DATA/reads/simulated_set.fq -o SAM -r Random > human.sam
 
-### Align simulated short reads against the pathogen reference using novoalign and set the output file to the SAM format  
+**Align simulated short reads against the pathogen reference using novoalign and set the output file to the SAM format**  
+
     $ /PATH_TO_NOVOALIGN/novoalign -d /PATH_TO_PATHOGEN_GENOMES/genomes.nix -f /PATH_TO_SIMULATED_DATA/reads/simulated_set.fq -o SAM -r All > pathogen.sam
 
 Note that here we use **-r All** argument which tells novoalign to report all reads with multiple alignment locations
 
 ## Converting SAM to BAM format
+### SAMtools 
 
 In this section we will show how to convert files in the SAM format to Binary alignment/Map (BAM) format.  
 
@@ -97,7 +100,8 @@ Note that in case @SQ header lines are present in pathogen.sam the same conversi
     $ /PATH_TO_SAMTOOLS/samtools view -bhS -o pathogen.bam pathogen.sam
 
 
-## Converting SAM to BAM using PICARD 
+### Picard 
+
 Note that @SQ header lines need to be present in the sam file     
 
     $ java -jar /PATH_TO_PICARD/SamFormatConverter.jar INPUT=pathogen.sam OUTPUT=pathogen.bam
@@ -109,7 +113,7 @@ Some datasets may contain a large number of PCR duplicates after the alignment p
 
 In case where a single sample produces several BAM files these (BAM) files need to be merged first before they are collapsed.
 
-## using samtools
+### SAMtools
 
 Merging of several bam files into a single merged.bam file is done using the following samtools' commands:
 
@@ -127,7 +131,7 @@ In order to remove PCR duplicates we use MarkDuplicates Picard's http://picard.s
 
     $ java -jar /PATH_TO_PICARD/MarkDuplicates.jar INPUT=merged.sorted.bam OUTPUT=merged.sorted.marked.bam METRICS_FILE=duplicateMETRICS.txt REMOVE_DUPLICATES=true ASSUME_SORTED=true VALIDATION_STRINGENCY=LENIENT
 
-## using PICARD 
+### Picard 
 
 Merging and ordering (according to coordinates) of several bam files into a single reorder_merge.bam file is done using the following PICARD's commands:
 
@@ -136,6 +140,3 @@ Merging and ordering (according to coordinates) of several bam files into a sing
 In order to remove PCR duplicates we use MarkDuplicates Picard's http://picard.sourceforge.net/index.shtml command-line tool. 
 
     $ java -jar /PATH_TO_PICARD/MarkDuplicates.jar INPUT=reorder_merge.bam  OUTPUT=reorder_merge_dupl_marked.bam METRICS_FILE=duplicateMETRICS.txt REMOVE_DUPLICATES=true ASSUME_SORTED=true VALIDATION_STRINGENCY=LENIENT
-
-
- 
