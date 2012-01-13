@@ -69,22 +69,22 @@ By default the output is saved to a file called `genomes.fa`, but this can be ch
 ## Subtraction
 ### Subtracting BAM files
 
-    $ capsid subtraction xeno.bam human.bam alignment_name_from_db
+    $ capsid subtraction xeno.bam reference.bam alignment_name_from_db
 
 ### Custom Headers
 
 ### Subtracting BAM files with custom headers
 
-    $ capsid subtraction xeno.bam human.bam alignment_name_from_db -l lookup.csv accession
+    $ capsid subtraction xeno.bam reference.bam alignment_name_from_db -l lookup.csv accession
 
 ### Subtracting BAM files with different headers
 
 If only one of the BAM files requires the custom headers you can use the flags `-xl` or `-rl` to specify:
  
     Xeno Custom Header
-    $ capsid subtraction xeno.bam human.bam alignment_name_from_db -xl lookup.csv accession
+    $ capsid subtraction xeno.bam reference.bam alignment_name_from_db -xl lookup.csv accession
     Reference Custom Header
-    $ capsid subtraction xeno.bam human.bam alignment_name_from_db -rl lookup.csv accession
+    $ capsid subtraction xeno.bam reference.bam alignment_name_from_db -rl lookup.csv accession
 
 ## Statistics
 ### Statistics for multiple projects
