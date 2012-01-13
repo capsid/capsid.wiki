@@ -1,103 +1,60 @@
 To run the pipeline directly, without using the bash alias, simply replace ``capsid`` with ``/PATH_TO_CAPSID/bin/capsid`` in the following examples. This might be useful if you are running the pipeline on a cluster.
 
-### Configure
-    $ capsid configure -h
-    usage: capsid configure [-h] [--host h] [--port p] [--database db]
-                              [--username user] [--password pass] [-q | -d]
-
-    CaPSID Configuration
-
-    Example
-	    capsid configure
-
-    optional arguments:
-      -h, --help       show this help message and exit
-      -q, --quiet      Set logging output to ERROR
-      -d, --debug      Set logging output to DEBUG
-
-    MongoDB Settings:
-      Values set through the command line will not be prompted for during setup
-
-      --host h         MongoDB Server address
-      --port p         Port used to connect to MongoDB
-      --database db    Database name used for CaPSID
-      --username user  Set Username if needed
-      --password pass  Set Password
-
-#### Adding params on the command line
+## Configure
+### Adding parameters on the command line
 If you want to automate the configuration you can add the parameters directly to the command line:
 
-    $ capsid configure --host localhost --port 27010 --database capsid --username capsid --password capsid
+    $ capsid configure --host localhost --port 27010 --database capsid --username db_user --password db_pass
 
-### Gbloader
-    $ capsid gbloader -h
-    usage: capsid gbloader [-h] [-q | -d] F [F ...]
+## Gbloader
 
-    GenBank Loader
+`gbloader` will load genomes and features (genes, cds) found in **.gbff** files.
 
-    Example:
-            capsid gbloader gb1.gbff gb2.gbff
+### Loading a GenBank file
+```
+$ capsid gbloader viral.1.genomic.gbff 
+12:03:51 Scanning GenBank File viral.1.genomic.gbff
+12:09:07 3984 Genomes found, 3984 new Genomes added.
+12:09:07 191707 Features added successfully!
+12:09:07 3984 Sequences added successfully!
+```
+ 
+### Loading multiple GenBank files 
+```
+$ capsid gbloader viral.1.genomic.gbff adeno_viruses.gbff
+12:13:03 Scanning GenBank File viral.1.genomic.gbff
+12:18:20 3984 Genomes found, 3984 new Genomes added.
+12:18:20 191707 Features added successfully!
+12:18:20 3984 Sequences added successfully!
+12:18:20 Scanning GenBank File adeno_viruses.gbff
+12:18:23 31 Genomes found, 29 new Genomes added.
+12:18:23 1508 Features added successfully!
+12:18:23 29 Sequences added successfully!
+```
 
-    positional arguments:
-      F            List of GenBank files
-
-    optional arguments:
-      -h, --help   show this help message and exit
-      -q, --quiet  Set logging output to WARNING
-      -d, --debug  Set logging output to DEBUG
-
-#### Loading Genomes
-The ``gbloader`` will load genomes and their features (genes, cds) found in a **.gbff** file:
-
-    $ capsid gbloader adeno_virus.gbff
-    16:06:20 Scanning GenBank File adeno_viruses.gbff
-    16:06:20 Getting list of Genomes from the Database
-    16:06:20 Adding Genomes...
-    16:06:20 31 Genomes found, 31 new Genomes added.
-    16:06:20 Adding Features...
-    16:06:20 1594 Features added successfully!
-    16:06:20 Adding Sequences...
-    16:06:20 31 Sequences added successfully!
-
-If a genome with the same **gi** already exists in the database it will not be loaded again:
-
-    $ capsid gbloader adeno_virus.gbff
-    16:06:24 Scanning GenBank File adeno_viruses.gbff
-    16:06:24 Getting list of Genomes from the Database
-    16:06:24 Adding Genomes...
-    16:06:24 31 Genomes found, 0 new Genomes added.
-    16:06:24 No Features found.
-    16:06:24 No Sequences found.
-
-### Fasta
-    $ capsid fasta -h
-    usage: capsid fasta [-h] [--organism O [O ...]] [--taxonomy T [T ...]]
-                          [--output F] [-q | -d]
-    
-    Generate Fasta File
-    
-    Example
-            capsid fasta
-    
-    optional arguments:
-      -h, --help            show this help message and exit
-      -q, --quiet           Set logging output to ERROR
-      -d, --debug           Set logging output to DEBUG
-    
-    Query Options:
-      --organism O [O ...]  List of organisms to look up
-      --taxonomy T [T ...]  List of taxonomy descriptors
-      --output F            Path of the created fasta file [./genomes.fa]
-
-#### Creating a Fasta file
+## Fasta
+### Creating a Fasta file
 By default the created fasta file will include all non-human genomes:
+```
+$ capsid fasta
+12:28:16 Found 4013 genomes.
+12:37:55 genomes.fa created.
+$ ls -lh genome.fa
+85M 2012-01-13 12:37 genomes.fa
+$ head genome.fa
+>gi|15078713|ref|NC_003038.1| Invertebrate iridescent virus 6, complete genome.
+GGGCCCTAATGGTGTAGTACGGAAATGTGTCGTTGTTTCTCTTTAACAAAAGGAACCGTTCTCTTCTTGTATTTTTATCA
+GGTTGAGGAGCCCTGTCTTCTACAGATATGTCAAGTTTCTTTTGGACCGTGTTTACTTTTTGGAGAACATCATCAACTCT
+CTCCAAAAGTTCATTGTTTTGGTCTAAAAGATCATTATTTTCGTGTCTTATGTCTTTGATTTCTACGCCCATAGAGCGAA
+GCATATTGTGTGATTCAATTAACATATTTTCTTGCCTGTGATTTGTTATTTTCATATCTTCCATCATTAATCTAAGATCC
+AACATTTCTCTTGACATAGTTTCTTTCTCCCTTTTTTGAAAAAGGGTTGTATATTGTGCATATAATCTTATTAGTTCTTC
+CATTTTTATGTAATATCGTTTGATAATGTCGGCGTTTTTAGTATTAAGTCTCAACATGGCCATTTTAATATTAAACGGTT
+CCATTACTAACCATTTTGATGAAGCTATTGCTCCTTTGTGTGGAAGAAGAGTCATTTCTTCTTTTATGGATGGATACAGT
+TCTATTTCGTTGTCGGTATGTTTTAATTGTTTATATGGTATTTTATTTCGTTTCAGCATATCGATAAACTTTTGTTTCTG
+GTTTGAATCCTCTCCTTCATAACCAAACCATTCTAAAACCACTCTACCTAGATGGGTAGAGTGATTATTAACCATGACTT
+```
 
-    $ capsid fasta                         
-    16:17:01 Found 31 genomes
-    16:17:01 Output genomes in Fasta format...
-    16:17:01 Done.
-
-You can narrow the search by specifying *taxonomy* or *organism*:
+You can narrow the search by specifying *taxonomy*, *organism*, ReqSeq Accession or GenInfo Identifier:
 
     $ capsid fasta --organism 'Human adenovirus 19'
     16:17:01 Found 1 genomes
