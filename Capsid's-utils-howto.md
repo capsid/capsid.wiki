@@ -15,11 +15,11 @@ Example
 
 positional arguments:
 
-  single                single-end or first pair-end fastq file
+  single                                       single-end or first pair-end fastq file
 
-  pair                  second pair-end fastq file
+  pair                                         second pair-end fastq file
 
-  threshold             quality threshold
+  threshold                                    quality threshold
 
 optional arguments:
 
