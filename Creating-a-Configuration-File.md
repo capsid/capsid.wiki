@@ -51,11 +51,13 @@ grails.mongo.databaseName = "capsid"
 grails.mongo.port = 27107
 // Only uncomment these if MongoDB requires authorization
 // MongoDB login
-//grails.mongo.username = "capsid"
-//grails.mongo.password = "capsid"
+//grails.mongo.username = "your_db_username"
+//grails.mongo.password = "your_db_password"
 ```
 
 For more settings see the [Advanced Configuration](http://springsource.github.com/grails-data-mapping/mongo/manual/guide/2.%20Getting%20Started.html#2.3%20Advanced%20Configuration) page for the Grails MongoDB plugin 
+
+For more information on MongoDB's security, see [Security and Authentication](http://www.mongodb.org/display/DOCS/Security+and+Authentication)
 
 ## Template
 
@@ -82,6 +84,6 @@ grails.mongo.host = "localhost"
 grails.mongo.databaseName = "capsid"
 // Only uncomment these if MongoDB requires authorization to access
 // MongoDB login
-//grails.mongo.username = "capsid"
-//grails.mongo.password = "capsid"
+//grails.mongo.username = "your_db_username"
+//grails.mongo.password = "your_db_password"
 ```
