@@ -39,4 +39,4 @@ optional arguments:
      -d, --debug           set logging output to DEBUG
 
 
-CaPSID also allows users to manipulate BAM files through the Java-based Picard software and provides a utility script for removal of PCR read duplicates.
+CaPSID also allows users to manipulate BAM files through the Java-based Picard software and provides a utility script for the removal of PCR read duplicates.
