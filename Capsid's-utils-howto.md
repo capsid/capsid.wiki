@@ -1,7 +1,7 @@
 CaPSID provides a convenient set of utilities for manipulating both FASTQ and BAM files:
 
 ##1. Filtering of reads prior to alignment 
-##2. Removal of PCR duplicates  
+##2. Removal of PCR duplicates (after alignment) 
 ##3. Intersecting sets of unmapped reads  
 
 ***
