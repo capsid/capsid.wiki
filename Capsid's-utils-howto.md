@@ -50,7 +50,7 @@ optional arguments:
 
 ***
  
-##2. Collapsing of reads 
+##2. Removal of PCR duplicates (after alignment)
 
 CaPSID also allows users to manipulate BAM files through the Java-based Picard software and provides a utility script for the removal of PCR read duplicates.
 
