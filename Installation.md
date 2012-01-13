@@ -90,7 +90,7 @@ Start the embedded Jetty server using the following command:
 
 The server should now be available at http://localhost:8080/capsid/
 
-### Using a dedicated Java Web Server
+### Using a Dedicated Java Web Server
 
 To run the **CaPSID** web application using a web server (ie. [Jetty][], [Tomcat][]) you should [download](https://github.com/capsid/capsid-webapp/downloads) the latest war file and move it somewhere your web server can find it:
 
