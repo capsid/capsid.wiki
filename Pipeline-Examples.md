@@ -1,6 +1,10 @@
 To run the pipeline directly, without using the bash alias, simply replace ``capsid`` with ``/PATH_TO_CAPSID/bin/capsid`` in the following examples. This might be useful if you are running the pipeline on a cluster.
 
 ## Configure
+
+    usage: capsid configure [-h] [--host h] [--port p] [--database db]
+                            [--username user] [--password pass] [-q | -d]
+
 ### Configuring the pipeline
 Configure the pipeline by entering the appropriate value when prompted, leave the value blank to use the default settings:
 
@@ -28,6 +32,8 @@ If you want to automate the configuration you can add the parameters directly to
     $ capsid configure --host localhost --port 27010 --database capsid --username db_user --password db_pass
 
 ## Gbloader
+
+    usage: capsid gbloader [-h] [--repair] [-q | -d] F [F ...]
 
 `gbloader` will load genomes and features (genes, cds) found in **.gbff** files.
 
@@ -70,6 +76,10 @@ By default **CaPSID** will skip loading genomes that have already been loaded in
     ...
 
 ## Fasta
+
+    usage: capsid fasta [-h] [--organism O [O ...]] [--taxonomy T [T ...]]
+                        [--ref R] [--gi G] [--output F] [-q | -d]
+
 ### Creating a Fasta file
 
 By default the created fasta file will include all non-human genomes:
@@ -106,11 +116,23 @@ By default the output is saved to a file called `genomes.fa`, but this can be ch
     13:24:50 custom.fa created.
 
 ## Subtraction
+
+    usage: capsid subtraction [-h] [-p {both,mapped,unmapped}] [-f mapq]
+                          [-l file column | -rl file column | -xl file column]
+                          [-q | -d]
+                          xeno ref align
+
 ### Subtracting BAM files
 
     $ capsid subtraction xeno.bam reference.bam alignment_name_from_db
 
 ### Custom Headers
+By default **CaPSID** will look for the following sequence identifiers in the BAM header:
+
+    ReqSeq Accession      ref|accession|name
+    GenInfo Identifier    gi|digits 
+
+If the BAM file uses custom headers, you will need to provide a lookup file for **CaPSID** to use to match your headers with the correct genomes.
 
 ### Subtracting BAM files with custom headers
 
@@ -126,6 +148,9 @@ If only one of the BAM files requires the custom headers you can use the flags `
     $ capsid subtraction xeno.bam reference.bam alignment_name_from_db -rl lookup.csv accession
 
 ## Statistics
+
+    usage: capsid statistics [-h] [-q | -d] P [P ...]
+
 ### Statistics for multiple projects
 
     $ capsid statistics project1 project2
