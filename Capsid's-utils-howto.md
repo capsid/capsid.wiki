@@ -67,9 +67,7 @@ CaPSID allows users to execute digital subtraction
 
      usage: capsid intersect [-h] [-t DIR] [-q | -d] F [F ...]
 
-Intersection
-
-Example
+Intersection - Example
     
      capsid intersect f1.fastq f2.fastq f3.fastq
 
