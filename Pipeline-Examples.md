@@ -53,23 +53,40 @@ By default the created fasta file will include all non-human genomes:
     TCTATTTCGTTGTCGGTATGTTTTAATTGTTTATATGGTATTTTATTTCGTTTCAGCATATCGATAAACTTTTGTTTCTG
     GTTTGAATCCTCTCCTTCATAACCAAACCATTCTAAAACCACTCTACCTAGATGGGTAGAGTGATTATTAACCATGACTT
 
-You can narrow the search by specifying *taxonomy*, *organism*, *ReqSeq Accession* or *GenInfo Identifier*:
+You can narrow the search by specifying *Taxonomy*, *Organism*, *ReqSeq Accession* or *GenInfo Identifier*:
 
     $ capsid fasta --organism 'Human adenovirus 19'
-    16:17:01 Found 1 genomes
-    16:17:01 Output genomes in Fasta format...
-    16:17:01 Done.
+    13:24:50 Found 1 genomes
+    13:24:50 genomes.fa created.
+
+### Output to Custom file
+By default the output is saved to a file called `genomes.fa`, but this can be changed using the `--output` flag:
+
+    $ capsid fasta --organism 'Human adenovirus 19' --output custom.fa
+    13:24:50 Found 1 genomes
+    13:24:50 custom.fa created.
 
 ## Subtraction
-### Subtracting BAM files with Fasta header
-    $ capsid subtraction xeno.bam human.bam align --lookup_method fasta fasta
+### Subtracting BAM files
+
+    $ capsid subtraction xeno.bam human.bam alignment_name_from_db
+
+### Custom Headers
 
 ### Subtracting BAM files with custom headers
-    $ capsid subtraction xeno.bam human.bam align --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession --lookup_separator \; \;
+
+    $ capsid subtraction xeno.bam human.bam alignment_name_from_db -l lookup.csv accession
 
 ### Subtracting BAM files with different headers
-    $ capsid subtraction xeno.bam human.bam align --lookup_method fasta custom --lookup_file None lookup.csv --lookup_column None accession --lookup_separator None \;
+
+If only one of the BAM files requires the custom headers you can use the flags `-xl` or `-rl` to specify:
+ 
+    Xeno Custom Header
+    $ capsid subtraction xeno.bam human.bam alignment_name_from_db -xl lookup.csv accession
+    Reference Custom Header
+    $ capsid subtraction xeno.bam human.bam alignment_name_from_db -rl lookup.csv accession
 
 ## Statistics
 ### Statistics for multiple projects
+
     $ capsid statistics project1 project2
