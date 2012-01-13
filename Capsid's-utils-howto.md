@@ -8,7 +8,7 @@ CaPSID provides a convenient set of utilities for manipulating both FASTQ and BA
 
 ##1. Filtering of reads prior to alignment 
 
-This includes a command-line script for manipulating FASTQ files that allows the filtering of low quality reads and the removal of duplicates before alignment to reference sequences. The filtering is based on two parameters set by the user, the Phred quality threshold and the number of base pairs allowed below that threshold. 
+CaPSID includes a command-line script for manipulating FASTQ files that allows the filtering of low quality reads and the removal of duplicates before alignment to reference sequences. The filtering is based on two parameters set by the user, the Phred quality threshold and the number of base pairs allowed below that threshold. 
 
   $ capsid qfilter -h    
   
