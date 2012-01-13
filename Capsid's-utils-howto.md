@@ -4,6 +4,8 @@ CaPSID provides a convenient set of utilities for manipulating both FASTQ and BA
 ##2. Collapsing of reads 
 ##3. Intersecting sets of unmapped reads  
 
+***
+
 ##1. Filtering of reads prior to alignment 
 
 This includes a command-line script for manipulating FASTQ files that allows the filtering of low quality reads and the removal of duplicates before alignment to reference sequences. The filtering is based on two parameters set by the user, the Phred quality threshold and the number of base pairs allowed below that threshold. 
@@ -46,5 +48,14 @@ optional arguments:
 
      -d, --debug           set logging output to DEBUG
 
+***
+ 
+##2. Collapsing of reads 
 
 CaPSID also allows users to manipulate BAM files through the Java-based Picard software and provides a utility script for the removal of PCR read duplicates.
+
+***
+
+##3. Intersecting sets of unmapped reads  
+
+
