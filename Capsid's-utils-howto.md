@@ -8,7 +8,9 @@ usage: capsid qfilter [-h] [-l int] [-f fastq_format] [-t DIR] [-q | -d]
 Quality Filter
 
 Example
+
         capsid qfilter single_end.fastq 20
+
         capsid qfilter pair_end1.fastq pair_end2.fastq 20
 
 positional arguments:
