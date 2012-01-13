@@ -12,8 +12,11 @@ Example
         capsid qfilter pair_end1.fastq pair_end2.fastq 20
 
 positional arguments:
+
   single                single-end or first pair-end fastq file
+
   pair                  second pair-end fastq file
+
   threshold             quality threshold
 
 optional arguments:
