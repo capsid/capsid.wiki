@@ -135,92 +135,87 @@ The following files should be contained in the download:
     simu_merge_sortedBycoord.bam.bai         Virus BAM index
 
 ### 2. Configure the pipeline 
-Since the pipeline is being run for the first time, you should run the `capsid configure` now to create the config and log files for **CaPSID** and setup your MongoDB database with the required indexes and javascript functions. Make sure to enter the correct information for your MongoDB server:
+Since the pipeline is being run for the first time, you should run `capsid configure` now to create the config and log files for **CaPSID** and setup your MongoDB database with the required indexes and javascript functions. Leave the value blank to accept the defaults, otherwise make sure to enter the correct information for your MongoDB server:
 
     $ capsid configure
     Please enter the settings for your MongoDB server:
     Host [localhost]: 
     Port [27017]: 
-    Database [capsid]: 
+    Database [capsid]:       
     Username [capsid]: 
     Password: 
-    Adding Indices...
-    Adding JavaScript...
-    Done!
+    13:19:59 Setting up MongoDB...
+    13:19:59 Adding Indices...
+    13:19:59 Adding JavaScript Functions...
+    13:19:59 Done!
 
-**Note:** *If CaPSID cannot find user's  MongoDB server, the user will recieve an error similar to this:*
+**Note:** *If **CaPSID** cannot connect to the Database server during configuration you will receive the following error:*
 
-    AutoReconnect: could not connect to localhost:27017: [Errno 111] Connection refused
+    AutoReconnect: could not connect to your.dbserver.org:27017: [Errno -5] No address associated with hostname
 
-The user should make sure to have the IP address right and that MongoDB is running and accepting connections.
+Make sure you have entered the correct host and port for MongoDB and that it is running and accepting connections.
 
-The user can find additional information in the created log and configuration files in his ``~/.capsid`` folder.
+Additional information is output to the **CaPSID** log files location in the `~/.capsid/` folder.
 
 ### 3. Add Genomes to the database 
-CaSPID's database is for now empty and the user will have to populate it with genomes of his choice. **Note that CaPSID for now can only process files in the GenBank format.** In this tutorial the user will have to download viral genomes from NCBI and extract it to a folder of his choice as shown below: 
+Before loading sample data, **CaSPID**'s database will first have to be populated with genome data.
+
+**Note:**  *CaPSID can only process files in the GenBank format.*
+
+Download viral genomes from NCBI and extract them to a folder on your local computer: 
 
     $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
     $ gunzip viral.1.genomic.gbff.gz
 
-The user can now use CaPSID's ``gbloader`` to add viral genomes and their features to the database:
+You can now run `capsid gbloader` to add viral genomes and their features to the database:
 
-    $ capsid gbloader viral.1.genomic.gbff
-    16:16:44 Scanning GenBank File viral.1.genomic.gbff
-    16:16:44 Getting list of Genomes from the Database
-    16:17:31 Adding Genomes...
-    16:17:33 3959 Genomes found, 3959 new Genomes added.
-    16:17:33 Adding Features...
-    16:17:45 190804 Features added successfully!
-    16:17:45 Adding Sequences...
-    16:18:03 3959 Sequences added successfully!
+    $ capsid gbloader viral.1.genomic.gbff human_genome.gbff
+    14:03:51 Scanning GenBank File viral.1.genomic.gbff
+    14:09:07 3984 Genomes found, 3984 new Genomes added.
+    14:09:07 191707 Features added successfully!
+    14:09:07 3984 Sequences added successfully!
+    14:09:08 Scanning GenBank File human_genomes.gbff
+    14:09:40 25 Genomes found, 25 new Genomes added.
+    14:09:40 50 Features added successfully!
+    14:09:40 1 Sequences added successfully!
 
-Note that both the human and pathogen reference genomes are necessary for the execution of the digital subtraction.
+*Both the human and pathogen reference genomes are necessary for the execution of the digital subtraction.*
 
-The next step for the user is to load the human genome in the database using ``gbloader``:
+FASTA reference files can be created from the genomes stored in the database using **CaPSID**'s `fasta` command:
 
-    $ capsid gbloader human-genomes.gbff
-
-Note: The user can create a fasta reference files from genomes stored in the database by using the CaPSID's **fasta** command as shown below:
-
-    $ capsid fasta 
+    $ capsid fasta
+    12:28:16 Found 4013 genomes.
+    12:37:55 genomes.fa created.
 
 ### 4. Load alignment records into the database 
-To execute the digital subtraction the user will need to run CaPSID's ``subtraction`` command on Virus and Human BAM files that were downloaded in step 1 of this section. The user will need to use the alignment name that he/she has created in the above section B step 3 under ``name``. 
+To execute the digital subtraction you will need to run `capsid subtraction` on the Virus and Human BAM files that were downloaded in step 1 of this section. You will need to enter the alignment name used when creating an alignment in **Section B** step 3 (*simulated* in the example): 
    
-    $ capsid subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam simulated --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
-    21:31:25 Finding mapped alignments in the Xeno BAM file...
-    21:31:25 Entering _parse_xeno
-    21:31:25 Scanning Xeno BAM file...
-    21:31:38 Exiting _parse_xeno
-    21:31:38 Updating database for reads that hit a gene...
-    21:31:38 Finding mapped/unmapped alignments in the Human BAM file...
-    21:31:38 Entering _parse_human
-    21:31:38 Scanning Human BAM file...
-    21:32:05 Exiting _parse_human
-    21:32:05 Updating database for reads that map in both Xeno and Human...
-    21:32:05 Total mapped alignments found in Xeno BAM file: 142428
-    21:32:05 Total mapped alignments found in Human BAM file: 4711
-    21:32:05 Total mapped alignments added to database: 147139
-    21:32:05 Xeno reads that hit a gene ("mapsGene":1): 16991
-    21:32:05 Reads that map in Xeno and Human: 5952
-    21:32:05 Intersecting unmapped alignments added to database: 0
-
-Note: If both the mapped and unmapped reads are to be added to the database use the optional argument: `--fetch_unmapped' in the command line above, otherwise only mapped reads will be added to the database.
+    $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated
+    16:43:42 Finding alignments in Xeno BAM file...
+    16:43:42 Inserting mapped alignments from Xeno BAM file...
+    16:44:28 Finding alignments in Reference BAM file...
+    16:44:36 Inserting mapped alignments from Reference BAM file...
+    16:45:05 Updating reads that map in both Xeno and Reference...
+    16:45:05 Total mapped alignments found in Xeno BAM file: 143794
+    16:45:05 Total mapped alignments found in Reference BAM file: 4706
+    16:45:05 Total mapped alignments added to database: 148500
+    16:45:05 Xeno reads that hit a gene ("mapsGene":1): 19265
+    16:45:05 Reads that map to Xeno with unique Read IDs: 17511
+    16:45:05 Reads that map to both Xeno and Reference with unique Read IDs: 5956
+    16:45:05 Unmapped alignments found in Reference BAM file: 0
 
 ### 5. Generate the statistics  
-The user can now generate the table of statistics for the simulated dataset by running the CaSPID's ``statistics`` command and making sure that he/she specifies the project name as specified in section B step 1 under Label (in this case Label: simu)
+The statistics can now be generated for the simulated dataset by running `capsid statistics` and specifying the project label used in **Section B** step 1 (*simu* in the example):
 
     $ capsid statistics simu
-    16:42:18 Calculating the statistics for Simulated
-    16:42:36 Updating Genome collection to show which samples hit the genome...
+    13:40:54 Calculating statistics for project: simu
+    13:41:10 Updating Genome collection to show which samples hit the genome...
+    13:41:11 Done.
 
-## D. Viewing Data
-The user can now view records stored in CaPSID by clicking on http://localhost:8080/capsid 
+## D. Viewing Data using the web interface
+You can now view the data stored in **CaPSID** by returning to `http://localhost:8080/capsid` in your web browser. 
 
-To view the statistics table of all the hits across viral genomes the user can click in the Projects table in column "Name" on "Simulated" that will lead him to the table of statistics ("Stats") of hits across all of the genomes. The user can use the "Stats" table to rank genomes hit by using any of the four metrics that were calculated by CaPSID for each genome (Hits on Genomes, Hist on Genes, Genome Coverage, Average Gene Coverage and Max Gene Coverage).
+To view the statistics table of all the hits across viral genomes, you can click in the Projects table in column *Name* on *Simulated* that will to the table of statistics (*Stats*) of hits across all of the genomes. The *Stats* table can be used to rank genomes by using any of the four metrics that were calculated by **CaPSID**: Hits on Genomes, Hist on Genes, Genome Coverage, Average Gene Coverage and Max Gene Coverage.
 
 ### Browsing across significantly hit genomes 
-In the "Stats" table the user can click on any genome of his choice under "Links" or "Accession", this should lead him to the table of statistics for that genome, when clicking on "Map with JBrowse" the user can examine the distribution of reads (or hits) across the genome's sequence for any given sample.
-***
-
-     
+In the *Stats* table the user can click on any genome of his choice under *Links* or *Accession*, this should lead him to the table of statistics for that genome, when clicking on *Map with JBrowse* the user can examine the distribution of reads (or hits) across the genome's sequence for any given sample.
