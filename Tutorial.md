@@ -11,6 +11,8 @@ The CaPSID platform has three components as shown in figure 1:
 3. A web application for visualizing and querying data. 
 
 
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid_figure1.png)
+
 Figure 1 - CaPSID's platform.
 
 
@@ -36,44 +38,36 @@ Point to http://localhost:8080/capsid and log in to gain access to the web app.
 Note: If CaPSID was installed on separate computers the ``localhost`` in (http://localhost:8080/capsid) will need to be replaced with the server's address that is being used.  
 
 ### 2. Logging In
-If the user is logging for the first time, and not using LDAP, the user will need to log in as *admin*:
+If logging in for the first time the user will need to log in as *admin* using the credentials:
 
-[![Image](capsid-login.jpg)](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid-login.png "CaPSID Login")
+**Login ID:** *admin*  
+**Password**: *admin*
 
-- log in with the credentials: **u** admin **p** admin
-- click your username at the top right
-- change the password
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid-login.png)
 
-#### Note: LDAP
-If users are using LDAP they need to make sure that they are in the *capsid* group. Admins should be in the *capsid_admin* group or given admin access directly through CaPSID.
+**Note:** If users are using LDAP they need to make sure that they are in the *capsid* group.
 
-### 3. Adding a New User
+### 3. Adding a New User *(Optional)*
 If a user wants user-access-control, the admin can add users to the CaPSID database:
- 
-- Click admin tab
-- Create new user
-- Enter username/email
-- Select the user from the users table
-- Give the user admin access
-- Save changes
 
-##### Note: Deleting a User
-There is no interface for deleting users at the moment, but to remove a user's access:
+- Click admin tab
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/access-control.png)
+- Create new user
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduser.png)
+- Enter username/email
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduserpopup.png)
+
+
+
+### Deleting a User
+
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/deluser.png)
 
 - Log in as an admin-level user
 - Click on the admin tab
 - Select the user from the list  
 - deselect both Admin and Enabled options, 
 - save changes. 
-
-Note: Admin can delete the user directly from the DB by enter the following commands into the mongoDB console:
-
-    $ mongo capsid
-    >> username = "username_to_delete"
-    >> id = db.user.findOne({username:username}, {_id:1})._id
-    >> db.user.remove({_id:id})
-    >> db.userRole.remove({user:id})
-
 
 ## B. Creating projects and loading samples using the CaPSID's web application 
 
@@ -84,15 +78,23 @@ Note: Admin can delete the user directly from the DB by enter the following comm
 ### 1. Adding a Project
 Click ``Create Project`` and enter the following project details:
 
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/createproj.png)
+
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/createprojpopup.png)
     Name: Simulated
     Label: simu
     Description: Simulated DataSet
     wikiLink: '' 
 
-After clicking on the submit button the user will be taken to the project's details page. From here the user can look at a project's details and add a sample.
+After creating the project select it from the list to be taken to the project's details page. From here the user can look at a project's details and add samples and alignments.
 
 ### 2. Adding a Sample
 There are two ways to add a sample: either from user's project's details page or the sample overview page. Click ``Add Sample`` and enter the following details:
+
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsample.png)
+
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsamplepopup.png)
+
 
     Name: SIMU0001
     Description: Simulated Sample
@@ -100,10 +102,12 @@ There are two ways to add a sample: either from user's project's details page or
     Source: P
     Role: CASE
 
-After submitting, the sample should show up in the project's ``Samples`` tab. The user can now click on the sample's name and view its details page. From here the user can add the alignment information for the sample.
-
 ### 3. Add Alignment
 Click ``Add Alignment`` and enter the following details:
+
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalign.png)
+
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalignpopup.png)
 
     name: simulated
     aligner: aligner
