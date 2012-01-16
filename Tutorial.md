@@ -40,7 +40,7 @@ If logging in for the first time the user will need to log in as *admin* using t
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid-login.png)
 
-**Note:** *If users are using LDAP they will need to make sure that they are in the *capsid* group.*
+**Note:** *If users are using LDAP they will need to make sure that they are in the **capsid** group.*
 
 ### 3. Adding a New User *(Optional)*
 If you have setup your [[Configuration file|Creating a Configuration File]] to use an email or LDAP server you can now add a new user:  
@@ -49,102 +49,93 @@ Click on the `Access Control` menu item to enter the Administration area:
 
  ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/access-control.png)
 
-Click on the ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduser.png) button
-Enter user details in the popup:
+Click on ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduser.png) and enter your user details into the popup:
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduserpopup.png)
 
 Select ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduser.png) and the new user will be added to the list of users.
 
-If you selected `` you will need to use your LDAP credentials to login, otherwise an email will be sent the the provided address (ie. username@company.org) containing your username and a generated password. You can now logout and log back in using these credentials, or stay logged in as *admin* .
+If you selected `Use LDAP for Authorization` you will need to use your LDAP credentials to login, otherwise an email will be sent to the provided address (ie. username@company.org) containing your username and a generated password. You can now logout and log back in using these credentials, or stay logged in as *admin* .
  
 ### Deleting a User
+To remove a user you first need to make sure you are logged in with *admin level* permissions.
 
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/deluser.png)
+Click on the `Access Control` menu item to enter the Administration area:
 
-- Log in as an admin-level user
-- Click on the admin tab
-- Select the user from the list  
-- deselect both Admin and Enabled options, 
-- save changes. 
+ ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/access-control.png)
 
-## B. Creating projects and loading samples using the CaPSID's web application 
+Select the user you wish to delete from the list of users to go their user page.  
 
-### Before running the CaPSID's pipeline a user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.    
+Click on ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/edituser.png) to access their details.   
 
-### As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].
+At the bottom of the page you can **permanently** remove the user by clicking ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/deluser.png)
+
+
+## Section B - Creating projects and loading samples 
+
+*Before running the **CaPSID**'s pipeline the user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.*  
+
+*As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].*
 
 ### 1. Adding a Project
-Click ``Create Project`` and enter the following project details:
 
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/createproj.png)
+Select `Projects` from the navigation menu.
+
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/proj-list.png)
+
+Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/createproj.png) and enter the following project details into the dialog box:
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/createprojpopup.png)
-    Name: Simulated
-    Label: simu
-    Description: Simulated DataSet
-    wikiLink: '' 
 
-After creating the project select it from the list to be taken to the project's details page. From here the user can look at a project's details and add samples and alignments.
+After creating the project, you can select it from the list to be taken to the project's details page. From here you can edit the project's details and add samples and alignments.
 
 ### 2. Adding a Sample
-There are two ways to add a sample: either from user's project's details page or the sample overview page. Click ``Add Sample`` and enter the following details:
-
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsample.png)
+From the project's details page you can add a new sample to the project by clicking on 
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsample.png) and entering the following details:
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsamplepopup.png)
 
-
-    Name: SIMU0001
-    Description: Simulated Sample
-    Cancer: simulated
-    Source: P
-    Role: CASE
+The sample we will appear in the `Samples` tab and the ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalign.png) button will active. We can now use this to add an alignment.
 
 ### 3. Add Alignment
-Click ``Add Alignment`` and enter the following details:
-
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalign.png)
+Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalign.png) and enter the following details:
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalignpopup.png)
 
-    name: simulated
-    aligner: aligner
-    platform: Illumina
-    type: WT
-    input file: infile 
-    output file: outfile
+After the project, sample and alignment have been created you can continue to **Section C**, where you will learn how to load alignment records for the sample created as described above using **CaPSID**'s pipeline.
 
-After the alignment information for the sample was entered, the user has completed the project setup part of this tutorial. Next step involves loading alignment records for the sample created as described above using the CaPSID's pipeline.
+## C. Running the CaPSID Pipeline
+**CaPSID**'s pipeline implements a computational approach known as *digital subtraction*, which subtracts known human short read sequences from human samples leaving candidate non-human sequences to be aligned against known pathogen reference sequences. In order to execute the *digital subtraction* **CaPSID** needs two BAM files for each sequenced sample. The first BAM file should contain sample's reads aligned to a pathogen genome(s) and a second BAM file should contain reads aligned to a human reference genome.
 
-## C. Running the CaPSID's Pipeline
-The CaPSID's pipeline implements a computational approach known as “digital subtraction” which subtracts known human short read sequences from human samples leaving candidate nonhuman sequences to be aligned against known pathogen reference sequences. In order to execute the digital subtraction CaPSID's pipeline needs two BAM files for each sequenced sample. The first BAM file should contain sample's reads aligned to a pathogen genome(s) and a second BAM file should contain reads aligned to a human reference genome.
+**Note:** *The choice of the short read aligner algorithm is up to the user, however the aligner should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported.* 
 
-**Note: The choice of the short read aligner algorithm is up to the user, however the aligner should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported.** 
+For more details on how to use the Pipeline, see our [[Examples|Pipeline Examples]]
 
-For more details on how to use the Pipeline, see our [[Examples|Examples]]
+**To run the pipeline the user will first need to execute following steps:**
 
-### To run the pipeline the user will first need to execute following steps:
+1.  Download Demo data
+2.  Configure the pipeline
+3.  Add Genomes to the database
+4.  Load alignment records into the database
+5.  Generate the statistics
 
 ### 1. Download Demo data
-For this tutorial the user will need to download the compressed demo data that we have made available from [here](http://dl.dropbox.com/u/477908/caspid-demo.tar.gz) or by entering the following commands in the terminal:
+For this tutorial the user will need to download the compressed demo data that we have made available from [here](http://dl.dropbox.com/u/xxxxxx/caspid-demo.tgz) or by entering the following commands in the terminal:
 
-    $ wget http://dl.dropbox.com/u/477908/caspid-demo.tar.gz
+    $ wget http://dl.dropbox.com/u/xxxxxxxx/caspid_demo.tgz
     $ tar xvf caspid-demo.tar.gz
     $ cd capsid-demo
 
 The following files should be contained in the download:
 
-    adeno_viruses.gbff                      Adeno Virus Genomes not found in NCBI RefSeq Release
-    human-genome.gbff                       Human Genomes without sequence Data
-    lookup.csv                              Lookup file needed for the demo BAM files  
-    nova_a1.human.sortedBycoord.bam         Human BAM file
-    nova_a1.human.sortedBycoord.bam.bai     Human BAM index
-    nova_a1.virus.sortedBycoord.bam         Virus BAM file
-    nova_a1.virus.sortedBycoord.bam.bai     Virus BAM index
+    human_genome.gbff                        Human Genomes without sequence Data
+    nova_a1.sample.sortedBycoord.bam         Human BAM file
+    nova_a1.sample.sortedBycoord.bam.bai     Human BAM index
+    simu_merge_sortedBycoord.bam             Virus BAM file
+    simu_merge_sortedBycoord.bam.bai         Virus BAM index
 
 ### 2. Configure the pipeline 
-Since the pipeline is run for the first time the user should run the ``configure`` command to create the config and log files for CaPSID and setup MongoDB with the required indexes and javascript functions. The user should make sure to enter the correct information for its MongoDB server:
+Since the pipeline is being run for the first time, you should run the `capsid configure` now to create the config and log files for **CaPSID** and setup your MongoDB database with the required indexes and javascript functions. Make sure to enter the correct information for your MongoDB server:
 
     $ capsid configure
     Please enter the settings for your MongoDB server:
@@ -157,7 +148,7 @@ Since the pipeline is run for the first time the user should run the ``configure
     Adding JavaScript...
     Done!
 
-Note : If CaPSID cannot find user's  MongoDB server, the user will recieve an error similar to this:
+**Note:** *If CaPSID cannot find user's  MongoDB server, the user will recieve an error similar to this:*
 
     AutoReconnect: could not connect to localhost:27017: [Errno 111] Connection refused
 
@@ -193,7 +184,7 @@ Note: The user can create a fasta reference files from genomes stored in the dat
 
     $ capsid fasta 
 
-### 4. Load alignment records into CaPSID's database 
+### 4. Load alignment records into the database 
 To execute the digital subtraction the user will need to run CaPSID's ``subtraction`` command on Virus and Human BAM files that were downloaded in step 1 of this section. The user will need to use the alignment name that he/she has created in the above section B step 3 under ``name``. 
    
     $ capsid subtraction -d nova_al.virus.sortedBycoord.bam nova_al.human.sortedBycoord.bam simulated --lookup_method custom custom --lookup_file lookup.csv lookup.csv --lookup_column accession accession
@@ -216,7 +207,7 @@ To execute the digital subtraction the user will need to run CaPSID's ``subtract
 
 Note: If both the mapped and unmapped reads are to be added to the database use the optional argument: `--fetch_unmapped' in the command line above, otherwise only mapped reads will be added to the database.
 
-### 5. Generate the table of hits and statistics  
+### 5. Generate the statistics  
 The user can now generate the table of statistics for the simulated dataset by running the CaSPID's ``statistics`` command and making sure that he/she specifies the project name as specified in section B step 1 under Label (in this case Label: simu)
 
     $ capsid statistics simu
