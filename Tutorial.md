@@ -1,64 +1,63 @@
-**This tutorial assumes that Ubuntu 10.04+ is running and that CaPSID has been installed by following the instructions given in our [[Installation Guide|Installation]]. For simplicity, we will assume that all components are installed locally on the users' computer.**
+*This tutorial assumes **CaPSID** has been installed by following the either the [[Quick Setup|Quick Setup]] or the [[Installation Guide|Installation]].*
 
-CaPSID (Computational Pathogen Sequence IDentification) is a comprehensive bioinformatics platform for identifying, querying and visualizing both exogenous and endogenous pathogen nucleotide sequences in tumor genomes and transcriptomes. 
+*For simplicity, we will assume that all components are installed locally on the users' computer. However, if the **CaPSID** Wep Application has been installed on different computer, `localhost` will need to be replaced with your web server's address `http://yourserver:8080/capsid`.*
 
-The CaPSID platform has three components as shown in figure 1: 
+**CaPSID** (Computational Pathogen Sequence IDentification) is a comprehensive bioinformatics platform for identifying, querying and visualizing both exogenous and endogenous pathogen nucleotide sequences in tumor genomes and transcriptomes. 
+
+The **CaPSID** platform has three components as shown in figure 1: 
 
 1. A computational pipeline written in Python for executing digital subtraction.
-
 2. A core MongoDB database for storing reference sequences and alignment results.
-
 3. A web application for visualizing and querying data. 
-
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid_figure1.png)
 
-Figure 1 - CaPSID's platform.
-
+Figure 1 - CaPSID Components.
 
 The purpose of this tutorial is to take users from creating a project and loading sequencing data with CaPSID's web application, to analyzing and visualizing aligned reads (or hits) across pathogen genomes. 
 
 **This tutorial contains the following four sections:**
 
- **A. Starting the CAPSID's web application and logging as the administrative user**
+**Section A** - Starting the CaPSID web application and logging in for the first time
+ 
+**Section B** - Creating projects and loading samples
 
- **B. Creating projects and loading samples using the CaPSID's web application**
+**Section C** - Running the CaPSID Pipeline
 
- **C. Running the CaPSID's Pipeline**
-  
- **D. Viewing Data**
+**Section D** - Viewing Data using the web interface
 
-## A. Starting the CAPSID's web application and logging as the administrative user
+## Section A - Starting the CaPSID web application and logging in for the first time
+### 1. Open the Web App in your Browser
+Open your web browser and enter `http://localhost:8080/capsid` into the location bar.
 
-### The first thing that a user needs to do after installation is to login in order to get access to the web application, the steps on how to do that are shown below:
-
-### 1. Starting the Web App
-Point to http://localhost:8080/capsid and log in to gain access to the web app.    
-
-Note: If CaPSID was installed on separate computers the ``localhost`` in (http://localhost:8080/capsid) will need to be replaced with the server's address that is being used.  
+![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid-url.png)
 
 ### 2. Logging In
-If logging in for the first time the user will need to log in as *admin* using the credentials:
+If logging in for the first time the user will need to log in as *admin* using the following credentials:
 
 **Login ID:** *admin*  
 **Password**: *admin*
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid-login.png)
 
-**Note:** If users are using LDAP they need to make sure that they are in the *capsid* group.
+**Note:** *If users are using LDAP they will need to make sure that they are in the *capsid* group.*
 
 ### 3. Adding a New User *(Optional)*
-If a user wants user-access-control, the admin can add users to the CaPSID database:
+If you have setup your [[Configuration file|Creating a Configuration File]] to use an email or LDAP server you can now add a new user:  
 
-- Click admin tab
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/access-control.png)
-- Create new user
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduser.png)
-- Enter username/email
+Click on the `Access Control` menu item to enter the Administration area:
+
+ ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/access-control.png)
+
+Click on the ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduser.png) button
+Enter user details in the popup:
+
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduserpopup.png)
 
+Select ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduser.png) and the new user will be added to the list of users.
 
-
+If you selected `` you will need to use your LDAP credentials to login, otherwise an email will be sent the the provided address (ie. username@company.org) containing your username and a generated password. You can now logout and log back in using these credentials, or stay logged in as *admin* .
+ 
 ### Deleting a User
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/deluser.png)
