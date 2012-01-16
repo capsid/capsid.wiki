@@ -120,9 +120,9 @@ For more details on how to use the Pipeline, see our [[Examples|Pipeline Example
 5.  Generate the statistics
 
 ### 1. Download Demo data
-For this tutorial the user will need to download the compressed demo data that we have made available from [here](http://dl.dropbox.com/u/xxxxxx/caspid-demo.tgz) or by entering the following commands in the terminal:
+For this tutorial the user will need to download the compressed demo data that we have made available from [here](http://dl.dropbox.com/u/477908/capsid_demo.tgz) or by entering the following commands in the terminal:
 
-    $ wget http://dl.dropbox.com/u/xxxxxxxx/caspid_demo.tgz
+    $ wget http://dl.dropbox.com/u/477908/capsid_demo.tgz
     $ tar xvf caspid-demo.tar.gz
     $ cd capsid-demo
 
