@@ -38,6 +38,8 @@ Note: If CaPSID was installed on separate computers the ``localhost`` in (http:/
 ### 2. Logging In
 If the user is logging for the first time, and not using LDAP, the user will need to log in as *admin*:
 
+[![Image](capsid-login.jpg)](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid-login.png "CaPSID Login")
+
 - log in with the credentials: **u** admin **p** admin
 - click your username at the top right
 - change the password
