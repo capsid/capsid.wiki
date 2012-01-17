@@ -161,7 +161,7 @@ Before loading sample data, **CaSPID**'s database will first have to be populate
 
 **Note:**  *CaPSID can only process files in the GenBank format.*
 
-Download viral genomes from NCBI and extract them to a folder on your local computer: 
+[Download](ftp://ftp.ncbi.nih.gov/refseq/release/viral/) viral genomes in *GenBank* (gbff) format from NCBI and extract them to a folder on your local computer: 
 
     $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
     $ gunzip viral.1.genomic.gbff.gz
