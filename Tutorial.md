@@ -124,7 +124,6 @@ For this tutorial the user will need to download the compressed demo data that w
 
     $ wget http://dl.dropbox.com/u/477908/capsid_demo.tgz
     $ tar xvf capsid_demo.tgz
-    $ cd capsid_demo
 
 The following files should be contained in the download:
 
