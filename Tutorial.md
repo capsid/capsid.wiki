@@ -168,11 +168,11 @@ Before loading sample data, **CaSPID**'s database will first have to be populate
 
 You can now run `capsid gbloader` to add viral genomes and their features to the database:
 
-    $ capsid gbloader viral.1.genomic.gbff human_genome.gbff
+    $ capsid gbloader viral.1.genomic.gbff human_genomes.gbff
     14:03:51 Scanning GenBank File viral.1.genomic.gbff
-    14:09:07 3984 Genomes found, 3984 new Genomes added.
-    14:09:07 191707 Features added successfully!
-    14:09:07 3984 Sequences added successfully!
+    14:09:07 4031 Genomes found, 4031 new Genomes added.
+    14:09:07 199057 Features added successfully!
+    14:09:07 4031 Sequences added successfully!
     14:09:08 Scanning GenBank File human_genomes.gbff
     14:09:40 25 Genomes found, 25 new Genomes added.
     14:09:40 50 Features added successfully!
@@ -183,12 +183,14 @@ You can now run `capsid gbloader` to add viral genomes and their features to the
 FASTA reference files can be created from the genomes stored in the database using **CaPSID**'s `fasta` command:
 
     $ capsid fasta
-    12:28:16 Found 4013 genomes.
+    12:28:16 Found 4056 genomes.
     12:37:55 genomes.fa created.
 
 ### 4. Load alignment records into the database 
 To execute the digital subtraction you will need to run `capsid subtraction` on the Virus and Human BAM files that were downloaded in step 1 of this section. You will need to enter the alignment name used when creating an alignment in **Section B** step 3 (*simulated* in the example): 
-   
+
+**Note:** *This step will require ~3GB of available RAM* 
+
     $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated
     16:43:42 Finding alignments in Xeno BAM file...
     16:43:42 Inserting mapped alignments from Xeno BAM file...
