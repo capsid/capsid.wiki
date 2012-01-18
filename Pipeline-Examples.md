@@ -152,7 +152,7 @@ The `genome_identifier` can be either *ReqSeq Accession* or *GenInfo Identifier*
 
 ### Subtracting BAM files with custom headers
 
-When using a lookup file for custom header, **CaPSID** use either *GenInfo Identifier* or *ReqSeq Accession* : 
+When using a lookup file for custom header, **CaPSID** can use either *GenInfo Identifier* or *ReqSeq Accession* : 
 
     $ capsid subtraction xeno.bam reference.bam alignment_name_from_db -l lookup.csv gi
 
