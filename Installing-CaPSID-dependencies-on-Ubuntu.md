@@ -6,7 +6,7 @@ MongoDB can be either be [downloaded](http://www.mongodb.org/downloads) or insta
 ## Web Application
 ### Installing Oracle Java on Ubuntu
 
-Adding repository source for Java on Ubuntu 10.04/10.10:
+Java can be downloaded directly from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or adding repository source for Java on Ubuntu 10.04/10.10:
 
     $ sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
 
