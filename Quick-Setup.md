@@ -28,6 +28,10 @@ The following instructions assume you have installed the required dependencies. 
 
 ### Starting the Embedded Jetty Server
 
+Before starting **CaPSID** web application first make sure that tomcat is not running:
+
+    $ sudo /etc/init.d/tomcat6 stop
+
 Start the **CaPSID** web application using the following command:
 
     $ java -jar capsid-webapp-X.Y.Z.war
