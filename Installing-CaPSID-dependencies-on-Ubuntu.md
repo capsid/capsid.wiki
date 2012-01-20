@@ -50,6 +50,7 @@ The recommended way of installing the **CaPSID** pipeline is using [pip](http://
 Installing Python and Pip on Ubuntu 10.04:
 
     $ sudo apt-get install python python-dev
+    $ sudo apt-get install python-setuptools
     $ sudo easy_install pip
     $ sudo pip install pip -U
 
