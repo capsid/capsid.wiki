@@ -128,6 +128,7 @@ For this tutorial the user will need to download the compressed demo data that w
 The following files should be contained in the download:
 
     human_genome.gbff                        Human Genomes without sequence Data
+    viral.1.genomic.gbff                     Viral Genomes from NCBI
     nova_a1.sample.sortedBycoord.bam         Human BAM file
     nova_a1.sample.sortedBycoord.bam.bai     Human BAM index
     simu_merge_sortedBycoord.bam             Virus BAM file
@@ -161,7 +162,7 @@ Before loading sample data, **CaSPID**'s database will first have to be populate
 
 **Note:**  *CaPSID can only process files in the GenBank format.*
 
-[Download](ftp://ftp.ncbi.nih.gov/refseq/release/viral/) viral genomes in *GenBank* (gbff) format from NCBI and extract them to a folder on your local computer: 
+The following examples use the `viral.1.genomic.gbff` found in capsid_demo.tgz, for the latest NCBI genomes [download](ftp://ftp.ncbi.nih.gov/refseq/release/viral/) viral genomes in *GenBank* (gbff) format from NCBI and extract them to a folder on your local computer: 
 
     $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
     $ gunzip viral.1.genomic.gbff.gz
