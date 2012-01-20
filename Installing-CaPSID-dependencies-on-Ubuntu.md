@@ -10,7 +10,7 @@ Java can be downloaded directly from [Oracle](http://www.oracle.com/technetwork/
 
     $ sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
 
-Adding repository source for Java on Ubuntu 11.04+:
+Adding repository source for Java on Ubuntu 11.04/11.10:
 
     $ sudo add-apt-repository "deb http://archive.canonical.com/ natty partner"
 
