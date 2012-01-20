@@ -1,3 +1,5 @@
+## For installing dependencies see the bottom of this page.
+
 ## Supported OS
 
 **CaPSID** supports Linux and OS X platforms. Currently tested on:
