@@ -12,6 +12,14 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 </thead>
 <tbody>
 <tr>
+<td>20 Jan 2012</td>
+<td>1.2</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.war">Download</a></td>
+<td>Mapped read details; Utilities</td>
+</tr>
+<tr>
+<tr>
 <td>25 Nov 2011</td>
 <td>1.1</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.1">Download</a></td>
@@ -47,6 +55,40 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 <td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
+
+## Version 1.2 - 20 Jan 2012
+
+### Web Application
+
+**FEATURES**
+
+* Simplified installation
+* Added embedded Jetty server
+* Mapped read details page
+* Display read alignment against genome sequence
+
+**FIXES**
+
+* UserRoles not being deleted with User
+* Edit button works in FF 3.6
+* Statistics tables sorted by max coverage
+
+### Pipeline
+
+**FEATURES**
+
+* Utility to create FastQ files from unmapped reads
+* Utility to return intersection of FastQ files
+* Utility to return filter FastQ files
+* Added mapq threshold flag to subtraction
+* Gbloader can now load bacteria and fungal genomes
+* Saves genome sequences to database using GridFS
+
+**FIXES**
+
+* Reduced memory footprint when calculating statistics 
+* use subprocesses instead of os.system
+* mapq scores filter needs to include 0 <= mapq <=3 due to multiple mapping reads
 
 ## Version 1.1 - 25 Nov 2011
 
