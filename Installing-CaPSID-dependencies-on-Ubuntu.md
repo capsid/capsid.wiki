@@ -38,7 +38,7 @@ You may need to source the file or restart before it will work:
 If you do not wish to run **CaPSID** using its embedded web server, you will need to install your own. One of the following is recommend:  
 
  - [Jetty][] - `$ sudo apt-get install jetty`
- - [Tomcat][] - `$ sudo apt-get install tomcat7`
+ - [Tomcat][] - `$ sudo apt-get install tomcat6`
 
 [Jetty]: http://www.eclipse.org/jetty/
 [Tomcat]: http://tomcat.apache.org/
