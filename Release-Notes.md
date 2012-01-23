@@ -12,6 +12,13 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 </thead>
 <tbody>
 <tr>
+<td>23 Jan 2012</td>
+<td>1.2.1</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.1.war">Download</a></td>
+<td>JS fix</td>
+</tr>
+<tr>
 <td>20 Jan 2012</td>
 <td>1.2</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
@@ -55,6 +62,16 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 <td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
+
+## Version 1.2.1 - 23 Jan 2012
+
+### Web Application
+
+**FEATURES**
+
+**FIXES**
+
+* Error on JBrowse page
 
 ## Version 1.2 - 20 Jan 2012
 
