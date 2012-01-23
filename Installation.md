@@ -73,13 +73,13 @@ The simplest way of making **CaPSID** load your `capsid-config.groovy` file is b
 
 #### Environment Variable
 
-If you would like the keep the configuration file separate from the war file, you can do so by setting an `ENVIRONMENT VARIABLE`. Create a variable called `CAPSID_CONFIG_LOCATION` and have it point to you configuration file:
+If you would like the keep the configuration file separate from the war file, you can do so by setting an `ENVIRONMENT VARIABLE`. Create a variable called `CAPSID_CONFIG_PATH` and have it point to you configuration file:
 
-    $ export CAPSID_CONFIG_LOCATION=/PATH_TO_CONFIG/capsid-config.groovy
+    $ export CAPSID_CONFIG_PATH=/PATH_TO_CONFIG/capsid-config.groovy
 
 You can add this to your ``/etc/environment`` so they are set automatically when the server restarts:
 
-    $ sudo CAPSID_CONFIG_LOCATION=/PATH_TO_CONFIG/capsid-config.groovy >> /etc/environment
+    $ sudo CAPSID_CONFIG_PATH=/PATH_TO_CONFIG/capsid-config.groovy >> /etc/environment
     $ source /etc/environment
 
 ### Using the Embedded Jetty Server
