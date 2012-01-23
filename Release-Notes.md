@@ -67,8 +67,6 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 
 ### Web Application
 
-**FEATURES**
-
 **FIXES**
 
 * Error on JBrowse page
