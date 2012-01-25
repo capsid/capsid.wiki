@@ -2,7 +2,7 @@
 
 ### Read these first
 
-- [[Quick Setup|Quick Setup2]]
+- [[Quick Setup|Quick Setup]]
 - [[Installation|Installation]]
 - [[Tutorial|Tutorial]]
 
