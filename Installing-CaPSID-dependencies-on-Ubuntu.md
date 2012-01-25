@@ -4,30 +4,24 @@ These instructions are for Ubuntu 10.04+. You will need to make sure that your u
 MongoDB can be either be [downloaded](http://www.mongodb.org/downloads) or installed using the [Ubuntu package manager](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages).  
 
 ## Web Application
-### Installing Oracle Java on Ubuntu
+### Installing Java on Ubuntu
 
-Java can be downloaded directly from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or adding repository source for Java on Ubuntu 10.04/10.10:
+**CaPSID** can be used with OpenJDK or Oracle VM. OpenJDK can be installed on Ubuntu using its package manager. Installing Oracle JVM requires that it be downloaded directly from Oracle's site and installed as per their instructons: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-    $ sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
-
-Adding repository source for Java on Ubuntu 11.04/11.10:
-
-    $ sudo add-apt-repository "deb http://archive.canonical.com/ natty partner"
-
-Installing Oracle Java package:
+Installing OpenJDK Java package:
 
     $ sudo apt-get update
-    $ sudo apt-get install sun-java6-jre sun-java6-bin sun-java6-jdk sun-java6-plugin sun-java6-fonts
-    $ sudo update-java-alternatives -s java-6-sun
+    $ sudo apt-get install openjdk-6-jre openjdk-6-jdk
+    $ sudo update-java-alternatives -s java-6-openjdk
 
-Make sure you version of Java is at least *1.6.0_26*:
+Make sure you version of Java is at least *1.6.0_20*:
 
     $ java -version
-    java version "1.6.0_26"
-    Java(TM) SE Runtime Environment (build 1.6.0_26-b03)
-    Java HotSpot(TM) 64-Bit Server VM (build 20.1-b02, mixed mode)
+    java version "1.6.0_20"
+    OpenJDK Runtime Environment (IcedTea6 1.9.10) (6b20-1.9.10-0ubuntu1~10.10.2)
+    OpenJDK 64-Bit Server VM (build 19.0-b09, mixed mode)
 
-Add `JAVA_HOME=/usr/lib/jvm/java-6-sun` to `/etc/environment`.
+Add `JAVA_HOME=/usr/lib/jvm/java-6-openjdk` to `/etc/environment`.
     
 You may need to source the file or restart before it will work:
     
