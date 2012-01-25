@@ -1,6 +1,6 @@
 To install and run **CaPSID** you will need to download the pipeline and the web application. See the [[Release Notes|Release Notes]] for a list of changes in the latest version.
 
-The web application archives are release in the format capsid-webapp-X.Y.Z.war, where X.Y.Z is the version number, i.e., “capsid-webapp-1.0.2.war”.
+The web application archives are released in the format capsid-webapp-X.Y.Z.war, where X.Y.Z is the version number, i.e., “capsid-webapp-1.0.2.war”.
 
 **CaPSID** is designed as three separate components: A database, a pipeline and a web application. These components can be installed together or on separate computers.
 
