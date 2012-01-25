@@ -4,7 +4,6 @@
 
 - [[Quick Setup|Quick Setup2]]
 - [[Installation|Installation]]
-<!-- [[Dependencies|Dependencies]] -->
 - [[Tutorial|Tutorial]]
 
 ### Documentation
