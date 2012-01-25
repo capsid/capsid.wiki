@@ -63,13 +63,19 @@ A Configuration file can usually be skipped for development, but is recommended 
 
 See [[Creating a Configuration File|Creating a Configuration File]] for instructions on how to properly put together the configuration file for the web application.
 
-After creating the Configuration file, you can load the settings into **CaPSID** by either moving the file into the same directory as the **CaPSID** war file or setting an `ENVIRONMENT VARIABLE` pointing to the file. When running in an embedded environment, use an environment variable to point to the configuration file. When running in standalone mode, both solutions work.
+After creating the Configuration file, you can load the settings into **CaPSID**. This can be done by one of 3 ways:
+
+- same directory
+- defining an `ENVIRONMENT VARIABLE`
+- defining a `Java System Property` at startup
 
 #### Same Directory
 
 The simplest way of making **CaPSID** load your `capsid-config.groovy` file is by putting it in the same directory as the war file:
 
     $ mv capsid-config.groovy /PATH_TO_CAPSID_WAR/ 
+
+Note that this only works when deploying as a standalone application (not within Tomcat or Jetty).
 
 #### Environment Variable
 
@@ -79,8 +85,16 @@ If you would like the keep the configuration file separate from the war file, yo
 
 You can add this to your ``/etc/environment`` so they are set automatically when the server restarts:
 
-    $ sudo CAPSID_CONFIG_PATH=/PATH_TO_CONFIG/capsid-config.groovy >> /etc/environment
+    $ sudo echo CAPSID_CONFIG_PATH=/PATH_TO_CONFIG/capsid-config.groovy >> /etc/environment
     $ source /etc/environment
+
+#### Java System Property
+
+You can specify where to find the config file as a Java startup option:
+
+    $ java -DCAPSID_CONFIG_PATH=/PATH_TO_CONFIG/capsid-config.groovy -jar capsid.war
+
+For Tomcat, this value can be specified through `JAVA_OPTS` (by editing the ``/etc/default/tomcat6`` file)
 
 ### Using the Embedded Jetty Server
 
