@@ -17,10 +17,10 @@
 For more information on MongoDB's security, see [Security and Authentication](http://www.mongodb.org/display/DOCS/Security+and+Authentication)
 
 ## Web Application
-- [Sun Java 6][Java] - Needed for Grails Applications - Version >= **1.6.0_26**
+- [Java 6][Java] - Needed for Grails Applications - Version >= **1.6.0_20**
 - Java Web Server - [Jetty][] | [Tomcat][] *(Optional)*
 
-[Java]: http://www.java.com/en/
+[Java]: OpenJDK http://openjdk.java.net/projects/jdk6/ or Oracle Java http://java.oracle.com
 [Jetty]: http://www.eclipse.org/jetty/
 [Tomcat]: http://tomcat.apache.org/
 
