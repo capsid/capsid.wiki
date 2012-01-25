@@ -63,7 +63,7 @@ A Configuration file can usually be skipped for development, but is recommended 
 
 See [[Creating a Configuration File|Creating a Configuration File]] for instructions on how to properly put together the configuration file for the web application.
 
-After creating the Configuration file, you can load the settings into **CaPSID** by either moving the file into the same directory as the **CaPSID** war file or setting an `ENVIRONMENT VARIABLE` pointing to the file. Both methods work with embedded and dedicated servers. 
+After creating the Configuration file, you can load the settings into **CaPSID** by either moving the file into the same directory as the **CaPSID** war file or setting an `ENVIRONMENT VARIABLE` pointing to the file. When running in an embedded environment, use an environment variable to point to the configuration file. When running in standalone mode, both solutions work.
 
 #### Same Directory
 
@@ -100,5 +100,15 @@ To run the **CaPSID** web application using a web server (ie. [Jetty][], [Tomcat
 [Tomcat]: http://tomcat.apache.org/
 
 You may need to restart your Java Web Server at this point. If it is running on your local computer you should be able to see **CaPSID** at `http://localhost:8080/capsid` otherwise it will be located at `your.webserver.address:8080/capsid`
+
+### Building from sources
+To build the web application from source, you will need [Grails][] 1.3.7 installed, then you can issue the following commands:
+
+    $ git clone git://github.com/capsid/capsid-webapp.git capsid-webapp
+    $ cd capsid-webapp
+    $ grails install-dojo
+    $ grails war
+
+[Grails]: http://grails.org
 
 Continue to the [[Tutorial|Tutorial]] for step-by-step instructions on how the use **CaPSID**.
