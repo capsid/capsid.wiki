@@ -2,9 +2,9 @@
 
 ### Read these first
 
-- [[Dependencies|Dependencies]]
 - [[Quick Setup|Quick Setup]]
 - [[Installation|Installation]]
+- [[Dependencies|Dependencies]]
 - [[Tutorial|Tutorial]]
 
 ### Documentation
