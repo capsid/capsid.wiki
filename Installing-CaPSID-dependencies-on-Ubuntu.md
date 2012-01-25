@@ -1,7 +1,25 @@
 These instructions are for Ubuntu 10.04+. You will need to make sure that your username is on the sudo authorized list located at `/etc/sudoers`.
 
 ## Database
-MongoDB can be either be [downloaded](http://www.mongodb.org/downloads) or installed using the [Ubuntu package manager](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages).  
+MongoDB should be installed using the following set of instructions (see also [mongodb installation](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages):
+          
+          First add the 10gen GPG key:
+          $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
+
+          Then, if you're on a Debianoid with SysV style init scripts (e.g., Debian Lenny or older Ubuntus), add this line verbatim to your /etc/apt/sources.list
+          $ deb http://downloads-distro.mongodb.org/repo/debian-sysvinit dist 10gen
+
+          If you're on a Debianoid with Upstart (e.g., recent Ubuntus), use this line in your sources.list:
+          $  deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen
+
+          GPG Key - The public gpg key used for signing these packages follows. It should be possible to import the key into apt's public keyring with a command like this:
+          $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
+         
+          In order to complete the installation of the packages, you need to update the sources and then install the desired package 
+
+          $ sudo apt-get update 
+          $ sudo apt-get install mongodb-10gen
+
 
 ## Web Application
 ### Installing Java on Ubuntu
