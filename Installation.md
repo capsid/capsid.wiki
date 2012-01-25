@@ -99,8 +99,6 @@ To run the **CaPSID** web application using a web server (ie. [Jetty][], [Tomcat
 [Jetty]: http://www.eclipse.org/jetty/
 [Tomcat]: http://tomcat.apache.org/
 
-**Make sure you are using Sun/Oracle's Java and not OpenJDK and that your Web Server is pointing to the right JDK**
-
 You may need to restart your Java Web Server at this point. If it is running on your local computer you should be able to see **CaPSID** at `http://localhost:8080/capsid` otherwise it will be located at `your.webserver.address:8080/capsid`
 
 Continue to the [[Tutorial|Tutorial]] for step-by-step instructions on how the use **CaPSID**.
