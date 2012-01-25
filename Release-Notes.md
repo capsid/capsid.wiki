@@ -12,6 +12,20 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 </thead>
 <tbody>
 <tr>
+<td>25 Jan 2012</td>
+<td>1.2.2</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.2.war">Download</a></td>
+<td>
+  <ul>
+    <li>Deploying in Tomcat or Jetty works again</li>
+    <li>Compatible with OpenJDK 6</li>
+    <li>Fixed 404 issue for reads that didn't map to any gene</li>
+    <li>Config file location can be specified through Java System Property</li>
+  </ul>
+</td>
+</tr>
+<tr>
 <td>23 Jan 2012</td>
 <td>1.2.1</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
@@ -62,6 +76,20 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 <td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
+
+## Version 1.2.2 - 25 Jan 2012
+
+### Web Application
+
+**FEATURES** 
+
+* Config file location can be specified through Java System Property
+
+**FIXES**
+
+* Deploying under Tomcat or Jetty works again
+* OpenJDK compatible (no longer requires Oracle VM)
+* 404 issue for reads that didn't map to any gene
 
 ## Version 1.2.1 - 23 Jan 2012
 
