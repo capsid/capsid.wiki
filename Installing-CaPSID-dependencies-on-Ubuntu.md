@@ -3,7 +3,7 @@ These instructions are for Ubuntu 10.04+. You will need to make sure that your u
 ## Database
 MongoDB should be installed using the following set of instructions (see also [mongodb installation](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages)):
           
-First add the 10gen GPG key:
+First add the 10gen GPG key, the public gpg key used for signing these packages. It should be possible to import the key into apt's public keyring with a command like this:
 
           $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
 
@@ -15,10 +15,7 @@ If you're on a Debianoid with Upstart (e.g., recent Ubuntus), use this line in y
 
           $  deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen
 
-GPG Key - The public gpg key used for signing these packages follows. It should be possible to import the key into apt's public keyring with a command like this:
 
-          $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
-         
 In order to complete the installation of the packages, you need to update the sources and then install the desired package 
 
           $ sudo apt-get update 
