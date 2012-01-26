@@ -199,8 +199,8 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
     16:44:36 Inserting mapped alignments from Reference BAM file...
     16:45:05 Updating reads that map in both Xeno and Reference...
     16:45:05 Total mapped alignments found in Xeno BAM file: 143794
-    16:45:05 Total mapped alignments found in Reference BAM file: 4706
-    16:45:05 Total mapped alignments added to database: 148500
+    16:45:05 Total mapped alignments found in Reference BAM file: 4700
+    16:45:05 Total mapped alignments added to database: 148494
     16:45:05 Xeno reads that hit a gene ("mapsGene":1): 19265
     16:45:05 Reads that map to Xeno with unique Read IDs: 17511
     16:45:05 Reads that map to both Xeno and Reference with unique Read IDs: 5956
