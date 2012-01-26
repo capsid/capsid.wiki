@@ -56,7 +56,7 @@ If you do not wish to run **CaPSID** using its embedded web server, you will nee
 [Jetty]: http://www.eclipse.org/jetty/
 [Tomcat]: http://tomcat.apache.org/
 
-## Pipeline
+## Pipeline Python and Pip installation 
 
 The recommended way of installing the **CaPSID** pipeline is using [pip](http://www.pip-installer.org/en/latest/index.html), which will take care of the dependencies automatically. 
 
