@@ -134,6 +134,8 @@ The following files should be contained in the download:
     simu_merge_sortedBycoord.bam             Virus BAM file
     simu_merge_sortedBycoord.bam.bai         Virus BAM index
 
+For more information about the simulated dataset used in this tutorial see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]]
+
 ### 2. Configure the pipeline 
 Since the pipeline is being run for the first time, you should run `capsid configure` now to create the config and log files for **CaPSID** and setup your MongoDB database with the required indexes and javascript functions. Leave the value blank to accept the defaults, otherwise make sure to enter the correct information for your MongoDB server:
 
