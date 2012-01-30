@@ -75,7 +75,7 @@ At the bottom of the page you can **permanently** remove the user by clicking ![
 
 *Before running the **CaPSID**'s pipeline the user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.*  
 
-*As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].*
+***As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our** [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].*
 
 ### 1. Adding a Project
 
@@ -133,6 +133,8 @@ The following files should be contained in the download:
     nova_a1.sample.sortedBycoord.bam.bai     Human BAM index
     simu_merge_sortedBycoord.bam             Virus BAM file
     simu_merge_sortedBycoord.bam.bai         Virus BAM index
+
+**For more information about the simulated dataset used in this tutorial see our** [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]]
 
 ### 2. Configure the pipeline 
 Since the pipeline is being run for the first time, you should run `capsid configure` now to create the config and log files for **CaPSID** and setup your MongoDB database with the required indexes and javascript functions. Leave the value blank to accept the defaults, otherwise make sure to enter the correct information for your MongoDB server:

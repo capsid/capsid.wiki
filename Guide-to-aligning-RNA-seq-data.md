@@ -29,7 +29,7 @@ Reads with too many low quality base positions are not aligned by the algorithm.
 Novoalign will attempt to align short reads against a specified pre-built index constructed from some reference genome. 
 
 ### Building a non-human reference genome
-The non-human reference genome can be built using ``capsid fasta`` command (see Creating a Fasta file in [[Examples|Examples]]) that will create the ``genomes.fa`` fasta file:
+The non-human reference genome can be built using ``capsid fasta`` command (see Creating a Fasta file in [[Pipeline-Examples|Pipeline-Examples]]) that will create the ``genomes.fa`` fasta file:
 
     $ capsid fasta
     $ mv genomes.fa /PATH_TO_PATHOGEN_GENOMES/
