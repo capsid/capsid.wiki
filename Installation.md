@@ -5,7 +5,7 @@ The web application archives are released in the format capsid-webapp-X.Y.Z.war,
 **CaPSID** is designed as three separate components: A database, a pipeline and a web application. These components can be installed together or on separate computers.
 
 ## Dependencies
-The following instructions assume you have installed the required dependencies. See the [[Dependencies|Dependencies]] page for installation instructions. 
+The following instructions assume you have installed the required dependencies. See the [[Dependencies|Dependencies]] page for installation instructions. Note that CaPSID requires Python 2.7 and Java 6. 
 
 ## Database
 
