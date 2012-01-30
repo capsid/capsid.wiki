@@ -64,7 +64,7 @@ of Python, use the command:
  
 If you find you have Python 2.5, 2.6, or 3, you will need to install Python 2.7. We recommend using 
 [pythonbrew](https://github.com/utahta/pythonbrew) to build a local Python, which is 
-independent of the system. 
+independent of any provided by your system. 
 
 ### For Ubuntu 10.04+ you will need to install several prerequisites before using ``pythonbrew``:
 
@@ -81,22 +81,30 @@ new settings.
     
     $ pythonbrew install --force 2.7.2
     $ pythonbrew switch 2.7.2
-    
-On all systems, install the CaPSID dependencies (note: you should not use ``sudo``, as that will install
-dependencies into the "system" Python rather than the one set up by ``pythonbrew``:
 
-    $ easy_install numpy
-    $ easy_install Cython
-    $ easy_install anyjson
-    $ easy_install biopython
-    $ easy_install pymongo
-    $ easy_install pysam
-    $ easy_install bx-python
-    $ easy_install mongokit
+Now, on all systems, the command:
+
+    $ python -V
+    
+should confirm that you have Python 2.7 installed, and you can continue to install the CaPSID
+pipeline dependencies. Note that if you used ``pythonbrew``, when installing the dependencies 
+you should not use ``sudo`` below, as that will install dependencies into the "system" Python rather 
+than the one set up by ``pythonbrew``. If you are using the "system" Python (and didn't install 
+your own using ``pythonbrew``, then the following commands will need to run as root, so you should use
+the ``sudo`` prefix. Install the dependencies as follows. 
+
+    $ [sudo] easy_install numpy
+    $ [sudo] easy_install Cython
+    $ [sudo] easy_install anyjson
+    $ [sudo] easy_install biopython
+    $ [sudo] easy_install pymongo
+    $ [sudo] easy_install pysam
+    $ [sudo] easy_install bx-python
+    $ [sudo] easy_install mongokit
 
 When complete, the CaPSID pipeline can be installed by the following command:
 
-    $ easy_install capsid
+    $ [sudo] easy_install capsid
 
 (Yes, we would like to use pip to manage dependencies, and on some systems it will work fine. 
 On others - e.g., Ubuntu 10.04 - it will fail. This process, while more verbose, will complete
