@@ -12,7 +12,7 @@ For Ubuntu 10.04+:
 
 - Install the developer tools:
 
-    $ sudo apt-get install build-essential
+    `$ sudo apt-get install build-essential`
 
 For Mac OS X:
 
@@ -25,7 +25,7 @@ provided by the operating system.
 
 For Ubuntu 10.04+ (see: http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages):
 
-    # First, add the appropriate line to your /etc/apt/sources.list
+    # **First, add the appropriate line to your /etc/apt/sources.list, see linked page above**
     $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
     $ sudo apt-get update
     $ sudo apt-get install mongodb-10gen
@@ -95,4 +95,5 @@ When complete, the CaPSID pipeline can be installed by the following command:
     $ easy_install capsid
 
 (Yes, we would like to use pip to manage dependencies, and on some systems it will work fine. 
-On others - e.g., Ubuntu 10.04 - it will fail. This process, while more verbose, will 
+On others - e.g., Ubuntu 10.04 - it will fail. This process, while more verbose, will complete
+installation of the dependencies.)
