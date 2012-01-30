@@ -1,8 +1,7 @@
 CaPSID provides a convenient set of utilities for manipulating both FASTQ and BAM files:
 
-##1. Filtering of reads prior to alignment 
-##2. Removal of PCR duplicates (after alignment) 
-##3. Intersecting sets of unmapped reads  
+#1. Filtering of reads prior to alignment 
+#2. Intersecting sets of unmapped reads  
 
 ***
 
@@ -49,18 +48,7 @@ optional arguments:
      -d, --debug           set logging output to DEBUG
 
 ***
- 
-##2. Removal of PCR duplicates (after alignment)
-
-Some datasets may contain a large number of PCR duplicates after the alignment phase. PCR duplicates are reads that arise from the same parent molecule throughout the course of many PCR cycles, because they align to the exact same location and have identical sequences these reads are uninformative and could potentially bias the analysis. 
-
-In order to remove PCR duplicates we use MarkDuplicates Picard's http://picard.sourceforge.net/index.shtml command-line tool. 
-
-    $ java -jar /PATH_TO_PICARD/MarkDuplicates.jar INPUT=reorder_merge.bam  OUTPUT=reorder_merge_dupl_marked.bam METRICS_FILE=duplicateMETRICS.txt REMOVE_DUPLICATES=true ASSUME_SORTED=true VALIDATION_STRINGENCY=LENIENT
-
-***
-
-##3. Intersecting sets of unmapped reads  
+##2. Intersecting sets of unmapped reads  
 
 CaPSID allows users to execute digital subtraction on the genome by genome basis. For each genome CaPSID will produce a set of unmapped reads in FASTQ format. CaPSID provides a utility script that allows users to find the intersection (i.e reads that are in common) between these sets of unmapped reads. The intersection set can then be used in further analysis such as for example _de novo_ assembly. 
 
