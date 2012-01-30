@@ -5,7 +5,7 @@ CaPSID provides a convenient set of utilities for manipulating FASTQ files:
 
 ***
 
-##1. Filtering of reads prior to alignment 
+### 1. Filtering of reads prior to alignment 
 
 CaPSID includes a command-line script for manipulating FASTQ files that allows the filtering of low quality reads and the removal of duplicates before alignment to reference sequences. The filtering is based on two parameters set by the user, the Phred quality threshold and the number of base pairs allowed below that threshold. 
 
@@ -48,7 +48,7 @@ optional arguments:
      -d, --debug           set logging output to DEBUG
 
 ***
-##2. Intersecting sets of unmapped reads  
+### 2. Intersecting sets of unmapped reads  
 
 CaPSID allows users to execute digital subtraction on the genome by genome basis. For each genome CaPSID will produce a set of unmapped reads in FASTQ format. CaPSID provides a utility script that allows users to find the intersection (i.e reads that are in common) between these sets of unmapped reads. The intersection set can then be used in further analysis such as for example _de novo_ assembly. 
 
