@@ -2,7 +2,11 @@
 
 ## Supported OS
 
-**CaPSID** supports Linux and OS X platforms. Currently tested on:
+**CaPSID** supports Linux and OS X platforms. Recommended platform:
+
+- [Ubuntu][] 11.10
+
+Also tested on:
 
 - [Ubuntu][] 10.04+ | [Mac OS X][] 10.6+
 
@@ -29,7 +33,7 @@ For more information on MongoDB's security, see [Security and Authentication](ht
 
 In order to run **CaPSID**'s pipeline, you will need the following dependencies:
 
-- [Python][] - Python 2.6+ supported. No support for Python 3 at the moment.
+- [Python][] - Python 2.7 required. No support for Python 3 at the moment.
 - Python Modules - [pip][] | [Cython][] | [numpy][] | [BioPython][] | [PyMongo][] | [pysam][] | [bx-python][] | [anyjson][] | [mongokit][]
 - [Picard][] *(Optional)*
 
