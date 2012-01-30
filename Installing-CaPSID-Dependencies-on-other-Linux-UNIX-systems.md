@@ -1,20 +1,24 @@
 These instructions are for other versions of UNIX and Linux systems, including Ubuntu 10.04 to 11.04, and MacOSX 10.6+.
 
-Tested configurations:
+## Tested configurations:
 
 - Ubuntu - 10.04
 - Mac OS X - Snow Leopard (10.6)
 
 In all cases, you will need a C compiler. Make sure you have ``gcc`` and its associated developer tools installed. 
+Use the command:
+
+    $ gcc --version
+
 If this fails to print a version number:
 
-For Ubuntu 10.04+:
+### For Ubuntu 10.04+:
 
-- Install the developer tools:
+Install the developer tools:
 
-    `$ sudo apt-get install build-essential`
+    $ sudo apt-get install build-essential
 
-For Mac OS X:
+### For Mac OS X:
 
 - Install [Xcode](http://developer.apple.com/xcode/)
 
@@ -23,14 +27,14 @@ MongoDB should be [downloaded](http://www.mongodb.org/downloads) and installed. 
 distributions from [http://www.mongodb.org/](http://www.mongodb.org/) instead of any distributions 
 provided by the operating system. 
 
-For Ubuntu 10.04+ (see: http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages):
+### For Ubuntu 10.04+ (see: http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages):
 
     # **First, add the appropriate line to your /etc/apt/sources.list, see linked page above**
     $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
     $ sudo apt-get update
     $ sudo apt-get install mongodb-10gen
 
-For Mac OSX:
+### For Mac OSX:
 
 - Download the 64-bit binary package from [the MongoDB downloads list](http://www.mongodb.org/downloads)
 - Follow the install instructions at: http://www.mongodb.org/display/DOCS/Quickstart+OS+X
@@ -38,12 +42,12 @@ For Mac OSX:
 ## Java 6
 CaPSID has been tested with both OpenJDK, Sun/Oracle Java, and the Mac OSX Java. 
 
-For Ubuntu 10.04+:
+### For Ubuntu 10.04+:
 
     $ sudo apt-get install openjdk-6-jre openjdk-6-jdk
     $ sudo update-java-alternatives -s java-6-openjdk
 
-For Mac OS X:
+### For Mac OS X:
 
 - Up to 10.6, Java is included with OSX
 - In 10.7 (Lion), you will need to install Java:
@@ -62,12 +66,12 @@ If you find you have Python 2.5, 2.6, or 3, you will need to install Python 2.7.
 [pythonbrew](https://github.com/utahta/pythonbrew) to build a local Python, which is 
 independent of the system. 
 
-For Ubuntu 10.04+ you will need to install several prerequisites before using pythonbrew:
+### For Ubuntu 10.04+ you will need to install several prerequisites before using ``pythonbrew``:
 
     $ sudo apt-get install zlib1g-dev
     $ sudo apt-get install curl
 
-On all systems:
+### Then, on all systems:
 
     $ curl -kL http://xrl.us/pythonbrewinstall | bash
     
