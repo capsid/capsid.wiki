@@ -49,7 +49,7 @@ By default the database is assumed to be located on the same comptuer as the web
 grails.mongo.host = "your.dbserver.org"
 grails.mongo.databaseName = "capsid"
 grails.mongo.port = 27107
-grails.gridfs = grails.mongo.databaseName
+datasource.grails.gridfs = grails.mongo.databaseName
 // Only uncomment these if MongoDB requires authorization
 // MongoDB login
 //grails.mongo.username = "your_db_username"
