@@ -84,7 +84,7 @@ grails.mail.default.from = "capsid@your.webserver.org"
 grails.mongo.host = "localhost"
 grails.mongo.databaseName = "capsid"
 grails.mongo.port = 27017
-grails.gridfs = grails.mongo.databaseName
+datasource.grails.gridfs = grails.mongo.databaseName
 // Only uncomment these if MongoDB requires authorization to access
 // MongoDB login
 //grails.mongo.username = "your_db_username"
