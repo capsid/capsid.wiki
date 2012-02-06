@@ -12,17 +12,52 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 </thead>
 <tbody>
 <tr>
+<td>6 Feb 2012</td>
+<td>1.2.6</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.6.war">Download</a></td>
+<td>
+Edit User button properly labelled and working<br>
+Users and UserRoles save properly
+</td>
+</tr>
+<tr>
+<td>3 Feb 2012</td>
+<td>1.2.5</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.5.war">Download</a></td>
+<td>
+Show reads that map to both reference sets in red
+</td>
+</tr>
+<tr>
+<td>2 Feb 2012</td>
+<td>1.2.4</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.4.war">Download</a></td>
+<td>
+Corrected JavaScript issues which broke adding users
+</td>
+</tr>
+<tr>
+<td>30 Jan 2012</td>
+<td>1.2.3</td>
+<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.3.war">Download</a></td>
+<td>
+Corrected Config Access issues
+</td>
+</tr>
+<tr>
 <td>25 Jan 2012</td>
 <td>1.2.2</td>
 <td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
 <td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.2.war">Download</a></td>
 <td>
-  <ul>
-    <li>Deploying in Tomcat or Jetty works again</li>
-    <li>Compatible with OpenJDK 6</li>
-    <li>Fixed 404 issue for reads that didn't map to any gene</li>
-    <li>Config file location can be specified through Java System Property</li>
-  </ul>
+Deploying in Tomcat or Jetty works again<br>
+Compatible with OpenJDK 6<br>
+Fixed 404 issue for reads that didn't map to any gene<br>
+Config file location can be specified through Java System Property
 </td>
 </tr>
 <tr>
@@ -76,6 +111,50 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 <td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
+
+## Version 1.2.6 - 6 Feb 2012
+
+### Web Application
+
+**FIXES**
+
+* Mapped alignemnt positions line up properly with genome positions
+* Open new tab when clicking on read in JBrowse
+* Adds link to show all samples from genome details page
+* Edit User button properly labelled and working
+* Added cancer type to sample page
+* Users and UserRoles save properly
+
+### Pipeline
+
+**FIXES**
+
+* Subtraction filters unmapped reads before building mapped alignments
+
+## Version 1.2.5 - 3 Feb 2012
+
+### Web Application
+
+**FIXES**
+
+* Show reads that map to both reference sets in red
+
+## Version 1.2.4 - 2 Feb 2012*
+
+### Web Application
+
+**FIXES**
+
+* Updated README.md
+* Corrected JavaScript issues which broke adding users
+
+## Version 1.2.3 - 30 Jan 2012
+
+### Web Application
+
+**FIXES**
+
+* Corrected Config Access issues
 
 ## Version 1.2.2 - 25 Jan 2012
 
