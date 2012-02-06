@@ -14,7 +14,7 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 <tr>
 <td>6 Feb 2012</td>
 <td>1.2.6</td>
-<td><a href="https://github.com/capsid/capsid-pipeline/tarball/v1.2">Download</a></td>
+<td><a href="http://pypi.python.org/packages/source/c/capsid/capsid-1.2.6.tar.gz#md5=47be2a070a3edb17d1117f448d51f02b">Download</a></td>
 <td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.6.war">Download</a></td>
 <td>
 Edit User button properly labelled and working<br>
