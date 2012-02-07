@@ -12,6 +12,16 @@ Read the [[Installation|Installation]] instructions for how to set up the softwa
 </thead>
 <tbody>
 <tr>
+<td>7 Feb 2012</td>
+<td>1.2.7</td>
+<td><a href="http://pypi.python.org/packages/source/c/capsid/capsid-1.2.6.tar.gz#md5=47be2a070a3edb17d1117f448d51f02b">Download</a></td>
+<td><a href="https://github.com/downloads/capsid/capsid-webapp/capsid-1.2.7.war">Download</a></td>
+<td>
+Tab for Project level statistics to the genome page<br/>
+Total number of samples displayed in the project list view<br/>
+</td>
+</tr>
+<tr>
 <td>6 Feb 2012</td>
 <td>1.2.6</td>
 <td><a href="http://pypi.python.org/packages/source/c/capsid/capsid-1.2.6.tar.gz#md5=47be2a070a3edb17d1117f448d51f02b">Download</a></td>
@@ -111,6 +121,26 @@ Config file location can be specified through Java System Property
 <td>Initial Release. <a href="http://dl.dropbox.com/u/477908/caspid-demo.tar.gz">Download Demo Files.</a></td>
 </tr>
 </tbody>
+
+## Version 1.2.7 - 7 Feb 2012
+
+### Web Application
+
+**FEATURES**
+
+* Tab for Project level statistics to the genome page
+* Total number of samples displayed in the project list view
+* Cancel Edit link to return to main view without saving
+* More descriptive page titles
+* Pagination addeed to tables
+* Default Mapped tab changed to Alignment
+
+**FIXES**
+
+* Remove broken Add Sample button on Sample list page
+* Broken Edit Alignment button
+* Genomes features not displaying even when features existed
+* Formatting for Add User popup
 
 ## Version 1.2.6 - 6 Feb 2012
 
