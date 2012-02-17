@@ -1,6 +1,9 @@
+To setup user permissions for a project you will a project and some users. This tutorial will walkthrough the following steps:
 
-
-But first, to setup user permissions for a project you will a project and some users.
+1. Creating a Project
+2. Adding new Users
+3. Granting Users Access
+4. Removing Access
 
 ### 1. Creating a Project
 **NOTE:** *If you are coming from the [[Tutorial|Tutorial]] you can skip this step.*
@@ -15,7 +18,7 @@ Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/
 
 After creating the project, you can select it from the list to be taken to the project's details page.
 
-### 2. Creating new Users
+### 2. Adding new Users
 
 Click on the `Access Control` menu item to enter the Administration area:
 
@@ -31,7 +34,7 @@ Select ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/uac/userpopup.png)
 
-### 3. Granting User Access
+### 3. Granting Users Access
 
 After creating some new users you can now grant them access to your project. To view your project's details, select `Projects` from the navigation menu and select the `Simulated` project from the list of projects:
 
@@ -43,7 +46,6 @@ You are automatically assigned to the `Owners` group after creating a project an
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/uac/uac-collab.png)
 
-
 To give a user permission to view a project without the ability to change it, you can add them to the `Users` group. Add the user `user_user` to the `Users group:
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/uac/uac-user.png)
@@ -52,6 +54,7 @@ You can also add other users to the 'Owners' group, which will give them full ac
 
 **NOTE:** *When adding other users to the Owners group there is no distinction between an owner and the original project creator.*
 
+### 4. Removing Access
 You can remove a user from an access group by clicking the `x` next to their username:
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/uac/uac-del.png)
