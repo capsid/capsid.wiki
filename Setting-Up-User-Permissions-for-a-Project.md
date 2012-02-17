@@ -1,4 +1,4 @@
-To setup user permissions for a project you will a project and some users. This tutorial will walkthrough the following steps:
+To setup user permissions for a project you will need a project and some users. This tutorial will walk through the following steps:
 
 1. Creating a Project
 2. Adding new Users
