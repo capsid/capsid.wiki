@@ -46,11 +46,11 @@ You are automatically assigned to the `Owners` group after creating a project an
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/uac/uac-collab.png)
 
-To give a user permission to view a project without the ability to change it, you can add them to the `Users` group. Add the user `user_user` to the `Users group:
+To give a user permission to view a project without the ability to change it, you can add them to the `Users` group. Add the user `user_user` to the `Users` group:
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/uac/uac-user.png)
 
-You can also add other users to the 'Owners' group, which will give them full access to the project. Including permission to add and remove other `Owners`.  
+You can also add other users to the `Owners` group, which will give them full access to the project. Including permission to add and remove other owners.  
 
 **NOTE:** *When adding other users to the Owners group there is no distinction between an owner and the original project creator.*
 
