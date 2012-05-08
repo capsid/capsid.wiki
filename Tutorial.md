@@ -1,6 +1,6 @@
-*This tutorial assumes **CaPSID** has been installed by following the either the [[Quick Setup|Quick Setup]] or the [[Installation Guide|Installation]].*
+_This tutorial assumes **CaPSID** has been installed by following the either the [[Quick Setup|Quick Setup]] or the [[Installation Guide|Installation]]._
 
-*For simplicity, we will assume that all components are installed locally on the users' computer. However, if the **CaPSID** Wep Application has been installed on different computer, `localhost` will need to be replaced with your web server's address `http://yourserver:8080/capsid`.*
+_For simplicity, we will assume that all components are installed locally on the users' computer. However, if the **CaPSID** Wep Application has been installed on different computer, `localhost` will need to be replaced with your web server's address `http://yourserver:8080/capsid`._
 
 **CaPSID** (Computational Pathogen Sequence IDentification) is a comprehensive bioinformatics platform for identifying, querying and visualizing both exogenous and endogenous pathogen nucleotide sequences in tumor genomes and transcriptomes. 
 
@@ -40,7 +40,7 @@ If logging in for the first time the user will need to log in as *admin* using t
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid-login.png)
 
-**Note:** *If users are using LDAP they will need to make sure that they are in the **capsid** group.*
+**Note:** _If users are using LDAP they will need to make sure that they are in the **capsid** group._
 
 ### 3. Adding a New User *(Optional)*
 If you have setup your [[Configuration file|Creating a Configuration File]] to use an email or LDAP server you can now add a new user:  
@@ -73,9 +73,9 @@ At the bottom of the page you can **permanently** remove the user by clicking ![
 
 ## Section B - Creating projects and loading samples 
 
-*Before running the **CaPSID**'s pipeline the user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used.*  
+_Before running the **CaPSID**'s pipeline the user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used._
 
-***As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our** [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].*
+As an example in this tutorial we will use a simulated dataset that we have built by combining short read sequences from a real human transcriptome sample with sequences sampled from 10 viral genomes. For more information about the simulated dataset used in this tutorial see our [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]].
 
 ### 1. Adding a Project
 
@@ -107,7 +107,7 @@ After the project, sample and alignment have been created you can continue to **
 ## C. Running the CaPSID Pipeline
 **CaPSID**'s pipeline implements a computational approach known as *digital subtraction*, which subtracts known human short read sequences from human samples leaving candidate non-human sequences to be aligned against known pathogen reference sequences. In order to execute the *digital subtraction* **CaPSID** needs two BAM files for each sequenced sample. The first BAM file should contain sample's reads aligned to a pathogen genome(s) and a second BAM file should contain reads aligned to a human reference genome.
 
-**Note:** *The choice of the short read aligner algorithm is up to the user, however the aligner should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported.* 
+**Note:** _The choice of the short read aligner algorithm is up to the user, however the aligner should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported._ 
 
 For more details on how to use the Pipeline, see our [[Examples|Pipeline Examples]]
 
@@ -151,7 +151,7 @@ Since the pipeline is being run for the first time, you should run `capsid confi
     13:19:59 Adding JavaScript Functions...
     13:19:59 Done!
 
-**Note:** *If **CaPSID** cannot connect to the Database server during configuration you will receive the following error:*
+**Note:** _If **CaPSID** cannot connect to the Database server during configuration you will receive the following error:_
 
     AutoReconnect: could not connect to your.dbserver.org:27017: [Errno -5] No address associated with hostname
 
