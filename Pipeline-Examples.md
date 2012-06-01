@@ -2,6 +2,9 @@ To run the pipeline directly, without using the bash alias, simply replace ``cap
 
 * [Configure](#configure)
 * [Gbloader](#gbloader)
+* [Fasta](#fasta)
+* [Subtraction](#subtraction)
+* [Statistics](#statistics)
 
 ## <a name="#configure">Configure</a>
 
@@ -78,7 +81,7 @@ By default **CaPSID** will skip loading genomes that have already been loaded in
     3984 Genomes found, 3984 new Genomes added.
     ...
 
-## Fasta
+## <a name="fasta">Fasta</a>
 
     usage: capsid fasta [-h] [--organism O [O ...]] [--taxonomy T [T ...]]
                         [--ref R] [--gi G] [--output F] [-q | -d]
@@ -118,7 +121,7 @@ By default the output is saved to a file called `genomes.fa`, but this can be ch
     13:24:50 Found 1 genomes
     13:24:50 custom.fa created.
 
-## Subtraction
+## <a name="subtraction">Subtraction</a>
 
     usage: capsid subtraction [-h] [-p {both,mapped,unmapped}] [-f mapq]
                           [-l file column | -rl file column | -xl file column]
@@ -170,7 +173,7 @@ If only one of the BAM files requires the custom headers you can use the flags `
     Reference Custom Header
     $ capsid subtraction xeno.bam reference.bam alignment_name_from_db -rl lookup.csv accession
 
-## Statistics
+## <a name="statistics">Statistics</a>
 
     usage: capsid statistics [-h] [-q | -d] P [P ...]
 
