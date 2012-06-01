@@ -18,15 +18,15 @@ The purpose of this tutorial is to take users from creating a project and loadin
 
 **This tutorial contains the following four sections:**
 
-**Section A** - Starting the CaPSID web application and logging in for the first time
+**Section A** - [Starting the CaPSID web application and logging in for the first time](#A)
  
-**Section B** - Creating projects and loading samples
+**Section B** - [Creating projects and loading samples](#B)
 
-**Section C** - Running the CaPSID Pipeline
+**Section C** - [Running the CaPSID Pipeline](#C)
 
-**Section D** - Viewing Data using the web interface
+**Section D** - [Viewing Data using the web interface](#D)
 
-## Section A - Starting the CaPSID web application and logging in for the first time
+## <a name="A">Section A - Starting the CaPSID web application and logging in for the first time</a>
 ### 1. Open the Web App in your Browser
 Open your web browser and enter `http://localhost:8080/capsid` into the location bar.
 
@@ -71,7 +71,7 @@ Click on ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutori
 At the bottom of the page you can **permanently** remove the user by clicking ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/deluser.png)
 
 
-## Section B - Creating projects and loading samples 
+## <a name="B">Section B - Creating projects and loading samples</a>
 
 _Before running the **CaPSID**'s pipeline the user first needs to create a project under which all of the samples (and their meta-data) are stored. In addition to adding samples the user needs to provide alignment information for each sample including the type of aligner, sequencing and platform used._
 
@@ -104,7 +104,7 @@ Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/
 
 After the project, sample and alignment have been created you can continue to **Section C**, where you will learn how to load alignment records for the sample created as described above using **CaPSID**'s pipeline.
 
-## C. Running the CaPSID Pipeline
+## <a name="C">Section C. Running the CaPSID Pipeline</a>
 **CaPSID**'s pipeline implements a computational approach known as *digital subtraction*, which subtracts known human short read sequences from human samples leaving candidate non-human sequences to be aligned against known pathogen reference sequences. In order to execute the *digital subtraction* **CaPSID** needs two BAM files for each sequenced sample. The first BAM file should contain sample's reads aligned to a pathogen genome(s) and a second BAM file should contain reads aligned to a human reference genome.
 
 **Note:** _The choice of the short read aligner algorithm is up to the user, however the aligner should be able produce files in the SAM/BAM format with the option that multiple alignment locations for individual reads are reported._ 
@@ -216,7 +216,7 @@ The statistics can now be generated for the simulated dataset by running `capsid
     13:41:10 Updating Genome collection to show which samples hit the genome...
     13:41:11 Done.
 
-## D. Viewing Data using the web interface
+## <a name="D">Section D. Viewing Data using the web interface</a>
 You can now view the data stored in **CaPSID** by returning to `http://localhost:8080/capsid` in your web browser. 
 
 To view the statistics table of all the hits across viral genomes, you can click in the Projects table in column *Name* on *Simulated* that will to the table of statistics (*Stats*) of hits across all of the genomes. The *Stats* table can be used to rank genomes by using any of the metrics that are calculated by **CaPSID**: Hits on Genomes, Hits on Genes, Genome Coverage, Average Gene Coverage and Max Gene Coverage.
