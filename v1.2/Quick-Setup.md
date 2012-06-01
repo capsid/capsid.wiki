@@ -1,4 +1,3 @@
-[d](#d)
 This Quick Setup is designed to get **CaPSID** up and running as quickly and easily as possible. For production it is recommended to use the full [[Installation|Installation]] guide, but for development or testing this method should be sufficient. 
 
 In order to reduce dependencies and simplify installation a couple assumptions must be made:
@@ -7,7 +6,7 @@ In order to reduce dependencies and simplify installation a couple assumptions m
 - LDAP is not being used
 - No new users will be created (An admin level user will be automatically created on first run)
 
-## <a name="d"/>Dependencies
+## Dependencies
 
 For detailed instructions on how to install the dependencies, pick your operating system from this list:
 
