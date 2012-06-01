@@ -1,7 +1,7 @@
 - [[Home|Home]]
 - [[Dependencies|Dependencies]]
 - Read these first
-- ..[[Quick Setup|Quick Setup]]
+- ..&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Quick Setup|Quick Setup]]
 - ..[[Installation|Installation]]
 - ..[[Tutorial|Tutorial]]
 - Documentation
