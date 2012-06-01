@@ -31,7 +31,7 @@ See the [spring-security-ldap][] documentation for more details.
 
 [spring-security-ldap]: http://burtbeckwith.github.com/grails-spring-security-ldap/docs/manual/index.html
 
-### Mail Server Settings 
+### <a name="mail">Mail Server Settings</a> 
 
 ```groovy
 // Mail
