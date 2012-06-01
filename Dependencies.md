@@ -47,7 +47,7 @@ In order to run **CaPSID**'s pipeline, you will need the following dependencies:
 [mongokit]: http://namlook.github.com/mongokit/
 [Picard]: http://picard.sourceforge.net/index.shtml
 
-# Installing Dependencies
+## Installing Dependencies
 For more detailed instructions on how to install the dependencies, pick your operating system from this list:
 
 - [[Installing CaPSID dependencies on Ubuntu 11.10|Installing CaPSID dependencies on Ubuntu 11.10]]
