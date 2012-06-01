@@ -45,7 +45,7 @@ If logging in for the first time the user will need to log in as *admin* using t
 ### 3. Adding a New User *(Optional)*
 If you have setup your [[Configuration file|Creating a Configuration File]] to use an email or LDAP server you can now add a new user:  
 
-Click on the `Access Control` menu item to enter the Administration area:
+Click on the `Administration` menu item to enter the Administration area:
 
  ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/access-control.png)
 
@@ -60,13 +60,11 @@ If you selected `Use LDAP for Authorization` you will need to use your LDAP cred
 ### Deleting a User
 To remove a user you first need to make sure you are logged in with *admin level* permissions.
 
-Click on the `Access Control` menu item to enter the Administration area:
+Click on the `Administration` menu item to enter the Administration area:
 
  ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/access-control.png)
 
-Select the user you wish to delete from the list of users to go their user page.  
-
-Click on ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/edituser.png) to access their details.   
+Select the user you wish to delete from the list of users by clicking on their username.  
 
 At the bottom of the page you can **permanently** remove the user by clicking ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/deluser.png)
 
