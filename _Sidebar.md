@@ -1,3 +1,5 @@
+- [[Home|Home]]
+- [[Dependencies|Dependencies]]
 - Read these first
 - ..[[Quick Setup|Quick Setup]]
 - ..[[Installation|Installation]]
