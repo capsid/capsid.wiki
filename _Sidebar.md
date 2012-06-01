@@ -1,4 +1,11 @@
-- [[Quick Setup|Quick Setup]]
-  - [[Dependencies|Dependencies]]  
-- [[Installation|Installation]]
-- [[Tutorial|Tutorial]]
+- Read these first:
+  - [[Quick Setup|Quick Setup]]
+  - [[Installation|Installation]]
+  - [[Tutorial|Tutorial]]
+- Documentation
+  - [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]]
+  - [[CaPSID's utils howto|CaPSID's utils howto]]
+  - [[Setting Up User Permissions for a Project|Setting Up User Permissions for a Project]]
+  - [[Creating a Configuration File|Creating a Configuration File]] 
+  - [[Pipeline Examples|Pipeline Examples]]
+  - [[Release Notes|Release Notes]]
