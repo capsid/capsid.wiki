@@ -1,6 +1,9 @@
 To run the pipeline directly, without using the bash alias, simply replace ``capsid`` with ``/PATH_TO_CAPSID/bin/capsid`` in the following examples. This might be useful if you are running the pipeline on a cluster.
 
-## Configure
+* [Configure](#configure)
+*
+
+## <a name="#configure">Configure</a>
 
     usage: capsid configure [-h] [--host h] [--port p] [--database db]
                             [--username user] [--password pass] [-q | -d]
