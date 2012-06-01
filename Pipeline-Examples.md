@@ -1,7 +1,7 @@
 To run the pipeline directly, without using the bash alias, simply replace ``capsid`` with ``/PATH_TO_CAPSID/bin/capsid`` in the following examples. This might be useful if you are running the pipeline on a cluster.
 
 * [Configure](#configure)
-*
+* [Gbloader](#gbloader)
 
 ## <a name="#configure">Configure</a>
 
@@ -34,7 +34,7 @@ If you want to automate the configuration you can add the parameters directly to
 
     $ capsid configure --host localhost --port 27010 --database capsid --username db_user --password db_pass
 
-## Gbloader
+## <a name="gbloader">Gbloader</a>
 
     usage: capsid gbloader [-h] [--repair] [-q | -d] F [F ...]
 
