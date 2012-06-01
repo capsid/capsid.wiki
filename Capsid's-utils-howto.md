@@ -1,9 +1,4 @@
-CaPSID provides a convenient set of utilities for manipulating FASTQ files: 
-
-## 1. Filtering of reads prior to alignment 
-## 2. Intersecting sets of unmapped reads  
-
-***
+CaPSID provides a convenient set of utilities for manipulating FASTQ files.
 
 ### 1. Filtering of reads prior to alignment 
 
