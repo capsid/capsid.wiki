@@ -53,8 +53,6 @@ Click on ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutori
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduserpopup.png)
 
-Select ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/adduser.png) and the new user will be added to the list of users.
-
 If you selected `Use LDAP for Authorization` you will need to use your LDAP credentials to login, otherwise an email will be sent to the provided address (ie. username@company.org) containing your username and a generated password. You can now logout and log back in using these credentials, or stay logged in as *admin* .
  
 ### Deleting a User
@@ -93,7 +91,7 @@ From the project's details page you can add a new sample to the project by click
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsamplepopup.png)
 
-The sample we will appear in the `Samples` tab and the ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalign.png) button will active. We can now use this to add an alignment.
+The sample we will appear in the `Samples` tab, select it by clicking on its name and we can add an alignment.
 
 ### 3. Add Alignment
 Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalign.png) and enter the following details:
