@@ -1,4 +1,4 @@
 - [[Quick Setup|Quick Setup]]
--   [[Quick Setup|Quick Setup]]  
+  - [[Dependencies|Dependencies]]  
 - [[Installation|Installation]]
 - [[Tutorial|Tutorial]]
