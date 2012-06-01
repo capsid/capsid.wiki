@@ -1,4 +1,10 @@
-## Supported OS
+- [Supported OS](#os)
+- [Database](#database)
+- [Wep Application](#webapp)
+- [Pipeline](#pipeline)
+- [Installing Dependencies](#dependencies)
+
+## <a name="os">Supported OS</a>
 
 **CaPSID** supports Linux and OS X platforms. Recommended platform:
 
@@ -11,14 +17,14 @@ Also tested on:
 [Ubuntu]: http://www.ubuntu.com/ 
 [Mac OS X]: http://www.apple.com/macosx/
 
-## Database
+## <a name="database">Database</a>
 
 [MongoDB][] - Scalable, high-performance, open source, document-oriented database. 
 [MongoDB]: http://www.mongodb.org/downloads
 
 For more information on MongoDB's security, see [Security and Authentication](http://www.mongodb.org/display/DOCS/Security+and+Authentication)
 
-## Web Application
+## <a name="webapp">Web Application</a>
 - Java 6 - Needed for Grails Applications - [OpenJDK][] | [Oracle Java][]
 - Java Web Server - [Jetty][] | [Tomcat][] *(Optional)*
 
@@ -27,7 +33,7 @@ For more information on MongoDB's security, see [Security and Authentication](ht
 [Jetty]: http://www.eclipse.org/jetty/
 [Tomcat]: http://tomcat.apache.org/
 
-## Pipeline
+## <a name="pipeline">Pipeline</a>
 
 In order to run **CaPSID**'s pipeline, you will need the following dependencies:
 
