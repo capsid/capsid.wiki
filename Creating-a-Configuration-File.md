@@ -1,11 +1,11 @@
 This configuration file is used to customize the settings of the web application. The following settings are covered by this file:
 
-- Setting the URL
-- LDAP server settings
-- Mail server settings
-- Database server settings
+- [Setting the URL](#url)
+- [LDAP server settings](#ldap)
+- [Mail server settings](#mail)
+- [Database server settings](#db)
 
-### Setting the URL
+### <a name="url">Setting the URL</a>
 
 By default the application's url is set to `http://localhost:8080/capsid`, but it can be changed with the following lines: 
 
@@ -14,7 +14,7 @@ By default the application's url is set to `http://localhost:8080/capsid`, but i
 environments.production.grails.serverURL = "http://your.webserver.org:8080/capsid"
 ```
 
-### LDAP Server Settings
+### <a name="ldap">LDAP Server Settings</a>
 
 By default the application does not look for an LDAP server, fill in the following settings to configure it for your LDAP server:
 
@@ -40,7 +40,7 @@ grails.mail.host = "your.mail.server"
 grails.mail.default.from = "capsid@your.webserver.org"
 ```
 
-### Database Server Settings
+### <a name="db">Database Server Settings</a>
 
 By default the database is assumed to be located on the same comptuer as the web application. Change the database location from `localhost:27017` to your server address with the following settings:
 
