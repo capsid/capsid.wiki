@@ -26,7 +26,7 @@ For detailed instructions on how to install the dependencies, pick your operatin
 
 [Download](https://github.com/capsid/capsid-webapp/downloads) the latest **CaPSID** Web Application to your computer:
 
-    capsid-webapp-X.Y.Z.war    WAR file containing the web application where X.Y.Z is the version number
+    capsid-X.Y.Z.war    WAR file containing the web application where X.Y.Z is the version number
 
 ### Starting the Embedded Jetty Server
 
@@ -36,7 +36,7 @@ Before starting **CaPSID** web application first make sure that Tomcat is not ru
 
 Start the **CaPSID** web application using the following command:
 
-    $ java -jar capsid-webapp-X.Y.Z.war
+    $ java -jar capsid-X.Y.Z.war
 
 The server should now be available at `http://localhost:8080/capsid/`
 
