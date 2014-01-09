@@ -58,11 +58,11 @@ If you'd rather install directly from the source, check out the latest source fr
 
 The easiest way to get the web application up and running is to use the Debian package. Before installing it, you will typically want to install its dependencies, using the following commands:
 
-   $ sudo apt-get install -y openjdk-7-jre adduser daemon psmisc
+    $ sudo apt-get install -y openjdk-7-jre adduser daemon psmisc
 
 If you're running the MongoDB database on the same system, you will likely already have installed it to support the pipeline. Otherwise, when you install CaPSID, it will prompt you for the settings needed to connect to the MongoDB database. If you are running everything on a single system, the default settings will usually be appropriate. 
 
-   $ sudo dpkg -i capsid-X.Y.Z_all.deb
+    $ sudo dpkg -i capsid-X.Y.Z_all.deb
 
 By default, the installer sets up CaPSID as a service running on port 3000. For a secure deployment, we strongly recommend using a reverse proxy such as [nginx](http://nginx.org/en/) to accept encrypted SSL connections and then connect to the embedded Jetty. This also delivers higher performance than using CaPSID alone. 
 
