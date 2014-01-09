@@ -47,11 +47,24 @@ If you'd rather install directly from the source, check out the latest source fr
 
 ## Web Application
 
-**CaPSID** Web Application distributions are located at https://github.com/capsid/capsid-webapp/downloads and released as war - *web application archive* - files, with the .war extension, e.g., capsid-webapp-1.0.war:
+**CaPSID** Web Application distributions are located at https://github.com/capsid/capsid-webapp/downloads and released as both a Debian package and as a war - *web application archive* - file, e.g., capsid-webapp-1.0.war:
 
+    capsid-X.Y.Z_all.deb       Debian installable package, including an embedded web server
     capsid-webapp-X.Y.Z.war    WAR file containing the web application where X.Y.Z is the version number
 
 **CapSID** can be run using either its embedded Jetty server or using a dedicated web server.  
+
+### Using the Debian installer package
+
+The easiest way to get the web application up and running is to use the Debian package. Before installing it, you will typically want to install its dependencies, using the following commands:
+
+   $ sudo apt-get install -y openjdk-7-jre adduser daemon psmisc
+
+If you're running the MongoDB database on the same system, you will likely already have installed it to support the pipeline. Otherwise, when you install CaPSID, it will prompt you for the settings needed to connect to the MongoDB database. If you are running everything on a single system, the default settings will usually be appropriate. 
+
+   $ sudo dpkg -i capsid-X.Y.Z_all.deb
+
+By default, the installer sets up CaPSID as a service running on port 3000. For a secure deployment, we strongly recommend using a reverse proxy such as [nginx](http://nginx.org/en/) to accept encrypted SSL connections and then connect to the embedded Jetty. This also delivers higher performance than using CaPSID alone. 
 
 ### Using a Configuration File *(Optional)*
 
@@ -113,16 +126,13 @@ To run the **CaPSID** web application using a web server (ie. [Jetty][], [Tomcat
 [Jetty]: http://www.eclipse.org/jetty/
 [Tomcat]: http://tomcat.apache.org/
 
-You may need to restart your Java Web Server at this point. If it is running on your local computer you should be able to see **CaPSID** at `http://localhost:8080/capsid` otherwise it will be located at `your.webserver.address:8080/capsid`
+You may need to restart your Java web server at this point. If it is running on your local computer you should be able to see **CaPSID** at `http://localhost:8080/capsid` otherwise it will be located at `your.webserver.address:8080/capsid`
 
 ### Building from sources
-To build the web application from source, you will need [Grails][] 1.3.7 installed, then you can issue the following commands:
+To build the web application from source, you will need [Maven](http://maven.apache.org/) installed, then you can issue the following commands:
 
     $ git clone git://github.com/capsid/capsid-webapp.git capsid-webapp
     $ cd capsid-webapp
-    $ grails install-dojo
-    $ grails war
-
-[Grails]: http://grails.org
+    $ mvn -P ci-build
 
 Continue to the [[Tutorial|Tutorial]] for step-by-step instructions on how the use **CaPSID**.
