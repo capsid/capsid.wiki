@@ -75,11 +75,11 @@ As an example in this tutorial we will use a simulated dataset that we have buil
 
 ### 1. Adding a Project
 
-Using the command line 
+**Using the command line:** 
 
     $capsid project --name Simulated --desc 'Simulated Dataset' simu 
 
-Using CaPSID's WebApp
+**Using CaPSID's WebApp:**
 
 Select `Projects` from the navigation menu.
 
