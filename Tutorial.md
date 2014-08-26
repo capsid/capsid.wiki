@@ -181,10 +181,11 @@ Before loading sample data, **CaSPID**'s database will first have to be populate
 
 **Note:**  *CaPSID can only process files in the GenBank format.*
 
-The following examples use the `viral.1.genomic.gbff` found in capsid_demo.tgz, for the latest NCBI genomes [download](ftp://ftp.ncbi.nih.gov/refseq/release/viral/) viral genomes in *GenBank* (gbff) format from NCBI and extract them to a folder on your local computer: 
+The following examples use the `viral.1.genomic.gbff` and 'viral.genomic.refstat' found as shown below, for the latest NCBI genomes [download](ftp://ftp.ncbi.nih.gov/refseq/release/viral/) viral genomes in *GenBank* (gbff) format from NCBI and extract them to a folder on your local computer: 
 
-    $ wget ftp://ftp.ncbi.nih.gov/refseq/release/viral/viral.1.genomic.gbff.gz
-    $ gunzip viral.1.genomic.gbff.gz
+    $ wget https://dl.dropboxusercontent.com/u/12013999/capsid/viral.1.genomic.gbff.gz
+    $ wget https://dl.dropboxusercontent.com/u/12013999/capsid/viral.genomic.refstat.gz
+    $ gunzip *
 
 You can now run `capsid gbloader` to add viral genomes and their features to the database:
 
