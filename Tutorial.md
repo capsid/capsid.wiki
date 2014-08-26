@@ -110,10 +110,11 @@ For more details on how to use the Pipeline, see our [[Examples|Pipeline Example
 **To run the pipeline the user will first need to execute following steps:**
 
 1.  Download Demo data
-2.  Configure the pipeline
-3.  Add Genomes to the database
-4.  Load alignment records into the database
-5.  Generate the statistics
+2.  Donwload Taxa
+3.  Configure the pipeline
+4.  Add Genomes to the database
+5.  Load alignment records into the database
+6.  Generate the statistics
 
 ### 1. Download Demo data
 For this tutorial the user will need to download the compressed demo data that we have made available from [here](http://dl.dropbox.com/u/477908/capsid_demo.tgz) or by entering the following commands in the terminal:
@@ -132,7 +133,10 @@ The following files should be contained in the download:
 
 **For more information about the simulated dataset used in this tutorial see our** [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]]
 
-### 2. Configure the pipeline 
+### 2. Download Taxa
+
+
+### 3. Configure the pipeline 
 Since the pipeline is being run for the first time, you should run `capsid configure` now to create the config and log files for **CaPSID** and setup your MongoDB database with the required indexes and javascript functions. Leave the value blank to accept the defaults, otherwise make sure to enter the correct information for your MongoDB server:
 
     $ capsid configure
@@ -155,7 +159,7 @@ Make sure you have entered the correct host and port for MongoDB and that it is 
 
 Additional information is output to the **CaPSID** log files location in the `~/.capsid/` folder.
 
-### 3. Add Genomes to the database 
+### 4. Add Genomes to the database 
 Before loading sample data, **CaSPID**'s database will first have to be populated with genome data.
 
 **Note:**  *CaPSID can only process files in the GenBank format.*
@@ -185,7 +189,7 @@ FASTA reference files can be created from the genomes stored in the database usi
     12:28:16 Found 4056 genomes.
     12:37:55 genomes.fa created.
 
-### 4. Load alignment records into the database 
+### 5. Load alignment records into the database 
 To execute the digital subtraction you will need to run `capsid subtraction` on the Virus and Human BAM files that were downloaded in step 1 of this section. You will need to enter the alignment name used when creating an alignment in **Section B** step 3 (*simulated* in the example): 
 
 **Note:** *This step will require ~3GB of available RAM* 
@@ -204,7 +208,7 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
     16:45:05 Reads that map to both Xeno and Reference with unique Read IDs: 5956
     16:45:05 Unmapped alignments found in Reference BAM file: 0
 
-### 5. Generate the statistics  
+### 6. Generate the statistics  
 The statistics can now be generated for the simulated dataset by running `capsid statistics` and specifying the project label used in **Section B** step 1 (*simu* in the example):
 
     $ capsid statistics simu
