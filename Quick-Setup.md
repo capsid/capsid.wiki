@@ -18,7 +18,9 @@ For detailed instructions on how to install the dependencies, pick your operatin
 ### Installing with pip
 [pip][] is the preferred installation method:
 
-    $ sudo pip install capsid
+    $ git clone https://github.com/capsid/capsid-pipeline.git
+    $ cd capsid-pipeline
+    $ sudo pip install -e . 
 
 [pip]: http://www.pip-installer.org/en/latest/index.html
 
