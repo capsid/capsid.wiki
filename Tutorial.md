@@ -112,7 +112,7 @@ The sample we will appear in the `Samples` tab, select it by clicking on its nam
 **Using the command line:** 
 
     $ capsid alignment --aligner 'ALIGNER' --platform 'PLATFORM' --type 'TYPE' simulated SIMU001 simu
-    15:03:46 Alignment ALN1 has been added to simu/SIMU001
+    15:03:46 Alignment simulated has been added to simu/SIMU001
 
 **Using CaPSID's WebApp:**
 
