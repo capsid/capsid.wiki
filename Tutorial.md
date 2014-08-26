@@ -249,9 +249,8 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
 
 **Note:** *This step will require ~3GB of available RAM* 
 
-    $ export READSCAN_TAXON='/PATH_TO_TAXON_DIR/taxon/'
-    $ export READSCAN_PATHOGEN_REF='/PATH_TO_DIR/viral.genomic.refstat'
-    $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated
+    $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated --sample    
+    SIMU001 --project simu
     16:43:42 Finding alignments in Xeno BAM file...
     16:43:42 Inserting mapped alignments from Xeno BAM file...
     16:44:28 Finding alignments in Reference BAM file...
@@ -264,6 +263,14 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
     16:45:05 Reads that map to Xeno with unique Read IDs: 17511
     16:45:05 Reads that map to both Xeno and Reference with unique Read IDs: 5956
     16:45:05 Unmapped alignments found in Reference BAM file: 0
+
+Note: if you desire to calculate the genome relative abundance:
+
+    $ export READSCAN_TAXON='/PATH_TO_TAXON_DIR/taxon/'
+    $ export READSCAN_PATHOGEN_REF='/PATH_TO_DIR/viral.genomic.refstat'
+    $ capsid subtraction -gra simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated
+      --sample SIMU001 --project simu
+ 
 
 ### 6. Generate the statistics  
 The statistics can now be generated for the simulated dataset by running `capsid statistics` and specifying the project label used in **Section B** step 1 (*simu* in the example):
