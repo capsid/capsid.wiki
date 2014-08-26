@@ -77,7 +77,7 @@ As an example in this tutorial we will use a simulated dataset that we have buil
 
 **Using the command line:** 
 
-    $capsid project --name Simulated --desc 'Simulated Dataset' simu 
+    $ capsid project --name Simulated --desc 'Simulated Dataset' simu 
 
 **Using CaPSID's WebApp:**
 
