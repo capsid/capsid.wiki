@@ -111,7 +111,7 @@ The sample we will appear in the `Samples` tab, select it by clicking on its nam
 ### 3. Add Alignment
 **Using the command line:** 
 
-    $ capsid alignment --aligner 'ALIGNER' --platform 'PLATFORM' --type 'TYPE' ALN1 SIMU001 simu
+    $ capsid alignment --aligner 'ALIGNER' --platform 'PLATFORM' --type 'TYPE' simulated SIMU001 simu
     15:03:46 Alignment ALN1 has been added to simu/SIMU001
 
 **Using CaPSID's WebApp:**
