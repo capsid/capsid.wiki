@@ -249,8 +249,7 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
 
 **Note:** *This step will require ~3GB of available RAM* 
 
-    $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated --sample    
-    SIMU001 --project simu
+    $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated --sample SIMU001 --project simu
     16:43:42 Finding alignments in Xeno BAM file...
     16:43:42 Inserting mapped alignments from Xeno BAM file...
     16:44:28 Finding alignments in Reference BAM file...
@@ -268,8 +267,7 @@ Note: if you desire to calculate the genome relative abundance:
 
     $ export READSCAN_TAXON='/PATH_TO_TAXON_DIR/taxon/'
     $ export READSCAN_PATHOGEN_REF='/PATH_TO_DIR/viral.genomic.refstat'
-    $ capsid subtraction -gra simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated
-      --sample SIMU001 --project simu
+    $ capsid subtraction -gra simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated --sample SIMU001 --project simu
     15:17:42 Finding alignments in Xeno BAM file...
     15:17:43 Inserting mapped alignments from Xeno BAM file...
     15:24:51 Finding alignments in Reference BAM file...
