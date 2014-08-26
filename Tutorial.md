@@ -199,6 +199,21 @@ You can now run `capsid gbloader` to add viral genomes and their features to the
     14:09:40 50 Features added successfully!
     14:09:40 1 Sequences added successfully!
 
+Build the taxon table in the data-base:
+     
+    $ capsid taxon /PATH_TO_TAXON_DIR/taxon/
+    11:48:12 Loading taxonomy names: ./taxon/names.dmp
+    11:48:25 Loading taxonomy nodes: ./taxon/nodes.dmp
+    11:58:20 Adding parent index
+    11:58:38 Calculating nested set values
+    12:41:27 Adding left index
+    12:41:44 Retrieving all the viral taxa
+    12:41:51 Total number of viral taxa: 125097
+    12:41:51 Loading viral genome identifiers
+    13:41:16 Finished Loading viral genome identifiers
+    13:41:17 Calculating nested set values for genomes
+   
+
 *Both the human and pathogen reference genomes are necessary for the execution of the digital subtraction.*
 
 FASTA reference files can be created from the genomes stored in the database using **CaPSID**'s `fasta` command:
@@ -212,6 +227,8 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
 
 **Note:** *This step will require ~3GB of available RAM* 
 
+    $ export READSCAN_TAXON='/PATH_TO_TAXON_DIR/taxon/'
+    $ export READSCAN_PATHOGEN_REF='/PATH_TO_DIR/viral.genomic.refstat'
     $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated
     16:43:42 Finding alignments in Xeno BAM file...
     16:43:42 Inserting mapped alignments from Xeno BAM file...
