@@ -133,7 +133,7 @@ The following files should be contained in the download:
 
 **For more information about the simulated dataset used in this tutorial see our** [[Guide to aligning RNA seq data|Guide to aligning RNA seq data]]
 
-### 2. Download Taxa
+### 2. Download Taxa from NCBI
 Make a directory called taxon
 
     $ mkdir taxon
