@@ -146,16 +146,27 @@ Make a directory called taxon
 Since the pipeline is being run for the first time, you should run `capsid configure` now to create the config and log files for **CaPSID** and setup your MongoDB database with the required indexes and javascript functions. Leave the value blank to accept the defaults, otherwise make sure to enter the correct information for your MongoDB server:
 
     $ capsid configure
-    Please enter the settings for your MongoDB server:
-    Host [localhost]: 
-    Port [27017]: 
-    Database [capsid]:       
-    Username [capsid]: 
-    Password: 
-    13:19:59 Setting up MongoDB...
-    13:19:59 Adding Indices...
-    13:19:59 Adding JavaScript Functions...
-    13:19:59 Done!
+      Please enter the settings for your MongoDB server:
+      Host [localhost]: 
+      Port [27017]: 
+      Database [capsid]: 
+      Username [none]: 
+      Password [none]: 
+      10:52:31 Setting up MongoDB...
+      10:52:31 Adding Indices...
+      10:52:31 Adding Project Index
+      10:52:31 Adding Sample Indices
+      10:52:31 Adding Alignment Index
+      10:52:31 Adding Genome Indices
+      10:52:31 Adding Feature Indices
+      10:52:31 Adding Mapped Indices
+      10:52:31 Adding User Index
+      10:52:31 Adding Role Index
+      10:52:31 Adding UserRole Index
+      10:52:31 Adding Statistics Index
+      10:52:31 Seeting a project for background models
+      10:52:31 Project for background models added successfully to the database
+      10:52:31 Done!
 
 **Note:** _If **CaPSID** cannot connect to the Database server during configuration you will receive the following error:_
 
