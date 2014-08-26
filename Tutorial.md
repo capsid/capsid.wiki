@@ -78,6 +78,7 @@ As an example in this tutorial we will use a simulated dataset that we have buil
 **Using the command line:** 
 
     $ capsid project --name Simulated --desc 'Simulated Dataset' simu 
+    14:54:03 Project simu added successfully to the database
 
 **Using CaPSID's WebApp:**
 
@@ -92,6 +93,14 @@ Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/
 After creating the project, you can select it from the list to be taken to the project's details page. From here you can edit the project's details and add samples and alignments.
 
 ### 2. Adding a Sample
+
+**Using the command line:** 
+
+    $ capsid sample  --desc 'Simulated Sample' --role 'CASE'  --source 'P' --cancer 'CANCER' SIMU001 simu
+    14:59:59 Sample SIMU001 has been added to simu
+
+**Using CaPSID's WebApp:**
+
 From the project's details page you can add a new sample to the project by clicking on 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsample.png) and entering the following details:
 
@@ -100,6 +109,13 @@ From the project's details page you can add a new sample to the project by click
 The sample we will appear in the `Samples` tab, select it by clicking on its name and we can add an alignment.
 
 ### 3. Add Alignment
+**Using the command line:** 
+
+    $ capsid alignment --aligner 'ALIGNER' --platform 'PLATFORM' --type 'TYPE' ALN1 SIMU001 simu
+    15:03:46 Alignment ALN1 has been added to simu/SIMU001
+
+**Using CaPSID's WebApp:**
+
 Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalign.png) and enter the following details:
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalignpopup.png)
