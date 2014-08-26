@@ -270,7 +270,26 @@ Note: if you desire to calculate the genome relative abundance:
     $ export READSCAN_PATHOGEN_REF='/PATH_TO_DIR/viral.genomic.refstat'
     $ capsid subtraction -gra simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated
       --sample SIMU001 --project simu
- 
+    15:17:42 Finding alignments in Xeno BAM file...
+    15:17:43 Inserting mapped alignments from Xeno BAM file...
+    15:24:51 Finding alignments in Reference BAM file...
+    15:25:24 Inserting mapped alignments from Reference BAM file...
+    15:26:32 Outputting the set of reads mapping to Xeno only for GRA calculation
+    15:26:32 Temporary directory: ./
+    15:26:32 Sorting ./simulated.vg.mapped.sam
+    15:26:39 Sorting ./simulated.hg.mapped.txt
+    15:26:40 Output directory: /home/user/capsid
+    15:26:41 Calculating genome relative abundance...
+    15:26:41 perl -I /home/user/capsid/capsid-pipeline/capsid/lib /home/user/capsid/capsid-pipeline/capsid/readscan.pl stats -R /home/user/capsid/viral.genomic.refstat -T /home/user/capsid/taxon/ /home/user/capsid/pathogen.sam.gz
+    15:28:03 Genome relative abundance finished...
+    15:28:03 Updating reads that map in both Xeno and Reference...
+    15:28:07 Total mapped alignments found in Xeno BAM file: 143794
+    15:28:07 Total mapped alignments found in Reference BAM file: 4700
+    15:28:07 Total mapped alignments added to database: 148494
+    15:28:07 Xeno reads that hit a gene ("mapsGene":1): 26340
+    15:28:07 Reads that map to Xeno with unique Read IDs: 17511
+    15:28:07 Reads that map to both Xeno and Reference with unique Read IDs: 5956
+    15:28:07 Unmapped alignments found in Reference BAM file: 0
 
 ### 6. Generate the statistics  
 The statistics can now be generated for the simulated dataset by running `capsid statistics` and specifying the project label used in **Section B** step 1 (*simu* in the example):
