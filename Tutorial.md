@@ -250,20 +250,20 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
 **Note:** *This step will require ~3GB of available RAM* 
 
     $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated --sample SIMU001 --project simu
-    16:43:42 Finding alignments in Xeno BAM file...
-    16:43:42 Inserting mapped alignments from Xeno BAM file...
-    16:44:28 Finding alignments in Reference BAM file...
-    16:44:36 Inserting mapped alignments from Reference BAM file...
-    16:45:05 Updating reads that map in both Xeno and Reference...
-    16:45:05 Total mapped alignments found in Xeno BAM file: 143794
-    16:45:05 Total mapped alignments found in Reference BAM file: 4700
-    16:45:05 Total mapped alignments added to database: 148494
-    16:45:05 Xeno reads that hit a gene ("mapsGene":1): 19265
-    16:45:05 Reads that map to Xeno with unique Read IDs: 17511
-    16:45:05 Reads that map to both Xeno and Reference with unique Read IDs: 5956
-    16:45:05 Unmapped alignments found in Reference BAM file: 0
+    15:32:00 Finding alignments in Xeno BAM file...
+    15:32:01 Inserting mapped alignments from Xeno BAM file...
+    15:35:49 Finding alignments in Reference BAM file...
+    15:36:20 Inserting mapped alignments from Reference BAM file...
+    15:37:28 Updating reads that map in both Xeno and Reference...
+    15:37:32 Total mapped alignments found in Xeno BAM file: 143794
+    15:37:32 Total mapped alignments found in Reference BAM file: 4700
+    15:37:32 Total mapped alignments added to database: 148494
+    15:37:32 Xeno reads that hit a gene ("mapsGene":1): 26340
+    15:37:32 Reads that map to Xeno with unique Read IDs: 17511
+    15:37:32 Reads that map to both Xeno and Reference with unique Read IDs: 5956
+    15:37:32 Unmapped alignments found in Reference BAM file: 0
 
-Note: if you desire to calculate the genome relative abundance:
+**Note:** If you desire to calculate the genome relative abundance (GRA):
 
     $ export READSCAN_TAXON='/PATH_TO_TAXON_DIR/taxon/'
     $ export READSCAN_PATHOGEN_REF='/PATH_TO_DIR/viral.genomic.refstat'
