@@ -14,3 +14,4 @@
 - [[Creating a Configuration File|Creating a Configuration File]] 
 - [[Pipeline Examples|Pipeline Examples]]
 - [[Release Notes|Release Notes]]
+- [[Setting up a sharded database|Setting up a sharded database]]
