@@ -223,7 +223,7 @@ You can now run `capsid gbloader` to add viral genomes and their features to the
 
 Build the taxon table in the data-base:
      
-    $ capsid taxon /PATH_TO_TAXON_DIR/taxon/
+    $ capsid taxonomy /PATH_TO_TAXON_DIR/taxon/
     11:48:12 Loading taxonomy names: ./taxon/names.dmp
     11:48:25 Loading taxonomy nodes: ./taxon/nodes.dmp
     11:58:20 Adding parent index
