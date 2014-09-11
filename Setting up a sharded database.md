@@ -2,7 +2,7 @@ Commands to set up a sharded database:
 
 Let's assume your database is called `capsidprod`
 
-```
+```javascript
 // First let's make some indexes
 use capsidprod
 db.project.ensureIndex({ "label" : 1 }, {"unique" : true});
@@ -39,4 +39,11 @@ sh.shardCollection("capsidprod.feature", { "genome": 1 } );
 sh.shardCollection("capsidprod.mapped", { "genome": 1 } );
 sh.shardCollection("capsidprod.fs.chunks", { "files_id": 1 } );
 sh.shardCollection("capsidprod.statistics", { "gi": 1 } );
+```
+
+This won't add the new database to the MongoDB users. You need to do that too. 
+
+```javascript
+use capsidprod
+db.addUser({user: "capsid", pwd: "<cleartext password>"})
 ```
