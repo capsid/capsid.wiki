@@ -45,5 +45,5 @@ This won't add the new database to the MongoDB users. You need to do that too.
 
 ```javascript
 use capsidprod
-db.addUser({user: "capsid", pwd: "<cleartext password>"})
+db.addUser({user: "capsid", pwd: "<cleartext password>", roles: ["readWrite"]})
 ```
