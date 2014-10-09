@@ -25,6 +25,7 @@ db.taxa.ensureIndex({ "left" : 1 });
 
 
 // CHECK TO SEE IF THERE ARE SHARDS ALREADY
+use admin
 db.runCommand( { listShards : 1 } );
 
 // ONLY DO THIS IF YOU DON'T HAVE SHARDS SET
