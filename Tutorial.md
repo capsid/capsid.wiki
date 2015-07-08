@@ -252,18 +252,18 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
 **Note:** *This step will require ~3GB of available RAM* 
 
     $ capsid subtraction simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated --sample SIMU001 --project simu
-    15:32:00 Finding alignments in Xeno BAM file...
-    15:32:01 Inserting mapped alignments from Xeno BAM file...
-    15:35:49 Finding alignments in Reference BAM file...
-    15:36:20 Inserting mapped alignments from Reference BAM file...
-    15:37:28 Updating reads that map in both Xeno and Reference...
-    15:37:32 Total mapped alignments found in Xeno BAM file: 143794
-    15:37:32 Total mapped alignments found in Reference BAM file: 4700
-    15:37:32 Total mapped alignments added to database: 148494
-    15:37:32 Xeno reads that hit a gene ("mapsGene":1): 26340
-    15:37:32 Reads that map to Xeno with unique Read IDs: 17511
-    15:37:32 Reads that map to both Xeno and Reference with unique Read IDs: 5956
-    15:37:32 Unmapped alignments found in Reference BAM file: 0
+    10:42:59 Finding alignments in Xeno BAM file...
+    10:42:59 Inserting mapped alignments from Xeno BAM file...
+    10:43:52 Finding alignments in Reference BAM file...
+    10:44:00 Inserting mapped alignments from Reference BAM file...
+    10:44:42 Updating reads that map in both Xeno and Reference...
+    10:44:43 Total mapped alignments found in Xeno BAM file: 143794
+    10:44:43 Total mapped alignments found in Reference (only for Refs stored in the db) and Xeno BAM files: 4700
+    10:44:43 Total mapped alignments added to database: 148494
+    10:44:43 Xeno reads that hit a gene ("mapsGene":1): 19265
+    10:44:43 Reads that map to Xeno with unique Read IDs: 17511
+    10:44:43 Reads that map to both Xeno and Reference with unique Read IDs : 5956
+
 
 **Note:** If you desire to calculate the genome relative abundance (GRA):
 
@@ -284,12 +284,11 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
     15:28:03 Genome relative abundance finished...
     15:28:03 Updating reads that map in both Xeno and Reference...
     15:28:07 Total mapped alignments found in Xeno BAM file: 143794
-    15:28:07 Total mapped alignments found in Reference BAM file: 4700
+    15:28:07 Total mapped alignments found in Reference (only for Refs stored in the db) and Xeno BAM files: 4700
     15:28:07 Total mapped alignments added to database: 148494
     15:28:07 Xeno reads that hit a gene ("mapsGene":1): 26340
     15:28:07 Reads that map to Xeno with unique Read IDs: 17511
     15:28:07 Reads that map to both Xeno and Reference with unique Read IDs: 5956
-    15:28:07 Unmapped alignments found in Reference BAM file: 0
 
 ### 6. Generate the statistics  
 The statistics can now be generated for the simulated dataset by running `capsid statistics` and specifying the project label used in **Section B** step 1 (*simu* in the example):
