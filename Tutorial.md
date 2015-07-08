@@ -206,8 +206,10 @@ Before loading sample data, **CaSPID**'s database will first have to be populate
 The following examples use the `viral.1.genomic.gbff` and `viral.genomic.refstat` found as shown below, for the latest NCBI genomes [download](ftp://ftp.ncbi.nih.gov/refseq/release/viral/) viral genomes in *GenBank* (gbff) format from NCBI and extract them to a folder on your local computer: 
 
     $ wget https://dl.dropboxusercontent.com/u/12013999/capsid/viral.1.genomic.gbff.gz
-    $ wget https://dl.dropboxusercontent.com/u/12013999/capsid/viral.genomic.refstat.gz
+    $ wget https://dl.dropboxusercontent.com/u/12013999/capsid/viral.genomic.fna.refstat.gz
     $ gunzip *
+
+Note: to generate the viral.genomic.refstat file we provide a [perl script] (https://dl.dropboxusercontent.com/u/12013999/capsid/readscan_ref_stats.pl) that needs as input a [FASTA] (https://dl.dropboxusercontent.com/u/12013999/capsid/viral.genomic.fna.gz) file with all the viral reference sequences contained in the viral.1.genomic.gbff file. 
 
 You can now run `capsid gbloader` to add viral genomes and their features to the database:
 
@@ -266,7 +268,7 @@ To execute the digital subtraction you will need to run `capsid subtraction` on 
 **Note:** If you desire to calculate the genome relative abundance (GRA):
 
     $ export READSCAN_TAXON='/PATH_TO_TAXON_DIR/taxon/'
-    $ export READSCAN_PATHOGEN_REF='/PATH_TO_DIR/viral.genomic.refstat'
+    $ export READSCAN_PATHOGEN_REF='/PATH_TO_DIR/viral.genomic.fna.refstat'
     $ capsid subtraction -gra simu_merge_sortedBycoord.bam nova_al.sample.Read1.0.sorted.bam simulated --sample SIMU001 --project simu
     15:17:42 Finding alignments in Xeno BAM file...
     15:17:43 Inserting mapped alignments from Xeno BAM file...
