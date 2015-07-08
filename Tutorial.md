@@ -214,14 +214,14 @@ Note: to generate the viral.genomic.refstat file we provide a [perl script] (htt
 You can now run `capsid gbloader` to add viral genomes and their features to the database:
 
     $ capsid gbloader viral.1.genomic.gbff human_genomes.gbff
-    14:03:51 Scanning GenBank File viral.1.genomic.gbff
-    14:09:07 4031 Genomes found, 4031 new Genomes added.
-    14:09:07 199057 Features added successfully!
-    14:09:07 4031 Sequences added successfully!
-    14:09:08 Scanning GenBank File human_genomes.gbff
-    14:09:40 25 Genomes found, 25 new Genomes added.
-    14:09:40 50 Features added successfully!
-    14:09:40 1 Sequences added successfully!
+    10:30:54 Scanning GenBank File viral.1.genomic.gbff
+    10:34:02 3984 Genomes found, 3984 new Genomes added.
+    10:34:02 191707 Features added successfully!
+    10:34:02 3984 Sequences added successfully!
+    10:34:02 Scanning GenBank File human_genomes.gbff
+    10:34:13 25 Genomes found, 25 new Genomes added.
+    10:34:13 50 Features added successfully!
+    10:34:13 1 Sequences added successfully!
 
 Build the taxon table in the data-base:
      
@@ -243,7 +243,7 @@ Build the taxon table in the data-base:
 FASTA reference files can be created from the genomes stored in the database using **CaPSID**'s `fasta` command:
 
     $ capsid fasta
-    12:28:16 Found 4056 genomes.
+    12:28:16 Found 3984 genomes.
     12:37:55 genomes.fa created.
 
 ### 5. Load alignment records into the database 
