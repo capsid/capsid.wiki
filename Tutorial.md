@@ -164,7 +164,7 @@ Make a directory called taxon
     $ wget ftp://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz   
     $ gunzip *
 
-### 3. Configure the pipeline 
+### 3. <a name="configure">Configure the pipeline</a> 
 Since the pipeline is being run for the first time, you should run `capsid configure` now to create the config and log files for **CaPSID** and setup your MongoDB database with the required indexes and javascript functions. Leave the value blank to accept the defaults, otherwise make sure to enter the correct information for your MongoDB server:
 
     $ capsid configure
