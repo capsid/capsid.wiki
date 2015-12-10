@@ -75,8 +75,11 @@ As an example in this tutorial we will use a simulated dataset that we have buil
 
 ### 1. Adding a Project
 
-**Using the command line:** 
+To add a project, sample or alignment using a command line make sure to configure CaPSID before as shown [here](#configure).
 
+
+**Using the command line:** 
+ 
     $ capsid project --name Simulated --desc 'Simulated Dataset' simu 
     14:54:03 Project simu added successfully to the database
 
