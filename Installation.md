@@ -1,7 +1,5 @@
 To install and run **CaPSID** you will need to download the pipeline and the web application. 
 
-The web application archives are released in the format capsid-webapp-X.Y.Z.war, where X.Y.Z is the version number, i.e., “capsid-webapp-1.0.2.war”.
-
 **CaPSID** is designed as three separate components: A database, a pipeline and a web application. These components can be installed together or on separate computers.
 
 ## Dependencies
@@ -65,8 +63,6 @@ When you have installed Maven, you should be able to run CaPSID using:
      $ mvn grails:run-app
 
 The server should now be available at `http://localhost:8080/capsid-webapp-app`
-
-
 
 ### Using the Debian installer package
 
