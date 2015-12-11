@@ -26,20 +26,14 @@ For detailed instructions on how to install the dependencies, pick your operatin
 
 ## Web Application
 
-[Download](https://github.com/capsid/capsid-webapp/downloads) the latest **CaPSID** Web Application to your computer:
+First of all, you’ll need Apache Maven (http://maven.apache.org/download.cgi), which will itself need Java (a JDK version). Go for the most recent Maven, as we’ve had issues with older ones. If you’re using Debian or Ubuntu VMs, the OpenJDK is fine. On a Mac, you’ll need the Oracle Java JDK. Any secure Java 7 version should be fine.
 
-    capsid-X.Y.Z.war    WAR file containing the web application where X.Y.Z is the version number
+When you have installed Maven, you should be able to run CaPSID using:
 
-### Starting the Embedded Jetty Server
+     $ git clone https://github.com/capsid/capsid-webapp.git 
+     $ cd capsid-webapp/capsid-webapp-app/
+     $ mvn grails:run-app
 
-Before starting **CaPSID** web application first make sure that Tomcat is not running:
-
-    $ sudo /etc/init.d/tomcat6 stop
-
-Start the **CaPSID** web application using the following command:
-
-    $ java -jar capsid-X.Y.Z.war
-
-The server should now be available at `http://localhost:8080/capsid/`
+The server should now be available at `http://localhost:8080/capsid-webapp-app`
 
 See [[Installation|Installation]] for a more detailed installation guide or continue to the [[Tutorial|Tutorial]] for step-by-step instructions on how the use **CaPSID**.
