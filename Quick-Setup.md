@@ -26,7 +26,7 @@ For detailed instructions on how to install the dependencies, pick your operatin
 
 ## Web Application
 
-First of all, you’ll need Apache Maven (http://maven.apache.org/download.cgi), which will itself need Java (a JDK version). Go for the most recent Maven, as we’ve had issues with older ones. If you’re using Debian or Ubuntu VMs, the OpenJDK is fine. On a Mac, you’ll need the Oracle Java JDK. Any secure Java 7 version should be fine.
+First of all, you’ll need Apache Maven (http://maven.apache.org/download.cgi), which will itself need Java (a JDK version). Go for the most recent Maven, as we’ve had issues with older ones. If you’re using Debian or Ubuntu VMs, the OpenJDK is fine. On a Mac, you’ll need the Oracle Java JDK. You will need Java 7 version.
 
 When you have installed Maven, you should be able to run CaPSID using:
 
