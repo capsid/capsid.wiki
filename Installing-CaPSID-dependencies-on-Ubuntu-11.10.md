@@ -23,17 +23,16 @@ In order to complete the installation of the packages, you need to update the so
 
 Installing OpenJDK Java package:
 
-    $ sudo apt-get install openjdk-6-jre openjdk-6-jdk
-    $ sudo update-java-alternatives -s java-6-openjdk
+    $ sudo apt-get install icedtea-7-plugin openjdk-7-jre openjdk-7-jdk
+    $ sudo update-java-alternatives -s java-1.7.0-openjdk-amd64 
 
-Make sure you version of Java is at least *1.6.0_20*:
+Make sure you version of Java is at least *1.7.0_91*:
 
     $ java -version
-    java version "1.6.0_20"
-    OpenJDK Runtime Environment (IcedTea6 1.9.10) (6b20-1.9.10-0ubuntu1~10.10.2)
-    OpenJDK 64-Bit Server VM (build 19.0-b09, mixed mode)
+      java version "1.7.0_91"
+      OpenJDK Runtime Environment (IcedTea 2.6.3) (7u91-2.6.3-0ubuntu0.12.04.1)
 
-Add `JAVA_HOME=/usr/lib/jvm/java-6-openjdk` to `/etc/environment`.
+Add `JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64` to `/etc/environment`.
     
 You may need to source the file or restart before it will work:
     
