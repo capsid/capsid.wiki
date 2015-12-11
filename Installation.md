@@ -47,12 +47,26 @@ If you'd rather install directly from the source, check out the latest source fr
 
 ## Web Application
 
-**CaPSID** Web Application distributions are located at https://github.com/capsid/capsid-webapp/downloads and released as both a Debian package and as a war - *web application archive* - file, e.g., capsid-webapp-1.0.war:
+**CaPSID** Web Application distributions are located at https://github.com/capsid/capsid-webapp/releases and released as both a Debian package and as a war - *web application archive* - file, e.g., capsid-webapp-1.0.war:
 
     capsid-X.Y.Z_all.deb       Debian installable package, including an embedded web server
     capsid-webapp-X.Y.Z.war    WAR file containing the web application where X.Y.Z is the version number
 
 **CapSID** can be run using either its embedded Jetty server or using a dedicated web server.  
+
+## Running the Web Application
+
+First of all, you’ll need Apache Maven (http://maven.apache.org/download.cgi), which will itself need Java (a JDK version). Go for the most recent Maven, as we’ve had issues with older ones. If you’re using Debian or Ubuntu VMs, the OpenJDK is fine. On a Mac, you’ll need the Oracle Java JDK. You will need Java 7 version.
+
+When you have installed Maven, you should be able to run CaPSID using:
+
+     $ git clone https://github.com/capsid/capsid-webapp.git 
+     $ cd capsid-webapp/capsid-webapp-app/
+     $ mvn grails:run-app
+
+The server should now be available at `http://localhost:8080/capsid-webapp-app`
+
+
 
 ### Using the Debian installer package
 
