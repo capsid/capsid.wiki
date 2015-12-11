@@ -1,0 +1,81 @@
+These instructions are for Ubuntu 12.04. You will need to make sure that your username is on the sudo authorized list located at `/etc/sudoers`.
+
+## Database
+MongoDB should be installed using the following set of instructions (see also [mongodb installation](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages)):
+          
+First add the 10gen GPG key, the public gpg key used for signing these packages. It should be possible to import the key into apt's public keyring with a command like this:
+
+    $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
+
+Add this line verbatim to your ``/etc/apt/sources.list``:
+
+    $ deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen
+
+In order to complete the installation of the packages, you need to update the sources and then install the desired package 
+
+    $ sudo apt-get update 
+    $ sudo apt-get install mongodb-10gen
+
+## Web Application
+### Installing Java on Ubuntu 12.04
+
+**CaPSID** can be used with OpenJDK or Oracle VM. OpenJDK can be installed on Ubuntu using its package manager. Installing Oracle JVM requires that it be downloaded directly from Oracle's site and installed as per their instructons: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+Installing OpenJDK Java package:
+
+    $ sudo apt-get install icedtea-7-plugin openjdk-7-jre openjdk-7-jdk
+    $ sudo update-java-alternatives -s java-1.7.0-openjdk-amd64 
+
+Make sure you version of Java is at least *1.7.0_91*:
+
+    $ java -version
+      java version "1.7.0_91"
+      OpenJDK Runtime Environment (IcedTea 2.6.3) (7u91-2.6.3-0ubuntu0.12.04.1)
+
+Add `JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64` to `/etc/environment`.
+    
+You may need to source the file or restart before it will work:
+    
+    $ source /etc/environment
+
+### Installing a Java Web Server *(Optional)*
+
+If you do not wish to run **CaPSID** using its embedded web server, you will need to install your own. One of the following is recommend:  
+
+ - [Jetty][] - `$ sudo apt-get install jetty`
+ - [Tomcat][] - `$ sudo apt-get install tomcat6`
+
+[Jetty]: http://www.eclipse.org/jetty/
+[Tomcat]: http://tomcat.apache.org/
+
+## Pipeline Python and Pip installation 
+
+The recommended way of installing the **CaPSID** pipeline is using [pip](http://www.pip-installer.org/en/latest/index.html), which will take care of the dependencies automatically. 
+
+Installing Python and Pip on Ubuntu 11.10:
+
+    $ sudo apt-get install python python-dev python-pip 
+
+### Installing Python Modules *(Optional)*
+If you wish to install the pipeline dependencies on their own before the pipeline, you can do so using the following commands:
+
+    $ sudo pip install numpy Cython anyjson -U
+    $ sudo pip install biopython pymongo pysam bx-python mongokit -U
+
+### Installing Picard *(Optional)*
+[Picard][] is a  Java-based command-line program that **CaPSID** uses to convert SAM files into collapsed BAM files. This functionally is not needed for the main pipeline, but may be useful to some users.
+
+[Picard]: http://picard.sourceforge.net/
+
+[Download the latest version](http://sourceforge.net/projects/picard/files/latest/download?source=files) of Picard and extract the zip file. This can be done on the command line with the following commands:
+
+    $ wget http://sourceforge.net/projects/picard/files/latest/download?source=files -O picard-tools.zip
+    $ unzip picard-tools.zip
+
+Add `PICARD_HOME=/PATH_TO/picard-tools` to `/etc/environment`.
+    
+You may need to source the file or restart before it will work:
+    
+    $ source /etc/environment
+
+For more information on Picard, see their [wiki](http://sourceforge.net/apps/mediawiki/picard/).
