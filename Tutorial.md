@@ -28,7 +28,7 @@ The purpose of this tutorial is to take users from creating a project and loadin
 
 ## <a name="A">Section A - Starting the CaPSID web application and logging in for the first time</a>
 ### 1. Open the Web App in your Browser
-Open your web browser and enter `http://localhost:8080/capsid` into the location bar.
+Open your web browser and enter `http://localhost:8080/capsid-webapp-app` into the location bar.
 
 ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/capsid-url.png)
 
