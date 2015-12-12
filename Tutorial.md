@@ -83,18 +83,6 @@ To add a project, sample or alignment using a command line make sure to configur
     $ capsid project --name Simulated --desc 'Simulated Dataset' simu 
     14:54:03 Project simu added successfully to the database
 
-**Using CaPSID's WebApp:**
-
-Select `Projects` from the navigation menu.
-
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/proj-list.png)
-
-Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/createproj.png) and enter the following project details into the dialog box:
-
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/createprojpopup.png)
-
-After creating the project, you can select it from the list to be taken to the project's details page. From here you can edit the project's details and add samples and alignments.
-
 ### 2. Adding a Sample
 
 **Using the command line:** 
@@ -102,26 +90,12 @@ After creating the project, you can select it from the list to be taken to the p
     $ capsid sample  --desc 'Simulated Sample' --role 'CASE'  --source 'P' --cancer 'CANCER' SIMU001 simu
     14:59:59 Sample SIMU001 has been added to simu
 
-**Using CaPSID's WebApp:**
-
-From the project's details page you can add a new sample to the project by clicking on 
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsample.png) and entering the following details:
-
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addsamplepopup.png)
-
-The sample we will appear in the `Samples` tab, select it by clicking on its name and we can add an alignment.
 
 ### 3. Add Alignment
 **Using the command line:** 
 
     $ capsid alignment --aligner 'ALIGNER' --platform 'PLATFORM' --type 'TYPE' simulated SIMU001 simu
     15:03:46 Alignment simulated has been added to simu/SIMU001
-
-**Using CaPSID's WebApp:**
-
-Click ![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalign.png) and enter the following details:
-
-![Image](https://github.com/capsid/capsid/raw/master/wiki/images/tutorial/addalignpopup.png)
 
 After the project, sample and alignment have been created you can continue to **Section C**, where you will learn how to load alignment records for the sample created as described above using **CaPSID**'s pipeline.
 
