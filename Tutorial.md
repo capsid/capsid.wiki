@@ -99,7 +99,7 @@ now you can add an alignment within a sample.
     $ capsid alignment --aligner 'ALIGNER' --platform 'PLATFORM' --type 'TYPE' simulated SIMU001 simu
     15:03:46 Alignment simulated has been added to simu/SIMU001
 
-You should now be able to view the project, sample and alignment using capsid's web interface.
+You should now be able to view the project, sample and alignment using the capsid's web interface.
 
 After the project, sample and alignment have been created you can continue to **Section C**, where you will learn how to load alignment records for the sample created as described above using **CaPSID**'s pipeline.
 
