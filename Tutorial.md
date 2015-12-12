@@ -280,9 +280,9 @@ The statistics can now be generated for the simulated dataset by running `capsid
     13:41:11 Done.
 
 ## <a name="D">Section D. Viewing Data using the web interface</a>
-You can now view the data stored in **CaPSID** by returning to `http://localhost:8080/capsid` in your web browser. 
+You can now view the data stored in **CaPSID** by returning to `http://localhost:8080/capsid-webapp-app` in your web browser. 
 
 To view the statistics table of all the hits across viral genomes, you can click in the Projects table in column *Name* on *Simulated* that will to the table of statistics (*Stats*) of hits across all of the genomes. The *Stats* table can be used to rank genomes by using any of the metrics that are calculated by **CaPSID**: Hits on Genomes, Hits on Genes, Genome Coverage, Average Gene Coverage and Max Gene Coverage.
 
 ### Browsing across significantly hit genomes 
-In the *Stats* table the user can click on any genome of his choice under *Links* or *Accession*, this should lead him to the table of statistics for that genome, when clicking on *Map with JBrowse* the user can examine the distribution of reads (or hits) across the genome's sequence for any given sample.
+In the *Stats* table the user can click on any genome of his choice under *Links* or *Accession*, this should lead him to the table of statistics for that genome, when clicking on *view reads* the user can examine the distribution of reads (or hits) across the genome's sequence for any given sample.
