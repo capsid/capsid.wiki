@@ -12,7 +12,7 @@
 
 Also tested on:
 
-- [Ubuntu][] 11.0, 10.04+ | [Mac OS X][] 10.6+
+- [Ubuntu][] 10.04+ | [Mac OS X][] 10.6+
 
 [Ubuntu]: http://www.ubuntu.com/ 
 [Mac OS X]: http://www.apple.com/macosx/
@@ -25,7 +25,7 @@ Also tested on:
 For more information on MongoDB's security, see [Security and Authentication](http://www.mongodb.org/display/DOCS/Security+and+Authentication)
 
 ## <a name="webapp">Web Application</a>
-- Java 6 - Needed for Grails Applications - [OpenJDK][] | [Oracle Java][]
+- Java 7 - Needed for Grails Applications - [OpenJDK][] | [Oracle Java][]
 - Java Web Server - [Jetty][] | [Tomcat][] *(Optional)*
 
 [OpenJDK]: http://openjdk.java.net/projects/jdk6/
