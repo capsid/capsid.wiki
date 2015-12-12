@@ -1,6 +1,6 @@
 _This tutorial assumes **CaPSID** has been installed by following the either the [[Quick Setup|Quick Setup]] or the [[Installation Guide|Installation]]._
 
-_For simplicity, we will assume that all components are installed locally on the users' computer. However, if the **CaPSID** Wep Application has been installed on different computer, `localhost` will need to be replaced with your web server's address `http://yourserver:8080/capsid`._
+_For simplicity, we will assume that all components are installed locally on the users' computer. However, if the **CaPSID** Wep Application has been installed on different computer, `localhost` will need to be replaced with your web server's address `http://localhost:8080/capsid-webapp-app` or `http://yourserver:8080/capsid-webapp-app`._
 
 **CaPSID** (Computational Pathogen Sequence IDentification) is a comprehensive bioinformatics platform for identifying, querying and visualizing both exogenous and endogenous pathogen nucleotide sequences in tumor genomes and transcriptomes. 
 
