@@ -120,9 +120,9 @@ For more details on how to use the Pipeline, see our [[Examples|Pipeline Example
 6.  Generate the statistics
 
 ### 1. Download Demo data
-For this tutorial the user will need to download the compressed demo data that we have made available from [here](http://dl.dropbox.com/u/477908/capsid_demo.tgz) or by entering the following commands in the terminal:
+For this tutorial the user will need to download the compressed demo data that we have made available from [here](https://www.dropbox.com/s/vpflr9agxsbbscc/capsid_demo.tar.gz?dl=0) or by entering the following commands in the terminal:
 
-    $ wget http://dl.dropbox.com/u/477908/capsid_demo.tgz
+    $ wget https://www.dropbox.com/s/vpflr9agxsbbscc/capsid_demo.tar.gz
     $ tar xvf capsid_demo.tgz
 
 The following files should be contained in the download:
@@ -186,11 +186,11 @@ Before loading sample data, **CaSPID**'s database will first have to be populate
 
 The following examples use the `viral.1.genomic.gbff` and `viral.genomic.refstat` found as shown below, for the latest NCBI genomes [download](ftp://ftp.ncbi.nih.gov/refseq/release/viral/) viral genomes in *GenBank* (gbff) format from NCBI and extract them to a folder on your local computer: 
 
-    $ wget https://dl.dropboxusercontent.com/u/12013999/capsid/viral.1.genomic.gbff.gz
-    $ wget https://dl.dropboxusercontent.com/u/12013999/capsid/viral.genomic.fna.refstat.gz
+    $ wget https://www.dropbox.com/s/x1relalv9zqrfas/viral.1.genomic.gbff.gz
+    $ wget https://www.dropbox.com/s/m5tbn54bg8qqe7g/viral.genomic.fna.refstat.gz
     $ gunzip *
 
-Note: to generate the viral.genomic.refstat file we provide a [perl script] (https://dl.dropboxusercontent.com/u/12013999/capsid/readscan_ref_stats.pl) that needs as input a [FASTA] (https://dl.dropboxusercontent.com/u/12013999/capsid/viral.genomic.fna.gz) file with all the viral reference sequences contained in the viral.1.genomic.gbff file. 
+Note: to generate the viral.genomic.refstat file we provide a [perl script] (https://www.dropbox.com/s/ke7zp6xaqq09dat/readscan_ref_stats.pl) that needs as input a [FASTA] (https://www.dropbox.com/s/a69nl04lzz8eh8t/viral.genomic.fna.gz) file with all the viral reference sequences contained in the viral.1.genomic.gbff file. 
 
 You can now run `capsid gbloader` to add viral genomes and their features to the database:
 
